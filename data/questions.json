@@ -1,1055 +1,5 @@
 [
  {
-  "id": "mat5_11",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "13 + 41 · 8 = ?",
-  "options": [
-   "341",
-   "432",
-   "315",
-   "62"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_12",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "7 + 41 · 4 = ?",
-  "options": [
-   "171",
-   "192",
-   "157",
-   "52"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_13",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "15 + 57 · 5 = ?",
-  "options": [
-   "300",
-   "360",
-   "270",
-   "77"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_14",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "8 + 54 · 6 = ?",
-  "options": [
-   "332",
-   "372",
-   "316",
-   "68"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_15",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "36 + 47 · 3 = ?",
-  "options": [
-   "177",
-   "249",
-   "105",
-   "86"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_16",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "8 + 34 · 7 = ?",
-  "options": [
-   "246",
-   "294",
-   "230",
-   "49"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_17",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "23 + 50 · 9 = ?",
-  "options": [
-   "473",
-   "657",
-   "427",
-   "82"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_18",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "18 + 60 · 6 = ?",
-  "options": [
-   "378",
-   "468",
-   "342",
-   "84"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_19",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "6 + 12 · 6 = ?",
-  "options": [
-   "78",
-   "108",
-   "66",
-   "24"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat5_20",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Amallar tartibi",
-  "question": "7 + 33 · 8 = ?",
-  "options": [
-   "271",
-   "320",
-   "257",
-   "48"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_21",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "240 sonining 50% i neçaga teng?",
-  "options": [
-   "120",
-   "190",
-   "240",
-   "170"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_22",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "140 sonining 50% i neçaga teng?",
-  "options": [
-   "70",
-   "90",
-   "140",
-   "120"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_23",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "180 sonining 10% i neçaga teng?",
-  "options": [
-   "18",
-   "170",
-   "36",
-   "28"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_24",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "200 sonining 25% i neçaga teng?",
-  "options": [
-   "50",
-   "175",
-   "100",
-   "75"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_25",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "60 sonining 75% i neçaga teng?",
-  "options": [
-   "45",
-   "-15",
-   "90",
-   "120"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_26",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "200 sonining 20% i neçaga teng?",
-  "options": [
-   "40",
-   "180",
-   "80",
-   "60"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_27",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "240 sonining 20% i neçaga teng?",
-  "options": [
-   "48",
-   "220",
-   "96",
-   "68"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_28",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "200 sonining 50% i neçaga teng?",
-  "options": [
-   "100",
-   "150",
-   "200",
-   "101"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_29",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "220 sonining 20% i neçaga teng?",
-  "options": [
-   "44",
-   "200",
-   "88",
-   "64"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat6_30",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Foizlar",
-  "question": "240 sonining 25% i neçaga teng?",
-  "options": [
-   "60",
-   "215",
-   "120",
-   "85"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_31",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "8x + 8 = 120. x = ?",
-  "options": [
-   "14",
-   "15",
-   "13",
-   "112"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_32",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "3x + 11 = 20. x = ?",
-  "options": [
-   "3",
-   "4",
-   "2",
-   "9"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_33",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "9x + 5 = 23. x = ?",
-  "options": [
-   "2",
-   "3",
-   "1",
-   "18"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_34",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "7x + 10 = 108. x = ?",
-  "options": [
-   "14",
-   "15",
-   "13",
-   "98"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_35",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "9x + 5 = 50. x = ?",
-  "options": [
-   "5",
-   "6",
-   "4",
-   "45"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_36",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "2x + 24 = 46. x = ?",
-  "options": [
-   "11",
-   "12",
-   "10",
-   "22"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_37",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "9x + 12 = 147. x = ?",
-  "options": [
-   "15",
-   "16",
-   "14",
-   "135"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_38",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "2x + 6 = 22. x = ?",
-  "options": [
-   "8",
-   "9",
-   "7",
-   "16"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_39",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "4x + 8 = 60. x = ?",
-  "options": [
-   "13",
-   "14",
-   "12",
-   "52"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat7_40",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Çiziqli tenglama",
-  "question": "4x + 2 = 46. x = ?",
-  "options": [
-   "11",
-   "12",
-   "10",
-   "44"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_41",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 9x + 8 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "8",
-   "1",
-   "9",
-   "10"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_42",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 8x + 15 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "5",
-   "3",
-   "8",
-   "15"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_43",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 17x + 66 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "11",
-   "6",
-   "17",
-   "66"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_44",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 15x + 50 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "10",
-   "5",
-   "15",
-   "50"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_45",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 5x + 6 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "3",
-   "2",
-   "5",
-   "6"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_46",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 10x + 21 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "7",
-   "3",
-   "10",
-   "21"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_47",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 13x + 22 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "11",
-   "2",
-   "13",
-   "22"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_48",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 16x + 63 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "9",
-   "7",
-   "16",
-   "63"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_49",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 15x + 54 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "9",
-   "6",
-   "15",
-   "54"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat8_50",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Kvadrat tenglama",
-  "question": "x² − 10x + 16 = 0 tenglamaning katta ildizini toping.",
-  "options": [
-   "8",
-   "2",
-   "10",
-   "16"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_51",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 7, d = 3 bölsa, a₁₄ = ?",
-  "options": [
-   "46",
-   "49",
-   "43",
-   "21"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_52",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 8, d = 3 bölsa, a₁₅ = ?",
-  "options": [
-   "50",
-   "53",
-   "47",
-   "23"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_53",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 2, d = 5 bölsa, a₁₀ = ?",
-  "options": [
-   "47",
-   "52",
-   "42",
-   "12"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_54",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 1, d = 6 bölsa, a₁₄ = ?",
-  "options": [
-   "79",
-   "85",
-   "73",
-   "15"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_55",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 5, d = 6 bölsa, a₁₃ = ?",
-  "options": [
-   "77",
-   "83",
-   "71",
-   "18"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_56",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 8, d = 4 bölsa, a₁₁ = ?",
-  "options": [
-   "48",
-   "52",
-   "44",
-   "19"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_57",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 3, d = 4 bölsa, a₁₁ = ?",
-  "options": [
-   "43",
-   "47",
-   "39",
-   "14"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_58",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 11, d = 4 bölsa, a₁₅ = ?",
-  "options": [
-   "67",
-   "71",
-   "63",
-   "26"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_59",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 8, d = 3 bölsa, a₁₆ = ?",
-  "options": [
-   "53",
-   "56",
-   "50",
-   "24"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat9_60",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Arifmetik progressiya",
-  "question": "a₁ = 8, d = 4 bölsa, a₆ = ?",
-  "options": [
-   "28",
-   "32",
-   "24",
-   "14"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_61",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_3(81) = ?",
-  "options": [
-   "4",
-   "5",
-   "3",
-   "6"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_62",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_5(125) = ?",
-  "options": [
-   "3",
-   "4",
-   "2",
-   "5"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_63",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_3(27) = ?",
-  "options": [
-   "3",
-   "4",
-   "2",
-   "5"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_64",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_3(81) = ?",
-  "options": [
-   "4",
-   "5",
-   "3",
-   "6"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_65",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_2(8) = ?",
-  "options": [
-   "3",
-   "4",
-   "2",
-   "5"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_66",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_2(32) = ?",
-  "options": [
-   "5",
-   "6",
-   "4",
-   "2"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_67",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_5(25) = ?",
-  "options": [
-   "2",
-   "3",
-   "1",
-   "5"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_68",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_5(625) = ?",
-  "options": [
-   "4",
-   "5",
-   "3",
-   "6"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_69",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_5(25) = ?",
-  "options": [
-   "2",
-   "3",
-   "1",
-   "5"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat10_70",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifm",
-  "question": "log_5(625) = ?",
-  "options": [
-   "4",
-   "5",
-   "3",
-   "6"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_71",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 7x^3 bölsa, f′(4) = ?",
-  "options": [
-   "336",
-   "448",
-   "112",
-   "55"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_72",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 3x^4 bölsa, f′(3) = ?",
-  "options": [
-   "324",
-   "243",
-   "81",
-   "111"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_73",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 5x^2 bölsa, f′(4) = ?",
-  "options": [
-   "40",
-   "80",
-   "20",
-   "13"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_74",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 5x^3 bölsa, f′(1) = ?",
-  "options": [
-   "15",
-   "5",
-   "8",
-   "16"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_75",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 6x^2 bölsa, f′(4) = ?",
-  "options": [
-   "48",
-   "96",
-   "24",
-   "14"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_76",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 5x^2 bölsa, f′(4) = ?",
-  "options": [
-   "40",
-   "80",
-   "20",
-   "13"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_77",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 6x^3 bölsa, f′(4) = ?",
-  "options": [
-   "288",
-   "384",
-   "96",
-   "54"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_78",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 2x^3 bölsa, f′(1) = ?",
-  "options": [
-   "6",
-   "2",
-   "5",
-   "7"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_79",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 6x^4 bölsa, f′(1) = ?",
-  "options": [
-   "24",
-   "6",
-   "10",
-   "25"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat11_80",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Hosila",
-  "question": "f(x) = 6x^2 bölsa, f′(1) = ?",
-  "options": [
-   "12",
-   "6",
-   "8",
-   "13"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
   "id": "p-bio-1-s4",
   "subject": "Biologiya",
   "grade": 5,
@@ -4495,891 +3445,6 @@
    "Qizil çökma tuşadi",
    "Gaz ajralib çiqadi",
    "Töq kök rang hosil böladi"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-1-s4",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Matematika. Bo'linish alomatlari",
-  "question": "Son 3 ga qoldiqsiz bo'linishi uchun uning qanday xususiyati bo'lishi kerak?",
-  "options": [
-   "Raqamlar yig'indisi 3 ga bo'linishi kerak",
-   "Oxirgi ikki raqami 3 ga bo'linishi kerak",
-   "Juft son bo'lishi kerak",
-   "Oxirgi raqami 3 bo'lishi kerak"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-2-s4",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Matematika. EKUB va EKUK",
-  "question": "24 va 36 sonlarining Eng Katta Umumiy Bo'luvchisini (EKUB) toping:",
-  "options": [
-   "72",
-   "12",
-   "6",
-   "24"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-3-s4",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Nisbat va proporsiya",
-  "question": "Proporsiyaning noma'lum hadini toping: x : 15 = 4 : 5",
-  "options": [
-   "20",
-   "10",
-   "12",
-   "16"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-4-s4",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Manfiy sonlar amallari",
-  "question": "Hisoblang: -15 - (-23) + (-8) = ?",
-  "options": [
-   "-30",
-   "-46",
-   "16",
-   "0"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-5-s4",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Algebra. Qisqa ko'paytirish formulalari",
-  "question": "Ikkita son yig'indisining kvadrati formulasini aniqlang: (a + b)² = ?",
-  "options": [
-   "a² + ab + b²",
-   "a² + 2ab + b²",
-   "a² + b²",
-   "a² - 2ab + b²"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-6-s4",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Geometriya. Uchburchak burchaklari",
-  "question": "Har qanday uchburchakning ichki burchaklari yig'indisi nechaga teng?",
-  "options": [
-   "360°",
-   "90°",
-   "180°",
-   "270°"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-7-s4",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Algebra. Kvadrat tenglama va Viyet teoremasi",
-  "question": "x² - 7x + 12 = 0 tenglamaning ildizlari yig'indisi va ko'paytmasini toping:",
-  "options": [
-   "x₁ + x₂ = 12, x₁ · x₂ = 7",
-   "x₁ + x₂ = -7, x₁ · x₂ = -12",
-   "x₁ + x₂ = -7, x₁ · x₂ = 12",
-   "x₁ + x₂ = 7, x₁ · x₂ = 12"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-8-s4",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Geometriya. Pifagor teoremasi",
-  "question": "To'g'ri burchakli uchburchakning katetlari 6 sm va 8 sm. Gipotenuzasi uzunligini toping:",
-  "options": [
-   "10 sm",
-   "14 sm",
-   "12 sm",
-   "9 sm"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-9-s4",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Algebra. Arifmetik progressiya",
-  "question": "Arifmetik progressiyada a₁ = 3, d = 4 bo'lsa, uning 10-hadi (a₁₀) nechaga teng?",
-  "options": [
-   "36",
-   "43",
-   "39",
-   "40"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-10-s4",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Algebra. Geometrik progressiya",
-  "question": "Geometrik progressiyada b₁ = 2, q = 3 bo'lsa, dastlabki 4 ta hadining yig'indisi (S₄) nechaga teng?",
-  "options": [
-   "54",
-   "81",
-   "78",
-   "80"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-11-s4",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Algebra. Trigonometrik ayniyatlar",
-  "question": "Asosiy trigonometrik ayniyat to'g'ri berilgan qatorni aniqlang:",
-  "options": [
-   "sin²α + cos²α = 1",
-   "sin²α - cos²α = 1",
-   "tgα · ctgα = 0",
-   "sinα + cosα = 1"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-12-s4",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Geometriya. Stereometriya aksiomalari",
-  "question": "Fazoda bir to'g'ri chiziqda yotmagan uchta nuqta orqali nechta tekislik o'tkazish mumkin?",
-  "options": [
-   "Ikkita tekislik",
-   "Faqat bitta tekislik",
-   "Uchta tekislik",
-   "Cheksiz ko'p tekislik"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-13-s4",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Algebra. Ko'rsatkichli tenglamalar",
-  "question": "Tenglamani yeching: 2^(x+3) = 64. x ning qiymati nechaga teng?",
-  "options": [
-   "6",
-   "4",
-   "2",
-   "3"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-14-s4",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Algebra. Logarifm xossalari",
-  "question": "Hisoblang: log₂ 32 - log₃ 27 = ?",
-  "options": [
-   "2",
-   "1",
-   "3",
-   "5"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-15-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Algebra. Hosila tushunchasi",
-  "question": "f(x) = 3x⁴ - 5x² + 7 funksiyaning hosilasini toping:",
-  "options": [
-   "f'(x) = 12x⁴ - 5x",
-   "f'(x) = 12x³ - 10x",
-   "f'(x) = 7x³ - 10x",
-   "f'(x) = 12x³ - 10x + 7"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-16-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Algebra. Boshlang'ich funksiya va integral",
-  "question": "f(x) = 3x² funksiyaning boshlang'ich funksiyalari to'plami qaysi?",
-  "options": [
-   "F(x) = 6x + C",
-   "F(x) = 3x³ + C",
-   "F(x) = x³ + C",
-   "F(x) = x² + C"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-17-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Geometriya. Silindr hajmi",
-  "question": "Asosining radiusi R = 3 sm, balandligi H = 5 sm bo'lgan silindr hajmini toping:",
-  "options": [
-   "45π sm³",
-   "15π sm³",
-   "90π sm³",
-   "30π sm³"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-18-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Geometriya. Konus hajmi",
-  "question": "Asosining yuzi S = 18 sm², balandligi H = 7 sm bo'lgan konusning hajmini toping:",
-  "options": [
-   "63 sm³",
-   "42 sm³",
-   "36 sm³",
-   "126 sm³"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-19-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Algebra. Ehtimollar nazariyasi",
-  "question": "O'yin suyagi (kubik) bir marta tashlanganda juft son tushish ehtimolligini toping:",
-  "options": [
-   "1/6",
-   "2/3",
-   "1/2 (yoki 0.5)",
-   "1/3"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-20-s4",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Geometriya. Shar hajmi va yuzasi",
-  "question": "Radiusi R bo'lgan sharning to'la sirtining yuzasi qaysi formula orqali hisoblanadi?",
-  "options": [
-   "S = 2πR²",
-   "S = (4/3)πR³",
-   "S = πR²",
-   "S = 4πR²"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-21-s5",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Matematika. Oddiy kasrlar",
-  "question": "Surati maxrajidan kichik bo'lgan kasr qanday kasr deb ataladi?",
-  "options": [
-   "To'g'ri kasr",
-   "Noto'g'ri kasr",
-   "Aralash kasr",
-   "O'nli kasr"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-22-s5",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Geometriya. Burchaklar",
-  "question": "90 gradusdan kichik bo'lgan burchak qanday burchak deb ataladi?",
-  "options": [
-   "To'g'ri burchak",
-   "O'tkir burchak",
-   "O'tmas burchak",
-   "Yoyiq burchak"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-23-s5",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Manfiy sonlar ustida amallar",
-  "question": "Hisoblang: -15 + (-27) = ?",
-  "options": [
-   "42",
-   "12",
-   "-42",
-   "-12"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-24-s5",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Foizlar",
-  "question": "200 sonining 25 foizi (choragi) nechaga teng?",
-  "options": [
-   "25",
-   "75",
-   "100",
-   "50"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-25-s5",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Geometriya. Uchburchak ichki burchaklari",
-  "question": "Ixtiyoriy uchburchakning ichki burchaklari yig'indisi necha gradusga teng?",
-  "options": [
-   "360°",
-   "180°",
-   "90°",
-   "270°"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-26-s5",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Algebra. Birhadlar",
-  "question": "Birhadning koeffitsiyentini toping: -7x²y³",
-  "options": [
-   "7",
-   "5",
-   "-7",
-   "-1"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-27-s5",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Geometriya. Vertikal burchaklar",
-  "question": "Vertikal burchaklar haqidagi qaysi tasdiq to'g'ri?",
-  "options": [
-   "Vertikal burchaklar doimo o'tkir bo'ladi",
-   "Vertikal burchaklar yig'indisi doimo 180° ga teng",
-   "Biri ikkinchisidan doimo 90° ga katta",
-   "Vertikal burchaklar o'zaro teng"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-28-s5",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Algebra. Qisqa ko'paytirish formulalari",
-  "question": "(a - b)² ifodaning yoyilmasi to'g'ri ko'rsatilgan qatorni toping:",
-  "options": [
-   "a² - 2ab + b²",
-   "a² - b²",
-   "a² - ab + b²",
-   "a² + 2ab + b²"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-29-s5",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Geometriya. Pifagor teoremasi",
-  "question": "To'g'ri burchakli uchburchakning katetlari 6 sm va 8 sm bo'lsa, uning gipotenuzasi uzunligini toping:",
-  "options": [
-   "14 sm",
-   "12 sm",
-   "10 sm",
-   "9 sm"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-30-s5",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Proporsiya",
-  "question": "Proporsiyaning noma'lum hadini toping: x / 12 = 5 / 4",
-  "options": [
-   "16",
-   "20",
-   "10",
-   "15"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-31-s5",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Algebra. Kvadrat tenglama diskriminanti",
-  "question": "ax² + bx + c = 0 kvadrat tenglama diskriminanti D < 0 bo'lsa, tenglama nechta haqiqiy ildizga ega?",
-  "options": [
-   "Haqiqiy ildizga ega emas",
-   "Cheksiz ko'p ildizga ega",
-   "Bitta karrali ildizga ega",
-   "Ikkita turli haqiqiy ildizga ega"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-32-s5",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Algebra. Viyet teoremasi",
-  "question": "x² - 9x + 20 = 0 keltirilgan kvadrat tenglamaning ildizlari yig'indisi va ko'paytmasi nimaga teng?",
-  "options": [
-   "x₁ + x₂ = -9, x₁ * x₂ = 20",
-   "x₁ + x₂ = 9, x₁ * x₂ = 20",
-   "x₁ + x₂ = -20, x₁ * x₂ = -9",
-   "x₁ + x₂ = 20, x₁ * x₂ = 9"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-33-s5",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Geometriya. Trapetsiya o'rta chizig'i",
-  "question": "Asoslari 7 sm va 13 sm bo'lgan trapetsiyaning o'rta chizig'i uzunligini toping:",
-  "options": [
-   "9 sm",
-   "12 sm",
-   "11 sm",
-   "10 sm"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-34-s5",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Algebra. Arifmetik progressiya",
-  "question": "Birinchi hadi a₁ = 3, ayirmasi d = 4 bo'lgan arifmetik progressiyaning 10-hadini toping:",
-  "options": [
-   "39",
-   "43",
-   "36",
-   "40"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-35-s5",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Geometriya. Aylanaga o'tkazilgan urinma",
-  "question": "Aylana radiusi va urinish nuqtasiga o'tkazilgan urinma orasidagi burchak necha gradus?",
-  "options": [
-   "60°",
-   "90° (to'g'ri burchak)",
-   "45°",
-   "180°"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-37-s5",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Trigonometriya. Asosiy ayniyat",
-  "question": "Agar sin α = 3/5 va α burchak I chorakka tegishli bo'lsa, cos α ning qiymatini toping:",
-  "options": [
-   "4/5",
-   "5/4",
-   "3/4",
-   "-4/5"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-38-s5",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Algebra. Ko'rsatkichli tenglama",
-  "question": "Tenglamani yeching: 4^(x+1) = 64",
-  "options": [
-   "x = 3",
-   "x = 2",
-   "x = 4",
-   "x = 1"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-39-s5",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Matematik analiz. Hosila",
-  "question": "f(x) = 3x³ - 5x² + 4x - 7 funksiyaning hosilasi f'(x) ni toping:",
-  "options": [
-   "9x² - 10x - 7",
-   "6x² - 5x + 4",
-   "9x² - 10x + 4",
-   "3x² - 10x + 4"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-40-s5",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Stereometriya. Silindr hajmi",
-  "question": "Asosining radiusi R = 3 sm, balandligi H = 5 sm bo'lgan silindrning hajmini toping (V = πR²H):",
-  "options": [
-   "15π sm³",
-   "90π sm³",
-   "30π sm³",
-   "45π sm³"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-41-s6",
-  "subject": "Matematika",
-  "grade": 5,
-  "topic": "Matematika. Töğri törtburçak yuzi",
-  "question": "Eni a = 7 sm, böyi b = 9 sm bölgan töğri törtburçakning yuzini toping:",
-  "options": [
-   "63 sm²",
-   "56 sm²",
-   "81 sm²",
-   "32 sm²"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-42-s6",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Sonning moduli",
-  "question": "|-17| ning qiymatini toping:",
-  "options": [
-   "1",
-   "17",
-   "-17",
-   "0"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-43-s6",
-  "subject": "Matematika",
-  "grade": 6,
-  "topic": "Matematika. Koordinata töğri çiziği",
-  "question": "Koordinata töğri çiziğida sanoq boşi nuqtasining koordinatasi neçaga teng?",
-  "options": [
-   "10",
-   "-1",
-   "0",
-   "1"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-44-s6",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Geometriya. Teng yonli uçburçak",
-  "question": "Teng yonli uçburçakning asosi burçaklari haqidagi qaysi tasdiq töğri?",
-  "options": [
-   "Uçala burçagi 60° ga teng böladi",
-   "Asosidagi burçaklar yiğindisi 90° ga teng",
-   "Asosidagi burçaklari doimo töğri burçak böladi",
-   "Asosidagi burçaklari özaro teng"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-45-s6",
-  "subject": "Matematika",
-  "grade": 7,
-  "topic": "Algebra. Birhadlar köpaytmasi",
-  "question": "Köpaytiring: (3x²y) * (4xy³)",
-  "options": [
-   "12x²y³",
-   "12x³y⁴",
-   "7x³y⁴",
-   "12x⁴y³"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-46-s6",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Geometriya. Parallelogramm xossasi",
-  "question": "Parallelogrammning qarama-qarşi tomonlari va burçaklari haqidagi töğri xossa qaysi?",
-  "options": [
-   "Diagonallari teng va kesişiş nuqtasida töğri burçak hosil qiladi",
-   "Qöşni tomonlari teng va qarama-qarşi burçaklari yiğindisi 180°",
-   "Qarama-qarşi tomonlari teng va qarama-qarşi burçaklari ham teng",
-   "Barça burçaklari töğri va diagonallari burçak bissektrisalari"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-47-s6",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Algebra. Kvadrat ildiz",
-  "question": "Hisoblang: √144 = ?",
-  "options": [
-   "14",
-   "11",
-   "16",
-   "12"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-48-s6",
-  "subject": "Matematika",
-  "grade": 8,
-  "topic": "Geometriya. Romb yuzi",
-  "question": "Diagonallari d₁ = 8 sm va d₂ = 10 sm bölgan rombning yuzini toping:",
-  "options": [
-   "40 sm²",
-   "20 sm²",
-   "36 sm²",
-   "80 sm²"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-49-s6",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Algebra. Tengsizliklar tizimi",
-  "question": "Tengsizliklar tizimini yeçing: { 2x + 4 > 0; x - 5 < 0 }",
-  "options": [
-   "-5 < x < 2",
-   "x < -2; x > 5",
-   "-2 < x < 5",
-   "-2 < x ≤ 5"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-50-s6",
-  "subject": "Matematika",
-  "grade": 9,
-  "topic": "Geometriya. Uçburçak yuzi (Geron formulasi)",
-  "question": "Tomonlari 5 sm, 6 sm va 7 sm bölgan uçburçakning yarim perimetri (p) neçaga teng?",
-  "options": [
-   "18 sm",
-   "8 sm",
-   "12 sm",
-   "9 sm"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-51-s6",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Logarifmlar. Asosiy xossasi",
-  "question": "Hisoblang: log₂ 32 = ?",
-  "options": [
-   "5",
-   "4",
-   "16",
-   "6"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-52-s6",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Trigonometriya. Qöşiş formulalari",
-  "question": "sin(α + β) ifodaning yoyilmasi qaysi?",
-  "options": [
-   "cos α cos β - sin α sin β",
-   "sin α cos β + cos α sin β",
-   "cos α cos β + sin α sin β",
-   "sin α cos β - cos α sin β"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-53-s6",
-  "subject": "Matematika",
-  "grade": 10,
-  "topic": "Stereometriya. Töğri törtburçakli parallelepiped",
-  "question": "Ölçamlari 3 sm, 4 sm va 5 sm bölgan töğri törtburçakli parallelepipedning hajmini toping:",
-  "options": [
-   "47 sm³",
-   "120 sm³",
-   "94 sm³",
-   "60 sm³"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-54-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Kombinatorika. Örinlaştirişlar",
-  "question": "4 ta elementdan 2 tadan örinlaştirişlar soni A₄² neçaga teng?",
-  "options": [
-   "12",
-   "8",
-   "24",
-   "6"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-55-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Ehtimollar nazariyasi",
-  "question": "Öyin soqqasi bir marta taşlanganda juft son (2, 4, 6) tuşişi ehtimolligi qança?",
-  "options": [
-   "1/3",
-   "1/2",
-   "1/6",
-   "2/3"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-56-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Matematik analiz. Aniq integral",
-  "question": "Integrallang: ∫₀² (3x²) dx = ?",
-  "options": [
-   "12",
-   "6",
-   "8",
-   "4"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-57-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Matematik analiz. Funksiyaning kritik nuqtasi",
-  "question": "f(x) = x³ - 3x funksiyaning hosilasi nolga teng böladigan ekstremum nuqtalarini toping:",
-  "options": [
-   "x = ±1",
-   "x = 0",
-   "x = ±3",
-   "x = ±√3"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-58-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Stereometriya. Konus hajmi",
-  "question": "Asosining radiusi R = 6 sm, balandligi H = 8 sm bölgan konusning yasovçisi (L) va hajmi (V) qançaga teng?",
-  "options": [
-   "L = 12 sm; V = 192π sm³",
-   "L = 10 sm; V = 96π sm³",
-   "L = 10 sm; V = 48π sm³",
-   "L = 14 sm; V = 288π sm³"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-59-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Algebra. Logarifmik tenglama",
-  "question": "Tenglamani yeçing: log₃(x² - 7) = 2",
-  "options": [
-   "x = 4",
-   "x = ±3",
-   "x = ±4",
-   "x = 16"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-mat-60-s6",
-  "subject": "Matematika",
-  "grade": 11,
-  "topic": "Vektorlar. Vektorlarning skalyar köpaytmasi",
-  "question": "a(3; 4) va b(4; -3) vektorlarining skalyar köpaytmasini va ular orasidagi burçakni aniqlang:",
-  "options": [
-   "Skalyar köpaytma 24 ga teng, burçak 0° (yönalişdoş)",
-   "Skalyar köpaytma 25 ga teng, burçak 45° (ötkir burçak)",
-   "Skalyar köpaytma -1 ga teng, burçak 180° (qarama-qarşi)",
-   "Skalyar köpaytma 0 ga teng, burçak 90° (perpendikulyar)"
   ],
   "correct": 3,
   "source": "pedagog.umamatov.uz savollar bazasi"
@@ -9316,5 +7381,2147 @@
   ],
   "correct": 0,
   "source": "11-sinf Ingliz tili programmasi asosida"
+ },
+ {
+  "id": "m5-01",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Natural sonlar",
+  "question": "3 405 + 2 698 ni hisoblang.",
+  "options": [
+   "6 103",
+   "5 103",
+   "6 093",
+   "6 113"
+  ],
+  "correct": 0,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-02",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Natural sonlar",
+  "question": "125 · 48 köpaytmani toping.",
+  "options": [
+   "5 000",
+   "6 000",
+   "6 480",
+   "1 500"
+  ],
+  "correct": 1,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-03",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Natural sonlar",
+  "question": "7 344 : 24 ni hisoblang.",
+  "options": [
+   "36",
+   "360",
+   "306",
+   "316"
+  ],
+  "correct": 2,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-04",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Amallar tartibi",
+  "question": "120 − 15 · (3 + 4) ifodaning qiymatini toping.",
+  "options": [
+   "735",
+   "15",
+   "79",
+   "105"
+  ],
+  "correct": 1,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-05",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Tenglama",
+  "question": "x · 17 = 612 tenglamani yeçing.",
+  "options": [
+   "595",
+   "629",
+   "36",
+   "26"
+  ],
+  "correct": 2,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-06",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Oddiy kasrlar",
+  "question": "Kasrlarni qöşing: 2/9 + 5/9",
+  "options": [
+   "7/18",
+   "7/9",
+   "10/9",
+   "3/9"
+  ],
+  "correct": 1,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-07",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Oddiy kasrlar",
+  "question": "Qaysi kasr eng katta?",
+  "options": [
+   "2/3",
+   "1/2",
+   "5/6",
+   "3/4"
+  ],
+  "correct": 2,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-08",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Önli kasrlar",
+  "question": "4,7 + 2,56 ni hisoblang.",
+  "options": [
+   "3,03",
+   "7,26",
+   "6,63",
+   "72,6"
+  ],
+  "correct": 1,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-09",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Önli kasrlar",
+  "question": "12,6 · 10 nimaga teng?",
+  "options": [
+   "1,26",
+   "12,60",
+   "126",
+   "1 260"
+  ],
+  "correct": 2,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-10",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Foiz",
+  "question": "240 ning 25 % i neçaga teng?",
+  "options": [
+   "25",
+   "48",
+   "96",
+   "60"
+  ],
+  "correct": 3,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-11",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Geometriya",
+  "question": "Töğri törtburçakning böyi 14 sm, eni 9 sm. Perimetrini toping.",
+  "options": [
+   "23 sm",
+   "126 sm",
+   "46 sm",
+   "37 sm"
+  ],
+  "correct": 2,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-12",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Hajm",
+  "question": "Qirrasi 5 sm bölgan kubning hajmini toping.",
+  "options": [
+   "25 sm³",
+   "15 sm³",
+   "150 sm³",
+   "125 sm³"
+  ],
+  "correct": 3,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-13",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Örta arifmetik",
+  "question": "18, 22, 26 va 30 sonlarining örta arifmetigini toping.",
+  "options": [
+   "24",
+   "22",
+   "26",
+   "96"
+  ],
+  "correct": 0,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-14",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Ölçov birliklari",
+  "question": "3 soat 25 daqiqa neça daqiqa?",
+  "options": [
+   "325 daqiqa",
+   "185 daqiqa",
+   "85 daqiqa",
+   "205 daqiqa"
+  ],
+  "correct": 3,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-15",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "TIMSS uslubi: kasr",
+  "question": "Rasmdagi şaklning qanday qismi böyalgan?",
+  "options": [
+   "3/5",
+   "3/8",
+   "5/8",
+   "1/3"
+  ],
+  "correct": 1,
+  "source": "5-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m5-1.png"
+  ]
+ },
+ {
+  "id": "m5-16",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "TIMSS uslubi: ma’lumotlar",
+  "question": "Diagrammaga qarang. Dekabrda kitob öqiganlar oktyabrdagidan neça marta köp?",
+  "options": [
+   "2 marta",
+   "12 marta",
+   "3 marta",
+   "1,5 marta"
+  ],
+  "correct": 0,
+  "source": "5-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m5-2.png"
+  ]
+ },
+ {
+  "id": "m5-17",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "PISA uslubi: xarid",
+  "question": "1 kg olma 14 000 söm. Lola 2,5 kg olma olib, 50 000 söm berdi. Qancha qaytim oladi?",
+  "options": [
+   "15 000 söm",
+   "35 000 söm",
+   "22 000 söm",
+   "36 000 söm"
+  ],
+  "correct": 0,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-18",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Poyezd soat 07:45 da yölga çiqib, 10:20 da manzilga yetdi. U qancha vaqt yurgan?",
+  "options": [
+   "3 soat 25 daqiqa",
+   "2 soat 75 daqiqa",
+   "2 soat 25 daqiqa",
+   "2 soat 35 daqiqa"
+  ],
+  "correct": 3,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-19",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Bir quti boyoq 12 m² yuzaga yetadi. 50 m² devorni boyaş uçun kamida neça quti kerak?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "38"
+  ],
+  "correct": 0,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m5-20",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Qonuniyat",
+  "question": "1, 4, 9, 16, 25, ... ketma-ketlikning keyingi sonini toping.",
+  "options": [
+   "34",
+   "30",
+   "49",
+   "36"
+  ],
+  "correct": 3,
+  "source": "5-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-01",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Manfiy sonlar",
+  "question": "−8 + 13 ni hisoblang.",
+  "options": [
+   "−5",
+   "5",
+   "21",
+   "−21"
+  ],
+  "correct": 1,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-02",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Manfiy sonlar",
+  "question": "−6 · (−7) nimaga teng?",
+  "options": [
+   "42",
+   "−42",
+   "−13",
+   "13"
+  ],
+  "correct": 0,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-03",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Manfiy sonlar",
+  "question": "−15 − (−9) ni hisoblang.",
+  "options": [
+   "−24",
+   "6",
+   "24",
+   "−6"
+  ],
+  "correct": 3,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-04",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Bölinuvçanlik",
+  "question": "36 va 48 sonlarining EKUBini toping.",
+  "options": [
+   "6",
+   "24",
+   "12",
+   "144"
+  ],
+  "correct": 2,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-05",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Bölinuvçanlik",
+  "question": "6 va 8 sonlarining EKUKini toping.",
+  "options": [
+   "48",
+   "24",
+   "14",
+   "2"
+  ],
+  "correct": 1,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-06",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Bölinuvçanlik",
+  "question": "Qaysi son 9 ga qoldiqsiz bölinadi?",
+  "options": [
+   "739",
+   "619",
+   "482",
+   "738"
+  ],
+  "correct": 3,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-07",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Oddiy kasrlar",
+  "question": "3/4 · 8/9 ni hisoblang.",
+  "options": [
+   "11/13",
+   "2/3",
+   "27/32",
+   "3/2"
+  ],
+  "correct": 1,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-08",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Oddiy kasrlar",
+  "question": "5/6 : 5/12 ni hisoblang.",
+  "options": [
+   "1/2",
+   "25/72",
+   "10",
+   "2"
+  ],
+  "correct": 3,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-09",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Proporsiya",
+  "question": "x : 12 = 5 : 3 proporsiyadan x ni toping.",
+  "options": [
+   "7,2",
+   "1,25",
+   "20",
+   "180"
+  ],
+  "correct": 2,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-10",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Foiz",
+  "question": "Sonning 30 % i 45 ga teng. Sonni toping.",
+  "options": [
+   "13,5",
+   "150",
+   "75",
+   "135"
+  ],
+  "correct": 1,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-11",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Tenglama",
+  "question": "3x − 7 = 14 tenglamani yeçing.",
+  "options": [
+   "21",
+   "3",
+   "−7",
+   "7"
+  ],
+  "correct": 3,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-12",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Algebraik ifoda",
+  "question": "5a − 2a + 4a ifodani soddalaştiring.",
+  "options": [
+   "7a",
+   "11a",
+   "3a",
+   "7a³"
+  ],
+  "correct": 0,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-13",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Aylana",
+  "question": "Radiusi 5 sm bölgan aylana uzunligini toping (π ≈ 3,14).",
+  "options": [
+   "31,4 sm",
+   "15,7 sm",
+   "78,5 sm",
+   "62,8 sm"
+  ],
+  "correct": 0,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-14",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Modul",
+  "question": "|−12| + |5| nimaga teng?",
+  "options": [
+   "−17",
+   "7",
+   "17",
+   "−7"
+  ],
+  "correct": 2,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-15",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "TIMSS uslubi: son öqi",
+  "question": "Son öqida A va B nuqtalar orasidagi masofa neçaga teng?",
+  "options": [
+   "7",
+   "1",
+   "4",
+   "−7"
+  ],
+  "correct": 0,
+  "source": "6-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m6-1.png"
+  ]
+ },
+ {
+  "id": "m6-16",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "TIMSS uslubi: diagramma",
+  "question": "Diagrammaga qarang. 200 öquvçidan neçtasi maktabga piyoda keladi?",
+  "options": [
+   "35",
+   "70",
+   "80",
+   "50"
+  ],
+  "correct": 1,
+  "source": "6-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m6-2.png"
+  ]
+ },
+ {
+  "id": "m6-17",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "PISA uslubi: masştab",
+  "question": "Xaritada 1 sm joyda 5 km ga töğri keladi. Xaritadagi 6,4 sm masofa joyda qancha?",
+  "options": [
+   "11,4 km",
+   "30 km",
+   "32 km",
+   "3,2 km"
+  ],
+  "correct": 2,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-18",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "PISA uslubi: çegirma",
+  "question": "Narxi 80 000 söm bölgan köylak 15 % arzonlaştirildi. Yangi narxni toping.",
+  "options": [
+   "68 000 söm",
+   "65 000 söm",
+   "12 000 söm",
+   "92 000 söm"
+  ],
+  "correct": 0,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-19",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "PISA uslubi: harorat",
+  "question": "Ertalab harorat −4 °C edi, tuşda 11 °C ga kötarildi. Tuşda harorat neça gradus böldi?",
+  "options": [
+   "15 °C",
+   "−15 °C",
+   "−7 °C",
+   "7 °C"
+  ],
+  "correct": 3,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m6-20",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Teskari proporsiya",
+  "question": "4 işçi bir işni 6 kunda bajaradi. Şu işni 8 işçi neça kunda bajaradi?",
+  "options": [
+   "12 kun",
+   "4 kun",
+   "3 kun",
+   "2 kun"
+  ],
+  "correct": 2,
+  "source": "6-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-01",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Daraja",
+  "question": "2³ · 2⁴ nimaga teng?",
+  "options": [
+   "2¹²",
+   "4⁷",
+   "2⁷",
+   "2"
+  ],
+  "correct": 2,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-02",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Daraja",
+  "question": "(a³)⁵ ni daraja körinişida yozing.",
+  "options": [
+   "a⁸",
+   "a²",
+   "a³⁵",
+   "a¹⁵"
+  ],
+  "correct": 3,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-03",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Qisqa köpaytiriş",
+  "question": "(x + 5)² ni yoying.",
+  "options": [
+   "x² + 25",
+   "x² + 5x + 25",
+   "x² + 10x + 25",
+   "x² + 10x + 10"
+  ],
+  "correct": 2,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-04",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Qisqa köpaytiriş",
+  "question": "a² − 49 ni köpaytuvçilarga ajrating.",
+  "options": [
+   "(a − 7)²",
+   "(a − 7)(a + 7)",
+   "(a + 7)²",
+   "(a − 49)(a + 1)"
+  ],
+  "correct": 1,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-05",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Köphadlar",
+  "question": "3x(2x − 4) ifodani qavssiz yozing.",
+  "options": [
+   "6x − 12x",
+   "6x² − 12x",
+   "5x² − 7x",
+   "6x² − 4"
+  ],
+  "correct": 1,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-06",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Çiziqli tenglama",
+  "question": "5x − 3 = 2x + 12 tenglamani yeçing.",
+  "options": [
+   "5",
+   "3",
+   "15",
+   "−5"
+  ],
+  "correct": 0,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-07",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Çiziqli funksiya",
+  "question": "y = 3x − 4 funksiyaning x = 5 dagi qiymatini toping.",
+  "options": [
+   "11",
+   "19",
+   "4",
+   "−11"
+  ],
+  "correct": 0,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-08",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Çiziqli funksiya",
+  "question": "y = 2x + 6 grafigi Ox öqini qaysi nuqtada kesadi?",
+  "options": [
+   "(−3; 0)",
+   "(3; 0)",
+   "(0; 6)",
+   "(6; 0)"
+  ],
+  "correct": 0,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-09",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Tenglamalar sistemasi",
+  "question": "x + y = 9 va x − y = 3 sistemaning yeçimini toping.",
+  "options": [
+   "(3; 6)",
+   "(9; 3)",
+   "(5; 4)",
+   "(6; 3)"
+  ],
+  "correct": 3,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-10",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Köpaytuvçilarga ajratiş",
+  "question": "6x² + 9x ni köpaytuvçilarga ajrating.",
+  "options": [
+   "3x(2x + 9)",
+   "x(6x + 3)",
+   "9x(x + 1)",
+   "3x(2x + 3)"
+  ],
+  "correct": 3,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-11",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Geometriya",
+  "question": "Qöşni burçaklardan biri 65°. İkkinçisini toping.",
+  "options": [
+   "25°",
+   "65°",
+   "115°",
+   "295°"
+  ],
+  "correct": 2,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-12",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Uçburçak",
+  "question": "Teng yonli uçburçakning uçidagi burçagi 40°. Asosidagi burçagini toping.",
+  "options": [
+   "40°",
+   "140°",
+   "50°",
+   "70°"
+  ],
+  "correct": 3,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-13",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Parallel çiziqlar",
+  "question": "İkki parallel töğri çiziqni kesuvçi kesib ötganda hosil bölgan iççi almaşinuvçi burçaklar qanday böladi?",
+  "options": [
+   "Yiğindisi 90°",
+   "Teng",
+   "Yiğindisi 180°",
+   "Har doim 45°"
+  ],
+  "correct": 1,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-14",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Statistika",
+  "question": "3, 7, 7, 9, 14 qatorining medianasini toping.",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "11"
+  ],
+  "correct": 0,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-15",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "TIMSS uslubi: uçburçak",
+  "question": "Rasmdagi x burçakni toping.",
+  "options": [
+   "70°",
+   "110°",
+   "60°",
+   "80°"
+  ],
+  "correct": 0,
+  "source": "7-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m7-1.png"
+  ]
+ },
+ {
+  "id": "m7-16",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "PISA uslubi: grafik",
+  "question": "Grafikka qarang. Avtomobilning tezligi qancha?",
+  "options": [
+   "180 km/soat",
+   "30 km/soat",
+   "60 km/soat",
+   "90 km/soat"
+  ],
+  "correct": 2,
+  "source": "7-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m7-2.png"
+  ]
+ },
+ {
+  "id": "m7-17",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "PISA uslubi: tarif",
+  "question": "Telefon tarifi: oyiga 20 000 söm va har bir GB uçun 3 000 söm. 8 GB işlatilsa, qancha tölanadi?",
+  "options": [
+   "24 000 söm",
+   "184 000 söm",
+   "44 000 söm",
+   "31 000 söm"
+  ],
+  "correct": 2,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-18",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "PISA uslubi: foiz",
+  "question": "Mahsulot narxi 50 000 sömdan 60 000 sömga kötarildi. Narx neça foizga oşgan?",
+  "options": [
+   "10 %",
+   "20 %",
+   "12 %",
+   "120 %"
+  ],
+  "correct": 1,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-19",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Ehtimollik",
+  "question": "Qopda 3 ta qizil va 7 ta kök şar bor. Tavakkaliga olingan şarning qizil bölişi ehtimoli qancha?",
+  "options": [
+   "0,7",
+   "3/7",
+   "0,5",
+   "0,3"
+  ],
+  "correct": 3,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m7-20",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Qisqa köpaytiriş",
+  "question": "101² − 99² ni qulay usulda hisoblang.",
+  "options": [
+   "4",
+   "400",
+   "200",
+   "40"
+  ],
+  "correct": 1,
+  "source": "7-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-01",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Kvadrat ildiz",
+  "question": "√144 + √25 nimaga teng?",
+  "options": [
+   "17",
+   "13",
+   "169",
+   "7"
+  ],
+  "correct": 0,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-02",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Kvadrat ildiz",
+  "question": "√50 ni soddalaştiring.",
+  "options": [
+   "2√5",
+   "25√2",
+   "5√2",
+   "10√5"
+  ],
+  "correct": 2,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-03",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Kvadrat tenglama",
+  "question": "x² − 5x + 6 = 0 tenglamaning ildizlarini toping.",
+  "options": [
+   "−2 va −3",
+   "1 va 6",
+   "−1 va 6",
+   "2 va 3"
+  ],
+  "correct": 3,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-04",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Viyet teoremasi",
+  "question": "x² + 4x − 5 = 0 tenglama ildizlari yiğindisini toping.",
+  "options": [
+   "−4",
+   "4",
+   "−5",
+   "5"
+  ],
+  "correct": 0,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-05",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Diskriminant",
+  "question": "2x² − 3x + 5 = 0 tenglama neçta haqiqiy ildizga ega?",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "Çeksiz köp"
+  ],
+  "correct": 2,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-06",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Tengsizlik",
+  "question": "3x − 7 > 8 tengsizlikni yeçing.",
+  "options": [
+   "x < 5",
+   "x > 5",
+   "x > 1/3",
+   "x > 15"
+  ],
+  "correct": 1,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-07",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Algebraik kasrlar",
+  "question": "(x² − 9)/(x + 3) kasrni qisqartiring (x ≠ −3).",
+  "options": [
+   "x + 3",
+   "x − 9",
+   "x",
+   "x − 3"
+  ],
+  "correct": 3,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-08",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Manfiy körsatkiç",
+  "question": "2⁻³ ning qiymatini toping.",
+  "options": [
+   "−8",
+   "−6",
+   "1/6",
+   "1/8"
+  ],
+  "correct": 3,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-09",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Standart şakl",
+  "question": "0,00045 sonini standart şaklda yozing.",
+  "options": [
+   "4,5·10⁴",
+   "45·10⁻⁴",
+   "4,5·10⁻³",
+   "4,5·10⁻⁴"
+  ],
+  "correct": 3,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-10",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Törtburçaklar",
+  "question": "Parallelogrammning bir burçagi 70°. Unga qöşni burçagi neçaga teng?",
+  "options": [
+   "110°",
+   "70°",
+   "20°",
+   "290°"
+  ],
+  "correct": 0,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-11",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Yuza",
+  "question": "Rombning diagonallari 10 sm va 8 sm. Yuzini toping.",
+  "options": [
+   "80 sm²",
+   "18 sm²",
+   "20 sm²",
+   "40 sm²"
+  ],
+  "correct": 3,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-12",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Yuza",
+  "question": "Uçburçakning asosi 12 sm, balandligi 7 sm. Yuzini toping.",
+  "options": [
+   "84 sm²",
+   "42 sm²",
+   "19 sm²",
+   "38 sm²"
+  ],
+  "correct": 1,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-13",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Funksiya",
+  "question": "y = 12/x funksiyaning grafigi qaysi nuqtadan ötadi?",
+  "options": [
+   "(3; 5)",
+   "(3; 4)",
+   "(2; 10)",
+   "(12; 12)"
+  ],
+  "correct": 1,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-14",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Statistika",
+  "question": "4, 6, 8, 10, 12 sonlarining örta arifmetigi neçaga teng?",
+  "options": [
+   "8",
+   "10",
+   "7",
+   "40"
+  ],
+  "correct": 0,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-15",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "TIMSS uslubi: Pifagor",
+  "question": "Rasmdagi töğri burçakli uçburçakning x tomonini toping.",
+  "options": [
+   "14 sm",
+   "10 sm",
+   "12 sm",
+   "100 sm"
+  ],
+  "correct": 1,
+  "source": "8-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m8-1.png"
+  ]
+ },
+ {
+  "id": "m8-16",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "PISA uslubi: yer maydoni",
+  "question": "Rasmda asoslari 12 m va 6 m, balandligi 4 m bölgan trapetsiya şaklidagi maydon berilgan. Yuzini toping.",
+  "options": [
+   "72 m²",
+   "22 m²",
+   "36 m²",
+   "48 m²"
+  ],
+  "correct": 2,
+  "source": "8-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m8-2.png"
+  ]
+ },
+ {
+  "id": "m8-17",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "PISA uslubi: moliya",
+  "question": "Omonatga 2 000 000 söm yiliga 20 % bilan qöyildi. Bir yildan söng hisobda qancha pul böladi?",
+  "options": [
+   "2 400 000 söm",
+   "2 020 000 söm",
+   "400 000 söm",
+   "2 200 000 söm"
+  ],
+  "correct": 0,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-18",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "5 m uzunlikdagi narvon devorga tirab qöyilgan, uning pastki uçi devordan 3 m uzoqda. Narvon devorning qanday balandligiga yetadi?",
+  "options": [
+   "2 m",
+   "4 m",
+   "8 m",
+   "√34 m"
+  ],
+  "correct": 1,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-19",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Ehtimollik",
+  "question": "Öyin kubigi taşlanganda juft son tuşiş ehtimolini toping.",
+  "options": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "correct": 2,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m8-20",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Harakatga doir masala",
+  "question": "Avtomobil 240 km yölni 80 km/soat tezlikda borib, 60 km/soat tezlikda qaytdi. Butun safarga neça soat ketdi?",
+  "options": [
+   "6 soat",
+   "3,5 soat",
+   "7 soat",
+   "8 soat"
+  ],
+  "correct": 2,
+  "source": "8-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-01",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Kvadrat funksiya",
+  "question": "y = x² − 6x + 5 parabola uçining abssissasini toping.",
+  "options": [
+   "−3",
+   "6",
+   "3",
+   "5"
+  ],
+  "correct": 2,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-02",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Kvadrat tengsizlik",
+  "question": "x² − 4x − 5 < 0 tengsizlikni yeçing.",
+  "options": [
+   "(−5; 1)",
+   "(−1; 5)",
+   "(−∞; −1) ∪ (5; +∞)",
+   "(1; 5)"
+  ],
+  "correct": 1,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-03",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Progressiya",
+  "question": "Arifmetik progressiyada a₁ = 3, d = 4. a₁₀ ni toping.",
+  "options": [
+   "39",
+   "43",
+   "40",
+   "36"
+  ],
+  "correct": 0,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-04",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Progressiya",
+  "question": "Geometrik progressiyada b₁ = 2, q = 3. b₄ ni toping.",
+  "options": [
+   "54",
+   "18",
+   "24",
+   "162"
+  ],
+  "correct": 0,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-05",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Progressiya",
+  "question": "1 + 2 + 3 + ... + 50 yiğindini hisoblang.",
+  "options": [
+   "1 275",
+   "2 550",
+   "1 250",
+   "1 225"
+  ],
+  "correct": 0,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-06",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "n-darajali ildiz",
+  "question": "∛(−27) + ∜16 nimaga teng?",
+  "options": [
+   "5",
+   "1",
+   "−5",
+   "−1"
+  ],
+  "correct": 3,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-07",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Trigonometriya",
+  "question": "sin 30° + cos 60° ning qiymatini toping.",
+  "options": [
+   "1/2",
+   "√3",
+   "1",
+   "0"
+  ],
+  "correct": 2,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-08",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Trigonometriya",
+  "question": "sin²α + cos²α nimaga teng?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "tg α"
+  ],
+  "correct": 1,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-09",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Radian",
+  "question": "180° neça radian?",
+  "options": [
+   "π/2",
+   "2π",
+   "180π",
+   "π"
+  ],
+  "correct": 3,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-10",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Koordinatalar",
+  "question": "Markazi (2; −1) nuqtada, radiusi 3 bölgan aylana tenglamasi qaysi?",
+  "options": [
+   "(x+2)² + (y−1)² = 9",
+   "(x−2)² + (y+1)² = 3",
+   "(x−2)² + (y+1)² = 9",
+   "(x−2)² + (y−1)² = 9"
+  ],
+  "correct": 2,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-11",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Koordinatalar",
+  "question": "A(1; 2) va B(4; 6) nuqtalar orasidagi masofani toping.",
+  "options": [
+   "7",
+   "25",
+   "5",
+   "√7"
+  ],
+  "correct": 2,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-12",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Vektorlar",
+  "question": "a(2; 3) va b(4; −1) vektorlarning skalyar köpaytmasini toping.",
+  "options": [
+   "11",
+   "8",
+   "−3",
+   "5"
+  ],
+  "correct": 3,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-13",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Geometriya",
+  "question": "Uçburçakning ikki tomoni 6 va 8, ular orasidagi burçak 30°. Yuzini toping.",
+  "options": [
+   "24",
+   "12",
+   "48",
+   "14"
+  ],
+  "correct": 1,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-14",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Kombinatorika",
+  "question": "5 kişidan 2 kişilik guruhni neça usulda tanlaş mumkin?",
+  "options": [
+   "20",
+   "10",
+   "25",
+   "7"
+  ],
+  "correct": 1,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-15",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikka qarang. y = x² − 4x + 3 funksiyaning eng kiçik qiymati neçaga teng?",
+  "options": [
+   "3",
+   "2",
+   "−1",
+   "0"
+  ],
+  "correct": 2,
+  "source": "9-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m9-1.png"
+  ]
+ },
+ {
+  "id": "m9-16",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "PISA uslubi: ma’lumotlar",
+  "question": "Diagrammaga qarang. Öquvçilarning neça foizi «4» yoki «5» olgan?",
+  "options": [
+   "18 %",
+   "40 %",
+   "72 %",
+   "60 %"
+  ],
+  "correct": 3,
+  "source": "9-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m9-2.png"
+  ]
+ },
+ {
+  "id": "m9-17",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "PISA uslubi: öson jarayon",
+  "question": "Bakteriyalar soni har soatda 2 marta köpayadi. Boşida 100 ta bölsa, 5 soatdan söng neçta böladi?",
+  "options": [
+   "1 000",
+   "3 200",
+   "500",
+   "1 600"
+  ],
+  "correct": 1,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-18",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "PISA uslubi: tanlov",
+  "question": "Ikki xil taksi: A — 5 000 söm + har km 2 000 söm; B — har km 2 500 söm. Qaysi masofada narxlar teng böladi?",
+  "options": [
+   "10 km",
+   "5 km",
+   "2 km",
+   "20 km"
+  ],
+  "correct": 0,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-19",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Masala",
+  "question": "Töğri törtburçakning perimetri 34 sm, yuzi 60 sm². Diagonalini toping.",
+  "options": [
+   "13 sm",
+   "17 sm",
+   "12 sm",
+   "15 sm"
+  ],
+  "correct": 0,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m9-20",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Ehtimollik",
+  "question": "Tanga ikki marta taşlanganda ikkala safar ham gerb tuşiş ehtimoli qancha?",
+  "options": [
+   "1/2",
+   "1/3",
+   "3/4",
+   "1/4"
+  ],
+  "correct": 3,
+  "source": "9-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-01",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Körsatkiçli tenglama",
+  "question": "2ˣ = 32 tenglamani yeçing.",
+  "options": [
+   "16",
+   "5",
+   "4",
+   "6"
+  ],
+  "correct": 1,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-02",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Logarifm",
+  "question": "log₂8 + log₃9 nimaga teng?",
+  "options": [
+   "6",
+   "5",
+   "17",
+   "4"
+  ],
+  "correct": 1,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-03",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Logarifm",
+  "question": "log₅x = 2 tenglamani yeçing.",
+  "options": [
+   "10",
+   "32",
+   "7",
+   "25"
+  ],
+  "correct": 3,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-04",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Körsatkiçli tengsizlik",
+  "question": "(1/3)ˣ > 9 tengsizlikni yeçing.",
+  "options": [
+   "x < −2",
+   "x > −2",
+   "x > 2",
+   "x < 2"
+  ],
+  "correct": 0,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-05",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "İrratsional tenglama",
+  "question": "√(2x + 3) = 5 tenglamani yeçing.",
+  "options": [
+   "1",
+   "14",
+   "4",
+   "11"
+  ],
+  "correct": 3,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-06",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Trigonometriya",
+  "question": "cos 120° ning qiymatini toping.",
+  "options": [
+   "1/2",
+   "−√3/2",
+   "−1/2",
+   "√3/2"
+  ],
+  "correct": 2,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-07",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Trigonometrik tenglama",
+  "question": "sin x = 0 tenglamaning umumiy yeçimini körsating (n ∈ Z).",
+  "options": [
+   "2πn",
+   "π/2 + πn",
+   "πn",
+   "π/2 + 2πn"
+  ],
+  "correct": 2,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-08",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Trigonometriya",
+  "question": "sin α = 3/5 va α birinçi çorakda bölsa, cos α ni toping.",
+  "options": [
+   "2/5",
+   "−4/5",
+   "4/5",
+   "3/4"
+  ],
+  "correct": 2,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-09",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Qöşimça formulalar",
+  "question": "2 sin 15° · cos 15° ning qiymatini toping.",
+  "options": [
+   "√3/2",
+   "1/2",
+   "1",
+   "1/4"
+  ],
+  "correct": 1,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-10",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Funksiya",
+  "question": "y = √(x − 4) funksiyaning aniqlaniş sohasi qaysi?",
+  "options": [
+   "(4; +∞)",
+   "(−∞; 4]",
+   "[0; +∞)",
+   "[4; +∞)"
+  ],
+  "correct": 3,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-11",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Stereometriya",
+  "question": "Fazoda bitta töğri çiziqda yotmaydigan uçta nuqta orqali neçta tekislik ötkaziş mumkin?",
+  "options": [
+   "2 ta",
+   "1 ta",
+   "3 ta",
+   "Çeksiz köp"
+  ],
+  "correct": 1,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-12",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Stereometriya",
+  "question": "Ayqaş töğri çiziqlar haqida qaysi fikr töğri?",
+  "options": [
+   "Bitta nuqtada kesişadi",
+   "Doim parallel böladi",
+   "Bir tekislikda yotmaydi va kesişmaydi",
+   "Ustma-ust tuşadi"
+  ],
+  "correct": 2,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-13",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Stereometriya",
+  "question": "Qirrasi 4 bölgan kubning diagonalini toping.",
+  "options": [
+   "4√3",
+   "4√2",
+   "12",
+   "8"
+  ],
+  "correct": 0,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-14",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Kombinatorika",
+  "question": "4 ta turli kitobni tokçaga neça usulda terib çiqiş mumkin?",
+  "options": [
+   "24",
+   "16",
+   "4",
+   "12"
+  ],
+  "correct": 0,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-15",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "TIMSS uslubi: aylana",
+  "question": "Rasmda AB — diametr. ∠ACB neçaga teng?",
+  "options": [
+   "60°",
+   "90°",
+   "180°",
+   "45°"
+  ],
+  "correct": 1,
+  "source": "10-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m10-1.png"
+  ]
+ },
+ {
+  "id": "m10-16",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "PISA uslubi: ösiş",
+  "question": "Diagrammaga qarang. 2023-yildan 2026-yilgaça fond neça foizga oşgan?",
+  "options": [
+   "130 %",
+   "30 %",
+   "39 %",
+   "65 %"
+  ],
+  "correct": 3,
+  "source": "10-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m10-2.png"
+  ]
+ },
+ {
+  "id": "m10-17",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "PISA uslubi: moliya",
+  "question": "Narx ikki marta ketma-ket 10 % dan oşirildi. Umumiy oşiş qancha?",
+  "options": [
+   "20 %",
+   "22 %",
+   "11 %",
+   "21 %"
+  ],
+  "correct": 3,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-18",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "PISA uslubi: öxşaşlik",
+  "question": "Balandligi 10 m daraxtning soyasi 15 m. Şu paytda soyasi 6 m bölgan ustunning balandligi qancha?",
+  "options": [
+   "9 m",
+   "1 m",
+   "4 m",
+   "5 m"
+  ],
+  "correct": 2,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-19",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Statistika",
+  "question": "Sinfdagi 25 öquvçining örtaça böyi 160 sm. Unga böyi 186 sm bölgan yangi öquvçi qöşildi. Yangi örtaça böyni toping.",
+  "options": [
+   "161 sm",
+   "173 sm",
+   "162 sm",
+   "160 sm"
+  ],
+  "correct": 0,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m10-20",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Algebra",
+  "question": "x + 1/x = 4 bölsa, x² + 1/x² ni toping.",
+  "options": [
+   "14",
+   "16",
+   "18",
+   "12"
+  ],
+  "correct": 0,
+  "source": "10-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-01",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosila",
+  "question": "f(x) = x³ − 4x funksiyaning hosilasini toping.",
+  "options": [
+   "3x² − 4x",
+   "x² − 4",
+   "3x² − 4",
+   "3x − 4"
+  ],
+  "correct": 2,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-02",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosila",
+  "question": "f(x) = x² + 3x bölsa, f′(2) ni toping.",
+  "options": [
+   "10",
+   "5",
+   "4",
+   "7"
+  ],
+  "correct": 3,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-03",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosila",
+  "question": "(sin x)′ nimaga teng?",
+  "options": [
+   "−cos x",
+   "−sin x",
+   "cos x",
+   "tg x"
+  ],
+  "correct": 2,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-04",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosilaning geometrik ma’nosi",
+  "question": "y = x² parabolaga x = 3 nuqtada ötkazilgan urinmaning burçak koeffitsiyenti neçaga teng?",
+  "options": [
+   "9",
+   "6",
+   "3",
+   "2"
+  ],
+  "correct": 1,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-05",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosila tatbiqi",
+  "question": "y = x² − 8x + 1 funksiyaning kamayiş oraliğini toping.",
+  "options": [
+   "(−∞; 4)",
+   "(4; +∞)",
+   "(−∞; 8)",
+   "(0; 8)"
+  ],
+  "correct": 0,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-06",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Boşlanğiç funksiya",
+  "question": "∫ 2x dx ni toping.",
+  "options": [
+   "2x² + C",
+   "2 + C",
+   "x² + C",
+   "x + C"
+  ],
+  "correct": 2,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-07",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Aniq integral",
+  "question": "∫₀³ x² dx integralni hisoblang.",
+  "options": [
+   "9",
+   "27",
+   "6",
+   "3"
+  ],
+  "correct": 0,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-08",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Hosilaning fizik ma’nosi",
+  "question": "Moddiy nuqta s(t) = 3t² + 2t (m) qonun böyiça harakatlanadi. t = 2 s dagi tezligini toping.",
+  "options": [
+   "16 m/s",
+   "10 m/s",
+   "14 m/s",
+   "12 m/s"
+  ],
+  "correct": 2,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-09",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Aylanma jismlar",
+  "question": "Silindr asosining radiusi 3, balandligi 5. Hajmini toping.",
+  "options": [
+   "45π",
+   "15π",
+   "30π",
+   "75π"
+  ],
+  "correct": 0,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-10",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Aylanma jismlar",
+  "question": "Konusning radiusi 6, balandligi 8. Yasovçisini toping.",
+  "options": [
+   "14",
+   "100",
+   "2√7",
+   "10"
+  ],
+  "correct": 3,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-11",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Aylanma jismlar",
+  "question": "Radiusi 3 bölgan şar sirtining yuzini toping.",
+  "options": [
+   "12π",
+   "36π",
+   "9π",
+   "108π"
+  ],
+  "correct": 1,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-12",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Piramida",
+  "question": "Asosining tomoni 6, balandligi 4 bölgan muntazam törtburçakli piramidaning hajmini toping.",
+  "options": [
+   "48",
+   "144",
+   "72",
+   "24"
+  ],
+  "correct": 0,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-13",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Ehtimollik",
+  "question": "6 ta ağ va 4 ta qora şardan tavakkaliga 1 tasi olindi. Ağ şar çiqiş ehtimoli qancha?",
+  "options": [
+   "0,4",
+   "1/6",
+   "2/3",
+   "0,6"
+  ],
+  "correct": 3,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-14",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Logarifm",
+  "question": "lg 2 + lg 50 nimaga teng?",
+  "options": [
+   "lg 52",
+   "2",
+   "100",
+   "1"
+  ],
+  "correct": 1,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-15",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "PISA uslubi: hajm",
+  "question": "Rasmdagi töğri burçakli parallelepiped şaklidagi hovuzga neça m³ suv siğadi?",
+  "options": [
+   "9 m³",
+   "12 m³",
+   "26 m³",
+   "24 m³"
+  ],
+  "correct": 3,
+  "source": "11-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m11-1.png"
+  ]
+ },
+ {
+  "id": "m11-16",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikka qarang. Qaysi haftadan qaysi haftagaça ösiş eng katta bölgan?",
+  "options": [
+   "Faqat 2–3-haftada",
+   "4–5-haftada",
+   "Faqat 1–2-haftada",
+   "1–2 va 3–4-haftalarda birdek (3 ta)"
+  ],
+  "correct": 3,
+  "source": "11-sinf matematika dasturi asosida",
+  "images": [
+   "assets/q/m11-2.png"
+  ]
+ },
+ {
+  "id": "m11-17",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "PISA uslubi: moliya",
+  "question": "Kompyuter narxi 8 000 000 söm bölib, har yili 10 % ga arzonlaşadi. İkki yildan söng narxi qancha böladi?",
+  "options": [
+   "6 480 000 söm",
+   "6 400 000 söm",
+   "7 200 000 söm",
+   "5 832 000 söm"
+  ],
+  "correct": 0,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-18",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "PISA uslubi: optimallaştiriş",
+  "question": "Perimetri 40 m bölgan töğri törtburçak şaklidagi maydonning eng katta yuzi qancha?",
+  "options": [
+   "400 m²",
+   "96 m²",
+   "100 m²",
+   "200 m²"
+  ],
+  "correct": 2,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-19",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "PISA uslubi: maqsad",
+  "question": "Imtihonda 3 ta test: 72, 85 va 80 ball. Örtaça ball 82 bölişi uçun törtinçi testdan neça ball kerak?",
+  "options": [
+   "82",
+   "91",
+   "89",
+   "95"
+  ],
+  "correct": 1,
+  "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "m11-20",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Funksiyalar",
+  "question": "f(x) = 2x + 1, g(x) = x² bölsa, f(g(3)) ni toping.",
+  "options": [
+   "49",
+   "19",
+   "16",
+   "21"
+  ],
+  "correct": 1,
+  "source": "11-sinf matematika dasturi asosida"
  }
 ]
