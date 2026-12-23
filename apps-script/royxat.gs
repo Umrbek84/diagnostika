@@ -4,7 +4,9 @@ function doGet(e) {
   var p = (e && e.parameter) || {};
   var s = sozlama_();
   if (p.tur === 'holat') return out_({ ok: true, status: s.ochiq ? 'Ochiq' : 'Yopiq', notice: s.elon });
-  // Monitoring, davomat va natijalar: faqat master kod bilan (test yopiq bölsa ham)
+  // Saytdagi tahlil hammaga oçiq: ism-familiyasiz (öquvçi örnida tiklab bölmaydigan belgi)
+  if (p.tur === 'ochiq') return out_(ochiq_());
+  // Ismli röyxat va natijalar: faqat master kod bilan (test yopiq bölsa ham)
   if (p.tur === 'natijalar') {
     var c = CacheService.getScriptCache(), n = Number(c.get('mon') || 0);
     if (n >= 30) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
@@ -46,6 +48,22 @@ function doGet(e) {
     return out_({ ok: true });
   }
   return out_({ ok: false, error: 'Notöğri söröv' });
+}
+
+function ochiq_() {
+  var props = PropertiesService.getScriptProperties(), tuz = props.getProperty('tuz');
+  if (!tuz) { tuz = Utilities.getUuid(); props.setProperty('tuz', tuz); }
+  var belgi = function (maktab, sinf, ism) {
+    return Utilities.base64EncodeWebSafe(Utilities.computeHmacSha256Signature(maktab + '|' + sinf + '|' + ism, tuz, Utilities.Charset.UTF_8)).slice(0, 12);
+  };
+  var royxat = varaq_('Royxat').getDataRange().getDisplayValues().slice(1).filter(function (r) { return r[2]; })
+    .map(function (r) { return [r[0], r[1], belgi(r[0], r[1], r[2])]; })
+    .sort(function (a, b) { return a[2] < b[2] ? -1 : 1; });
+  var natijalar = oqi_().map(function (r) {
+    return { id: r.id, vaqt: String(r.vaqt).slice(0, 10) + ' 00:00', maktab: r.maktab, sinf: r.sinf, fan: r.fan, ism: belgi(r.maktab, r.sinf, r.ism),
+      togri: r.togri, jami: r.jami, foiz: r.foiz, javobsiz: r.javobsiz, sarf: r.sarf, mavzular: r.mavzular };
+  }).reverse();
+  return { ok: true, natijalar: natijalar, royxat: royxat };
 }
 
 function doPost(e) {

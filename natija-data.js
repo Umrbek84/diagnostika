@@ -1,12 +1,10 @@
 /* Natijalarni serverdan (Driveʼdagi natijalar.json) öqiş. Monitoring, davomat va natijalar sahifasi uçun umumiy. */
 (() => {
   const CFG = window.ATTEST_CONFIG || {};
-  const K_CODE = 'diag_mon_code', K_DATA = 'diag_mon_data';
-  const get = (k) => { try { return sessionStorage.getItem(k); } catch (_) { return null; } };
-  const set = (k, v) => { try { v === null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch (_) {} };
   const subs = [];
-  let data = null, code = get(K_CODE) || '', error = '', busy = false, demo = false, at = null;
-  try { data = JSON.parse(get(K_DATA)); } catch (_) {}
+  let data = null, error = '', busy = false, demo = false, at = null;
+  // eski kodli kiriş maʼlumotlari tozalanadi
+  try { sessionStorage.removeItem('diag_mon_code'); sessionStorage.removeItem('diag_mon_data'); } catch (_) {}
 
   // server yozuvi -> sayt yozuvi
   function toRecord(r) {
@@ -14,7 +12,7 @@
       .sort((a, b) => a.percent - b.percent || b.total - a.total);
     const m = /(\d\d)\.(\d\d)\.(\d{4}) (\d\d):(\d\d)/.exec(r.vaqt || '');
     return {
-      id: r.id, date: r.vaqt, ts: m ? new Date(+m[3], +m[2] - 1, +m[1], +m[4], +m[5]).getTime() : 0,
+      id: r.id, date: String(r.vaqt || '').slice(0, 10), ts: m ? new Date(+m[3], +m[2] - 1, +m[1], +m[4], +m[5]).getTime() : 0,
       school: r.maktab, klass: r.sinf, grade: parseInt(r.sinf, 10), subject: r.fan, name: r.ism,
       correct: r.togri, total: r.jami, percent: r.foiz, skipped: r.javobsiz || 0, wrong: Math.max(0, r.jami - r.togri - (r.javobsiz || 0)),
       timeText: r.sarf, switches: r.chiqish, topics, weakTopics: topics.filter((t) => t.percent < 60).slice(0, 3).map((t) => t.topic)
@@ -24,19 +22,14 @@
   const emit = () => subs.forEach((f) => f());
 
   async function refresh() {
-    if (demo || !code || busy || !CFG.rosterUrl) return;
+    if (demo || busy || !CFG.rosterUrl) return;
     busy = true;
     try {
-      const r = await fetch(CFG.rosterUrl + '?' + new URLSearchParams({ tur: 'natijalar', kod: code, t: Date.now() }), { cache: 'no-store' });
+      const r = await fetch(CFG.rosterUrl + '?' + new URLSearchParams({ tur: 'ochiq', t: Date.now() }), { cache: 'no-store' });
       const j = await r.json();
-      if (j.ok && j.natijalar) {
-        data = { natijalar: j.natijalar, royxat: j.royxat };
-        error = ''; at = new Date();
-        set(K_CODE, code); set(K_DATA, JSON.stringify(data));
-      } else {
-        error = j.error || 'Maʼlumot olinmadi';
-        if (j.kod || !data) { code = ''; data = null; set(K_CODE, null); set(K_DATA, null); }
-      }
+      if (!j.ok || !j.natijalar) throw new Error();
+      if (!demo) { data = { natijalar: j.natijalar, royxat: j.royxat }; at = new Date(); }
+      error = '';
     } catch (_) {
       error = 'Server bilan aloqa yöq. Qayta urinilmoqda.';
     }
@@ -66,36 +59,21 @@
     demo = true; data = { natijalar, royxat }; error = ''; emit();
   }
 
-  /* Kod oynasi: maʼlumot yöq bölsa körsatiladi, bor bölsa holat qatori */
+  /* Holat qatori */
   function gate(box) {
     if (!box) return;
     const render = () => {
-      if (data) {
-        box.className = 'dn-bar';
-        box.innerHTML = demo
-          ? '<b>NAMUNA KÖRİNİŞİ — maʼlumotlar haqiqiy emas.</b> <button type="button" class="btn btn-outline btn-sm" data-dn="out">Yopiş</button>'
-          : `<span>${error ? '⚠️ ' + error : '🟢 Avtomatik yangilanadi (har 30 soniyada)' + (at ? ' · oxirgisi ' + at.toLocaleTimeString('ru-RU') : '')}</span>
-             <span><button type="button" class="btn btn-outline btn-sm" data-dn="now">Yangilaş</button> <button type="button" class="btn btn-ghost btn-sm" data-dn="out">Çiqiş</button></span>`;
-      } else if (!box.querySelector('input')) {
-        box.className = 'dn-gate panel-card';
-        box.innerHTML = `<h3>🔒 Masʼul xodimlar uçun</h3><p>Öquvçilar natijalarini köriş uçun kodni kiriting.</p>
-          <form><input type="password" class="search-box" inputmode="numeric" autocomplete="off" placeholder="Kod" aria-label="Kod" /><button class="btn btn-primary">Kiriş</button></form>
-          <p class="dn-err"></p><button type="button" class="btn btn-ghost btn-sm" data-dn="demo">Namuna körinişini köriş</button>`;
-        box.querySelector('form').addEventListener('submit', (e) => {
-          e.preventDefault();
-          code = box.querySelector('input').value.trim();
-          box.querySelector('.dn-err').textContent = code ? 'Tekşirilmoqda…' : 'Kodni kiriting';
-          refresh();
-        });
-      }
-      const err = box.querySelector('.dn-err');
-      if (err && error) err.textContent = error;
+      box.className = 'dn-bar';
+      box.innerHTML = demo
+        ? '<b>NAMUNA KÖRİNİŞİ — maʼlumotlar haqiqiy emas.</b> <button type="button" class="btn btn-outline btn-sm" data-dn="out">Yopiş</button>'
+        : `<span>${error ? '⚠️ ' + error : data ? '🟢 Avtomatik yangilanadi (har 30 soniyada)' + (at ? ' · oxirgisi ' + at.toLocaleTimeString('ru-RU') : '') : '⏳ Yuklanmoqda…'}</span>
+           <span><button type="button" class="btn btn-outline btn-sm" data-dn="now">Yangilaş</button> <button type="button" class="btn btn-ghost btn-sm" data-dn="demo">Namuna körinişi</button></span>`;
     };
     box.addEventListener('click', (e) => {
       const a = e.target.closest('[data-dn]')?.dataset.dn;
       if (a === 'now') refresh();
       if (a === 'demo') loadDemo();
-      if (a === 'out') { demo = false; data = null; code = ''; error = ''; set(K_CODE, null); set(K_DATA, null); box.innerHTML = ''; emit(); }
+      if (a === 'out') { demo = false; data = null; error = ''; emit(); refresh(); }
     });
     subs.push(render);
     render();

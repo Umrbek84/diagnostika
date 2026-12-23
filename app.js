@@ -304,7 +304,7 @@
       });
     });
 
-    ['monSearch', 'monSchool', 'monClass', 'monSubject', 'monStatus'].forEach((id) => {
+    ['monSchool', 'monClass', 'monSubject', 'monStatus'].forEach((id) => {
       $(id).addEventListener('input', renderMonitoring);
       $(id).addEventListener('change', renderMonitoring);
     });
@@ -1279,14 +1279,12 @@
     const results = DN.results();
     fillSelect($('monClass'), 'Barça sinflar', classList($('monSchool').value));
     const klass = $('monClass').value;
-    const q = ($('monSearch').value || '').toLowerCase().trim();
     const school = $('monSchool').value;
     const subject = $('monSubject').value;
     const status = $('monStatus').value;
 
     const filtered = results.filter((r) => {
       if (klass && r.klass !== klass) return false;
-      if (q && !(r.name || '').toLowerCase().includes(q)) return false;
       if (school && r.school !== school) return false;
       if (subject && r.subject !== subject) return false;
       if (status === 'low' && r.percent >= 60) return false;
@@ -1328,7 +1326,7 @@
       return `
         <tr>
           <td>${idx + 1}</td>
-          <td><button type="button" class="teacher-link" data-res-id="${esc(r.id)}">${esc(r.name)}</button></td>
+          <td><button type="button" class="teacher-link" data-res-id="${esc(r.id)}">📊 Körsatiş</button></td>
           <td>${esc(r.school)}, ${esc(r.klass || r.grade)} sinf</td>
           <td>${esc(r.subject)}</td>
           <td>${r.correct}/${r.total}</td>
@@ -1368,7 +1366,7 @@
       `;
     }
 
-    $('tdName').textContent = target.name;
+    $('tdName').textContent = 'Test tahlili';
     $('tdMeta').textContent = `${target.school} · ${target.klass} sinf · ${target.subject}`;
 
     const renderBody = (selected) => {
@@ -1385,7 +1383,6 @@
           <td><b>${a.correct} / ${a.total}</b></td>
           <td><b>${String(a.percent).replace('.', ',')}%</b></td>
           <td>${esc(a.timeText || '—')}</td>
-          <td>${a.switches ?? 0}</td>
           <td>
             <button type="button" class="btn ${a.id === selected.id ? 'btn-primary' : 'btn-outline'} btn-sm" data-pick-attempt="${esc(a.id)}">
               ${a.id === selected.id ? '✓ Körsatilmoqda' : 'Körsatiş'}
@@ -1420,7 +1417,6 @@
                 <th>Ball</th>
                 <th>Foiz</th>
                 <th>Vaqt</th>
-                <th>Çiqişlar</th>
                 <th>Tahlil</th>
               </tr>
             </thead>
@@ -1482,8 +1478,8 @@
     schools.filter((s) => !$('davSchool').value || s === $('davSchool').value).forEach((school) => {
       classList(school).forEach((klass) => {
         const list = roster.filter((r) => r.school === school && r.klass === klass);
-        const missed = list.filter((r) => !done.has(`${r.school}|${r.klass}|${r.name}`)).map((r) => r.name);
-        const n = list.length - missed.length;
+        const missed = list.filter((r) => !done.has(`${r.school}|${r.klass}|${r.name}`)).length;
+        const n = list.length - missed;
         const pc = list.length ? Math.round((n / list.length) * 100) : 0;
         total += list.length;
         came += n;
@@ -1494,16 +1490,14 @@
     $('davDone').textContent = String(came);
     $('davDebt').textContent = String(total - came);
     $('davPct').textContent = `${total ? Math.round((came / total) * 100) : 0}%`;
-    const open = new Set([...$('davomatBody').querySelectorAll('details[open]')].map((d) => d.dataset.k));
     $('davomatBody').innerHTML = rows.map((r) => `
       <tr>
         <td>${esc(r.school)}</td>
         <td><b>${esc(r.klass)}</b></td>
         <td>${r.total}</td>
         <td style="color:var(--ok);font-weight:700;">${r.n || ''}</td>
-        <td style="color:var(--bad);font-weight:700;">${r.missed.length || ''}</td>
+        <td style="color:var(--bad);font-weight:700;">${r.missed || ''}</td>
         <td><span class="status-tag ${r.pc < 60 ? 'weak' : r.pc < 90 ? 'mid' : 'good'}">${r.pc}%</span></td>
-        <td>${r.missed.length ? `<details data-k="${esc(r.school + r.klass)}" ${open.has(r.school + r.klass) ? 'open' : ''}><summary>Röyxat</summary>${r.missed.map(esc).join('<br>')}</details>` : '✅'}</td>
       </tr>`).join('');
   }
 

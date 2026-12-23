@@ -133,15 +133,17 @@
       const klasses = [...new Set(ro.map((r) => r.klass))].sort(classSort);
       html += card(`${esc(x.name)}: har bir sinf tahlili`, `<div class="class-grid">${klasses.map((k) => {
         const cr = ro.filter((r) => r.klass === k), cs = stat(cr, x.list.filter((r) => r.klass === k));
-        const done = new Set(cs.list.map(keyOf)), missed = cr.filter((r) => !done.has(keyOf(r)));
         return `<details class="class-card b-${cls(cs.avg)}"><summary><b>${esc(k)}</b><span class="badge ${cls(cs.avg)}">${pct(cs.avg)}</span><small>${cs.pupils}/${cs.total} qatnaşdi</small></summary>
           ${ranked(cs.list, (r) => r.subject).map((f) => bar(f.key, f.avg)).join('')}${diagnosis(cs, allAvg)}
-          ${missed.length ? `<p class="minus"><b>Qatnaşmaganlar (${missed.length}):</b> ${missed.map((r) => esc(r.name)).join(', ')}</p>` : ''}</details>`;
+</details>`;
       }).join('')}</div>`);
     });
 
     const topics = topicStats(list);
     html += `<div class="two">${card('Eng qiyin mavzular', topics.slice(0, 10).map((t) => bar(t.topic, t.avg, `${esc(t.subject)}, ${t.grade}-sinf`)).join(''), 'topics')}${card('Eng yaxşi özlaştirilgan mavzular', topics.slice(-10).reverse().map((t) => bar(t.topic, t.avg, `${esc(t.subject)}, ${t.grade}-sinf`)).join(''), 'topics')}</div>`;
+    const bySubject = [...group(topics, (t) => `${t.subject}, ${t.grade}-sinf`)].sort((x, y) => classSort(x[0], y[0]));
+    html += card('Barça mavzular kesimida (fan va sinf böyiça)', `<div class="class-grid">${bySubject.map(([k, l]) =>
+      `<details class="class-card b-${cls(mean(l.map((t) => t.avg)))}"><summary><b>${esc(k)}</b><small>${l.length} mavzu</small></summary>${l.map((t) => bar(t.topic, t.avg)).join('')}</details>`).join('')}</div>`, 'topics');
     const open = [...root.querySelectorAll('details[open] summary b')].map((e) => e.closest('.panel-card').querySelector('h3').textContent + e.textContent);
     root.innerHTML = html + '<p class="note">Bir öquvçi bir fandan bir neça marta topşirgan bölsa, eng past natija hisobga olinadi.</p>';
     root.querySelectorAll('details').forEach((d) => { if (open.includes(d.closest('.panel-card').querySelector('h3').textContent + d.querySelector('summary b').textContent)) d.open = true; });

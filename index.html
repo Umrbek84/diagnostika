@@ -12,8 +12,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="styles.css?v=25" />
-  <link rel="stylesheet" href="natijalar.css?v=25" />
+  <link rel="stylesheet" href="styles.css?v=26" />
+  <link rel="stylesheet" href="natijalar.css?v=26" />
 </head>
 <body>
   <!-- STICKY TOPBAR -->
@@ -246,7 +246,7 @@
       <div class="section-header">
         <div>
           <h2>Monitoring va natijalar jadvali</h2>
-          <p>Barça qurilmalarda topşirilgan natijalar. Öquvçining ismini bossangiz, diagnostikasi oçiladi.</p>
+          <p>Barça qurilmalarda topşirilgan natijalar. Ism-familiyalar körsatilmaydi. «Körsatiş» tugmasi mavzular tahlilini oçadi.</p>
         </div>
         <a class="btn btn-primary btn-sm" href="natijalar.html">📊 Diagnostika natijalari</a>
       </div>
@@ -259,7 +259,6 @@
         <div class="kpi-card"><span class="kpi-value" id="monLow">0</span><span class="kpi-label">60% dan past</span></div>
       </div>
       <div class="filter-bar">
-        <input type="search" id="monSearch" class="search-box" placeholder="F.I.Ş. böyiça qidiriş..." style="min-width:0;" />
         <select id="monSchool" class="search-box" style="min-width:0;"><option value="">Barça maktablar</option></select>
         <select id="monClass" class="search-box" style="min-width:0;"><option value="">Barça sinflar</option></select>
         <select id="monSubject" class="search-box" style="min-width:0;"><option value="">Barça fanlar</option></select>
@@ -271,7 +270,7 @@
       </div>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>№</th><th>F.I.Ş.</th><th>Maktab, sinf</th><th>Fan</th><th>Ball</th><th>Foiz</th><th>Eng sust mavzular</th><th>Vaqt</th><th>Sana</th></tr></thead>
+          <thead><tr><th>№</th><th>Tahlil</th><th>Maktab, sinf</th><th>Fan</th><th>Ball</th><th>Foiz</th><th>Eng sust mavzular</th><th>Vaqt</th><th>Sana</th></tr></thead>
           <tbody id="monitoringBody"></tbody>
         </table>
       </div>
@@ -299,7 +298,7 @@
       </div>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Maktab</th><th>Sinf</th><th>Jami</th><th>Qatnaşdi</th><th>Qatnaşmadi</th><th>Qatnaşuv</th><th>Qatnaşmaganlar</th></tr></thead>
+          <thead><tr><th>Maktab</th><th>Sinf</th><th>Jami</th><th>Qatnaşdi</th><th>Qatnaşmadi</th><th>Qatnaşuv</th></tr></thead>
           <tbody id="davomatBody"></tbody>
         </table>
       </div>
@@ -410,9 +409,9 @@
     <span>Asosiy portal</span>
   </a>
 
-  <script src="config.js?v=25"></script>
-  <script src="natija-data.js?v=25" defer></script>
-  <script src="app.js?v=25" defer></script>
+  <script src="config.js?v=26"></script>
+  <script src="natija-data.js?v=26" defer></script>
+  <script src="app.js?v=26" defer></script>
   <script>window.goatcounter = { path: '/diagnostika-sayti' };</script>
   <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
