@@ -1,905 +1,5 @@
 [
  {
-  "id": "p-bio-1-s4",
-  "subject": "Biologiya",
-  "grade": 5,
-  "topic": "Botanika. Hujayra tuzilishi",
-  "question": "O'simlik hujayrasida fotosintez jarayoni qaysi organoidda amalga oshadi?",
-  "options": [
-   "Xloroplastlarda",
-   "Yadroda",
-   "Vakuolada",
-   "Mitoxondriyada"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-2-s4",
-  "subject": "Biologiya",
-  "grade": 5,
-  "topic": "Botanika. Ildiz zonalari",
-  "question": "Ildizning suv va erigan mineral moddalarni shimib oluvchi qismi qaysi?",
-  "options": [
-   "O'sish zonasi",
-   "Shimilish zonasi (ildiz tukchalari)",
-   "Bo'linish zonasi",
-   "Ildiz qinchasi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-3-s4",
-  "subject": "Biologiya",
-  "grade": 6,
-  "topic": "Botanika. O'simliklar ko'payishi",
-  "question": "Gulli o'simliklarda qo'sh urug'lanish hodisasini kim kashf etgan?",
-  "options": [
-   "G. Mendel",
-   "R. Guk",
-   "S. Navashin",
-   "Ch. Darvin"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-4-s4",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Bir hujayralilar",
-  "question": "Soxta oyoqlari (psevdopodiylari) yordamida harakatlanuvchi sodda hayvon qaysi?",
-  "options": [
-   "Yashil evglena",
-   "Tufelka",
-   "Volvoks",
-   "Oddiy amyoba"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-5-s4",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Bo'g'imoyoqlilar",
-  "question": "Hasharotlarning nechta juft yurish oyoqlari bo'ladi?",
-  "options": [
-   "4 juft (8 ta)",
-   "3 juft (6 ta)",
-   "5 juft (10 ta)",
-   "2 juft (4 ta)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-6-s4",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Xordalilar",
-  "question": "Qushlar va sutemizuvchilar yuragi necha kamerali tuzilgan?",
-  "options": [
-   "2 kamerali",
-   "1 kamerali",
-   "4 kamerali (2 bo'lmacha, 2 qorincha)",
-   "3 kamerali"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-7-s4",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Qon aylanish sistemasi",
-  "question": "Qonning qizil tanachalari (eritrotsitlar) tarkibidagi qaysi oqsil kislorod tashiydi?",
-  "options": [
-   "Albumin",
-   "Fibrinogen",
-   "Aktin",
-   "Gemoglobin"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-8-s4",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Asab sistemasi",
-  "question": "Inson tana muvozanatini va harakatlar aniqligini boshqaruvchi bosh miya bo'limi qaysi?",
-  "options": [
-   "Miyacha",
-   "Gipofiz",
-   "Oraliq miya",
-   "Uzunchoq miya"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-9-s4",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Ayirish sistemasi",
-  "question": "Buyrakning asosiy strukturaviy va funksional birligi nima?",
-  "options": [
-   "Nefrit",
-   "Alveola",
-   "Nefron",
-   "Neyron"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-10-s4",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Umumiy biologiya. Hujayra kimyosi",
-  "question": "Hujayraning universal energiya manbai bo'lgan makroergik birikma qaysi?",
-  "options": [
-   "Glyukoza",
-   "RNK",
-   "DNK",
-   "ATF (Adenozintrifosfat)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-11-s4",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Umumiy biologiya. Hujayra bo'linishi",
-  "question": "Jinsiy hujayralarning xromosomalar soni 2 barobar kamayib bo'linishi qanday ataladi?",
-  "options": [
-   "Meyoz",
-   "Mitoz",
-   "Amitoz",
-   "Shizogoniya"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-12-s4",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika. Mendel qonunlari",
-  "question": "Gregor Mendelning birinchi qonuni qanday ataladi?",
-  "options": [
-   "Birikkan holda irsiylanish",
-   "Birinchi avlod duragaylarining bir xillik qonuni (Dominantlik)",
-   "Erkin birikish qonuni",
-   "Belgilarning ajralish qonuni"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-13-s4",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika. Komplementarlik",
-  "question": "DNK molekulasida adenin (A) nukleotidiga qaysi nukleotid komplementar juft hosil qiladi?",
-  "options": [
-   "Sitozin (S)",
-   "Urasil (U)",
-   "Guanin (G)",
-   "Timin (T)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-14-s4",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika. Xromosomalar",
-  "question": "Sog'lom inson tanasining somatik hujayralarida nechta xromosoma mavjud?",
-  "options": [
-   "46 ta (23 juft)",
-   "48 ta (24 juft)",
-   "23 ta",
-   "44 ta (22 juft)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-15-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Evolutsiya. Darvin ta'limoti",
-  "question": "Charlz Darvin ta'limotiga ko'ra turlarning paydo bo'lishidagi asosiy harakatlantiruvchi kuch nima?",
-  "options": [
-   "Ichki intilish",
-   "Tabiiy tanlanish va yashash uchun kurash",
-   "Faqat sun'iy tanlash",
-   "Iqlimning isishi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-16-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Ekologiya. Trofik zanjir",
-  "question": "Ekologik piramidada anorganik moddalardan organik moddalar sintezlovchi avtotroflar qaysi bo'g'inni egallaydi?",
-  "options": [
-   "Konsumentlar",
-   "Redutsentlar",
-   "Produtsentlar",
-   "Parazitlar"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-17-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Ekologiya. Biosfera",
-  "question": "Biosfera haqidagi yaxlit ta'limot asoschisi bo'lgan akademik olim kim?",
-  "options": [
-   "V.I. Vernadskiy",
-   "I. Pavlov",
-   "A. Tensli",
-   "E. Gekkel"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-18-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Biotexnologiya. Hujayra muhandisligi",
-  "question": "Genetik modifikatsiyalangan organizmlar (GMO) qanday usulda yaratiladi?",
-  "options": [
-   "Oddiy payvandlash bilan",
-   "Gen muhandisligi yo'li bilan begona genni kiritish orqali",
-   "Tabiiy chatishtirish bilan",
-   "Faqat kimyoviy o'g'it berish orqali"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-19-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Seleksiya. O'zbekiston yutuqlari",
-  "question": "G'o'zaning serhosil, kasalliklarga chidamli navlarini yaratgan atoqli o'zbek seleksioner olimi kim?",
-  "options": [
-   "Jo'ra Saidov",
-   "Tesha Zohidov",
-   "Sodiq Mirahmedov",
-   "Habib Abdullayev"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-20-s4",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Ekologiya. Qizil kitob",
-  "question": "O'zbekiston Respublikasi 'Qizil kitobi'ga kiritilgan nodir sutemizuvchi hayvon qaysi?",
-  "options": [
-   "Tulkilar",
-   "Yovvoyi cho'chqa",
-   "Bo'ri",
-   "Qor qoploni (Ilvirs)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-21-s5",
-  "subject": "Biologiya",
-  "grade": 5,
-  "topic": "Botanika. O'simlik organlari",
-  "question": "O'simlikning tuproqdan suv va unda erigan mineral moddalarni so'rib oluvchi asosiy vegetativ organi qaysi?",
-  "options": [
-   "Ildiz",
-   "Barg",
-   "Meva",
-   "Gul"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-22-s5",
-  "subject": "Biologiya",
-  "grade": 5,
-  "topic": "Botanika. Bargdagi og'izchalar",
-  "question": "Barg yuzasidagi og'izchalar o'simlik hayotida qanday asosiy vazifani bajaradi?",
-  "options": [
-   "Meva hosil qilish",
-   "Gazlar almashinuvi va suv bug'latish (transpiratsiya)",
-   "Ildizni mustahkamlash",
-   "Mineral moddalarni zaxiralash"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-23-s5",
-  "subject": "Biologiya",
-  "grade": 6,
-  "topic": "Botanika. O'simlik to'qimalari",
-  "question": "Doimiy bo'linish xususiyatiga ega bo'lib, o'simlikning bo'yiga va eniga o'sishini ta'minlovchi to'qima qaysi?",
-  "options": [
-   "Qoplovchi to'qima",
-   "Asosiy to'qima",
-   "Hosil qiluvchi to'qima (meristema)",
-   "Mexanik to'qima"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-24-s5",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Bir hujayralilar",
-  "question": "Soxta oyoqlari (psevdopodiyalar) yordamida harakatlanuvchi sodda hayvon qaysi?",
-  "options": [
-   "Tufelka (infuzoriya)",
-   "Yashil evglena",
-   "Volvoks",
-   "Oddiy amyoba"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-25-s5",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Bo'g'imoyoqlilar",
-  "question": "Hasharotlarning ko'krak qismida nechta juft yurish oyoqlari joylashgan?",
-  "options": [
-   "5 juft (10 ta)",
-   "3 juft (6 ta)",
-   "2 juft (4 ta)",
-   "4 juft (8 ta)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-26-s5",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Qon hujayralari",
-  "question": "Organizmda kislorod va karbonat angidrid gazlarini tashuvchi qizil qon tanachalari nima deyiladi?",
-  "options": [
-   "Trombotsitlar",
-   "Leykotsitlar",
-   "Eritrotsitlar",
-   "Limfotsitlar"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-27-s5",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Yurak tuzilishi",
-  "question": "Odam yuragi necha kameradan iborat?",
-  "options": [
-   "3 kameradan",
-   "2 kameradan",
-   "5 kameradan",
-   "4 kameradan (2 ta bo'lmacha, 2 ta qorincha)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-28-s5",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam fiziologiyasi. Immunitet",
-  "question": "Yot moddalar (antigenlar) va bakteriyalarni qamrab olib hazm qiluvchi (fagotsitoz) qon hujayralari qaysi?",
-  "options": [
-   "Leykotsitlar",
-   "Plazma oqsillari",
-   "Eritrotsitlar",
-   "Trombotsitlar"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-29-s5",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Qushlar moslashuvi",
-  "question": "Qushlarning uchishiga moslashuvi sifatida qaysi skelet suyagida maxsus to'sh qirrasi (til) rivojlangan?",
-  "options": [
-   "Tos suyagida",
-   "Umurtqa pog'onasida",
-   "To'sh suyagida (qirra)",
-   "Kurak suyagida"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-30-s5",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Sitologiya. Hujayra organoidi (Mitoxondriya)",
-  "question": "Hujayraning 'energiya stansiyasi' hisoblanib, ATF sintezlovchi ikki membranali organoid qaysi?",
-  "options": [
-   "Lizosoma",
-   "Golji majmuasi",
-   "Ribosoma",
-   "Mitoxondriya"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-31-s5",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Sitologiya. Oqsillar biosintezi",
-  "question": "Hujayrada oqsil biosintezini bevosita amalga oshiruvchi membranasiz kichik organoid qaysi?",
-  "options": [
-   "Ribosoma",
-   "Sentriola",
-   "Vakuola",
-   "Xloroplast"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-32-s5",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Sitologiya. Hujayra bo'linishi (Mitoz)",
-  "question": "Mitoz bo'linishning qaysi fazasida xromosomalar hujayra ekvatori bo'ylab tiziladi?",
-  "options": [
-   "Profaza",
-   "Metafaza",
-   "Anafaza",
-   "Telofaza"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-33-s5",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika. Mendelning birinchi qonuni",
-  "question": "Dominant va retsessiv gomozigotalar chatishtirilganda (AA x aa) birinchi bo'g'inda qanday qonuniyat kuzatiladi?",
-  "options": [
-   "Belgilarning 3:1 nisbatda ajralish qonuni",
-   "Erkin birikish qonuni",
-   "Chala dominantlik qonuni",
-   "Birinchi bo'g'in duragaylarining bir xillik qonuni"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-34-s5",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika. Xromosoma to'plami",
-  "question": "Odamning tana hujayralaridagi xromosomalarning diploid (2n) to'plami nechta?",
-  "options": [
-   "46 ta (23 juft)",
-   "48 ta",
-   "23 ta",
-   "44 ta"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-35-s5",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Molekulyar biologiya. Komplementarlik qoidasi",
-  "question": "DNK zanjirida Adenin (A) nukleotidiga qaysi nukleotid komplementar ravishda ikkita vodorod bog'i bilan birikadi?",
-  "options": [
-   "Guanin (G)",
-   "Timin (T)",
-   "Sitozin (C)",
-   "Urasil (U)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-36-s5",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Ekologiya. Trofik zanjir va 10% qoidasi",
-  "question": "Lindeman (10 foiz) qoidasiga ko'ra o'tloqdagi 20 000 kJ biomassaga ega o'tlarni yegan o'txo'r hayvonlarga qancha energiya o'tadi?",
-  "options": [
-   "200 kJ",
-   "20 kJ",
-   "2 000 kJ",
-   "20 000 kJ"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-37-s5",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Evolutsiya. Gomologik va analogik organlar",
-  "question": "Kelib chiqishi bir xil, ammo bajaradigan vazifasi har xil bo'lgan organlar (masalan, qush qanoti va odam qo'li) qanday organlar deyiladi?",
-  "options": [
-   "Gomologik organlar",
-   "Rudimentlar",
-   "Atavizmlar",
-   "Analogik organlar"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-38-s5",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Genetika. Digibrid chatishtirish",
-  "question": "Genlari birikmagan ikki geterozigota organizmlar chatishtirilganda (AaBb x AaBb) fenotipik ajralish nisbati qanday bo'ladi?",
-  "options": [
-   "1 : 1 : 1 : 1",
-   "9 : 3 : 3 : 1",
-   "3 : 1",
-   "1 : 2 : 1"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-39-s5",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Molekulyar genetika. Transkripsiya",
-  "question": "DNK zanjirining TAC-GGC-TTA fragmentidan transkripsiya natijasida sintezlangan axborot RNK (i-RNK) zanjiri ketma-ketligini toping:",
-  "options": [
-   "UAC-GGC-UUA",
-   "ATC-CCG-AAT",
-   "AUG-CCG-AAU",
-   "ATG-CCG-AAT"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-40-s5",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Biogeotsenologiya. Biosfera ta'limoti",
-  "question": "Yerning tirik organizmlar va ularning hayot faoliyati mahsulotlari tarqalgan qobig'i bo'lgan biosfera haqidagi yaxlit ta'limot asoschisi kim?",
-  "options": [
-   "Ch. Darvin",
-   "J.B. Lamark",
-   "E. Gekkel",
-   "V.I. Vernadskiy"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-41-s6",
-  "subject": "Biologiya",
-  "grade": 5,
-  "topic": "Botanika. Uruğning unib çiqişi",
-  "question": "Uruğ unib çiqişi uçun qanday uçta asosiy şaroit zarur?",
-  "options": [
-   "Suv, havo va yetarli harorat",
-   "Quyoş nuri, tuproq va mineral öğit",
-   "Qoronğulik, sovuq va quruq muhit",
-   "Yoruğlik, mineral öğit va karbonat angidrid"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-42-s6",
-  "subject": "Biologiya",
-  "grade": 6,
-  "topic": "Botanika. Zamburuğlar dunyosi",
-  "question": "Zamburuğlar oziqlaniş xususiyatiga köra ösimliklardan nimasi bilan farq qiladi?",
-  "options": [
-   "Hujayra qobiğiga ega emas",
-   "Tayyor organik moddalar bilan oziqlanadi",
-   "Özidan xlorofill ajratadi",
-   "Suvda yaşaydi va fotosintez qiladi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-43-s6",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Baliqlar nafas olişi",
-  "question": "Suvda erigan kislorod bilan nafas oluvçi baliqlarning asosiy nafas organi nima?",
-  "options": [
-   "Öpka",
-   "Teri qoplami",
-   "Jabralar",
-   "Traxeyalar"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-44-s6",
-  "subject": "Biologiya",
-  "grade": 7,
-  "topic": "Zoologiya. Sudralib yuruvçilar",
-  "question": "Sudralib yuruvçilar (kaltakesaklar, ilonlar, toşbaqalar) tanasi qanday qoplangan?",
-  "options": [
-   "Jun bilan",
-   "Nam şilliq teri bilan",
-   "Pat qoplami bilan",
-   "Muguz tangaçalar bilan"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-45-s6",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Ovqat hazm qiliş",
-  "question": "Odam organizmida ozuqa moddalarining (oqsil, yoğ, uglevodlar) asosiy hazm bölişi va qonga sörilişi qaysi organda keçadi?",
-  "options": [
-   "Oşqozonda",
-   "Ingiçka içakda",
-   "Qizilöngaçda",
-   "Yöğon içakda"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-46-s6",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam anatomiyasi. Asab tizimi",
-  "question": "Markaziy asab tizimini qaysi organlar taşkil etadi?",
-  "options": [
-   "Yurak va öpka",
-   "Nerv tolalari",
-   "Boş miya va orqa miya",
-   "Nerv tugunlari"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-47-s6",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Odam fiziologiyasi. Ayiriş tizimi",
-  "question": "Qonni zararli moddalar va ortiqça suvlardan tozalab, siydik hosil qiluvçi asosiy juft aʼzo qaysi?",
-  "options": [
-   "Jigar",
-   "Oşqozon osti bezi",
-   "Öpka",
-   "Buyraklar"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-48-s6",
-  "subject": "Biologiya",
-  "grade": 8,
-  "topic": "Endokrinologiya. Qalqonsimon bez",
-  "question": "Qalqonsimon bez faoliyati va tiroksin gormoni sintezi uçun qaysi kimyoviy element zarur?",
-  "options": [
-   "Yod (I)",
-   "Kalsiy (Ca)",
-   "Fosfor (P)",
-   "Temir (Fe)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-49-s6",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Sitologiya. Plazmatik membrana",
-  "question": "Hujayra plazmatik membranasining asosini qanday molekulalar qavati taşkil etadi?",
-  "options": [
-   "Bir qavatli uglevodlar",
-   "Nuklein kislotalar",
-   "Ikki qavatli fosfolipidlar",
-   "Kristall mineral tuzlar"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-50-s6",
-  "subject": "Biologiya",
-  "grade": 9,
-  "topic": "Sitologiya. Meyoz böliniş",
-  "question": "Meyoz böliniş natijasida xromosomalar töplami qanday özgaradi?",
-  "options": [
-   "Nolga tenglaşadi",
-   "Özgarmay qoladi (2n)",
-   "Ikki baravar ortadi (4n)",
-   "Ikki baravar kamayadi (n)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-51-s6",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Genetika",
-  "question": "Genotip özgarmagan holda taşqi muhit taʼsirida fenotipning özgarişi qanday özgaruvçanlik deb ataladi?",
-  "options": [
-   "Modifikatsion özgaruvçanlik",
-   "Kombinativ özgaruvçanlik",
-   "Korrelyativ özgaruvçanlik",
-   "Mutatsion özgaruvçanlik"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-52-s6",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Seleksiya",
-  "question": "Turli zot yoki navlarni çatiştirganda birinçi böğin duragaylarining ösişi, hosildorligi va yaşovçanligi ota-onadan ança ustun bölişi nima deyiladi?",
-  "options": [
-   "Depressiya",
-   "Geterozis",
-   "Poliploidiya",
-   "Inbriding"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-53-s6",
-  "subject": "Biologiya",
-  "grade": 10,
-  "topic": "Virusologiya. Viruslar tuzilişi",
-  "question": "Viruslarning boşqa barça tirik organizmlardan tub farqi nimada?",
-  "options": [
-   "Ular fotosintez qiladi",
-   "Ularda DNK ham, RNK ham bölmaydi",
-   "Ular köp hujayrali organizmlardir",
-   "Hujayraviy tuzilişga ega emas"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-54-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Evolutsiya",
-  "question": "Ç. Darvin taʼlimotiga köra organik olam evolutsiyasining asosiy harakatlantiruvçi kuçi nima?",
-  "options": [
-   "Yaşaş uçun kuraş va tabiiy tanlaniş",
-   "Sunʼiy mutagenez",
-   "Organizmlarning içki intilişi",
-   "Iqlim özgarişi"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-55-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Ekologiya. Biotik omillar",
-  "question": "Ikki tur organizmlarining özaro foydali va birgalikda yaşaşi (masalan, lişayniklarda zamburuğ va suvöt) qanday nomlanadi?",
-  "options": [
-   "Yirtqiçlik",
-   "Simbioz (mutualizm)",
-   "Kommensalizm",
-   "Parazitizm"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-56-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Genetika. Xromosomaga birikkan irsiylaniş",
-  "question": "Daltonizm (rang ajrata olmaslik) retsessiv geni X xromosomada joylaşgan (X^d). Soğlom taşuvçi ona (X^D X^d) va soğlom ota (X^D Y) oilasida tuğiladigan öğil bolalarda kasallik ehtimoli qanday?",
-  "options": [
-   "Barça öğillar 100% kasal böladi",
-   "Barça öğillar 100% soğlom böladi",
-   "Öğillarning 50 foizida kasallik uçraşi mumkin",
-   "Öğillarning 25 foizida"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-57-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Molekulyar genetika. Genetik kod xususiyatlari",
-  "question": "Bitta aminokislotaning bir neçta har xil tripletlar (kodonlar) bilan kodlanişi genetik kodning qaysi xususiyati hisoblanadi?",
-  "options": [
-   "Ayniganlik (ortiqçalik)",
-   "Universallik",
-   "Bir maʼnolilik",
-   "Ulanuvçanlik"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-58-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Fotosintez. Qoronğilik bosqiçi (Kalvin sikli)",
-  "question": "Fotosintezning qoronğilik bosqiçida karbonat angidrid (CO₂) ning qaytarilişi natijasida qanday yakuniy organik modda sintezlanadi?",
-  "options": [
-   "Kislorod",
-   "Glyukoza (uglevod)",
-   "Suv",
-   "ATF"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-59-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Evolutsiya yönalişlari",
-  "question": "Tirik organizmlarning tuziliş darajasini keskin oşirib, ularga yangi yaşaş muhitlarini egallaş imkonini bergan yirik evolutsion özgariş nima?",
-  "options": [
-   "Umumiy degeneratsiya",
-   "Konvergensiya",
-   "Aromorfoz (Arogenez)",
-   "Idioadaptatsiya"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-bio-60-s6",
-  "subject": "Biologiya",
-  "grade": 11,
-  "topic": "Biologiya va biotexnologiya",
-  "question": "Bakteriya plazmidasiga odamning insulin işlab çiqaruvçi genini kiritiş orqali tibbiy dori vositalarini oliş sohasi qanday ataladi?",
-  "options": [
-   "Hujayra seleksiyasi",
-   "Gibridologik tahlil",
-   "Klonal köpaytiriş",
-   "Gen muhandisligi (rekombinant DNK biotexnologiyasi)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-fiz-1-s4",
   "subject": "Fizika",
   "grade": 6,
@@ -10753,5 +9853,2135 @@
   ],
   "correct": 2,
   "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "b5-01",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Biologiya fani",
+  "question": "Biologiya nimani örganadi?",
+  "options": [
+   "Yulduzlarni",
+   "Toğ jinslarini",
+   "Tirik organizmlarni",
+   "Maşinalarni"
+  ],
+  "correct": 2,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-02",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Tiriklik belgilari",
+  "question": "Qaysi biri tirik organizmga xos belgi?",
+  "options": [
+   "Zanglaş",
+   "Eriş",
+   "Sinib qoliş",
+   "Ösiş va köpayiş"
+  ],
+  "correct": 3,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-03",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Tabiat",
+  "question": "Jonsiz tabiatga nima kiradi?",
+  "options": [
+   "Daraxt",
+   "Toş",
+   "Qurbaqa",
+   "Zamburuğ"
+  ],
+  "correct": 1,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-04",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Tadqiqot usullari",
+  "question": "Hujayrani körişda qaysi asbob kerak?",
+  "options": [
+   "Teleskop",
+   "Termometr",
+   "Barometr",
+   "Mikroskop"
+  ],
+  "correct": 3,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-05",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Hujayra",
+  "question": "Tirik organizmlarning eng kiçik tuzilma birligi nima?",
+  "options": [
+   "Hujayra",
+   "Töqima",
+   "Organ",
+   "Organizm"
+  ],
+  "correct": 0,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-06",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Organizmlar xilma-xilligi",
+  "question": "Qaysi biri zamburuğlarga kiradi?",
+  "options": [
+   "Arça",
+   "Çumoli",
+   "Qöziqorin",
+   "Suv öti"
+  ],
+  "correct": 2,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-07",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Oziqlaniş",
+  "question": "Öz oziğini quyoş nuri yordamida tayyorlaydiganlar qaysi?",
+  "options": [
+   "Yaşil ösimliklar",
+   "Hayvonlar",
+   "Zamburuğlar",
+   "Viruslar"
+  ],
+  "correct": 0,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-08",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Fotosintez",
+  "question": "Ösimlik fotosintezda qaysi gazni yutadi?",
+  "options": [
+   "Kislorod",
+   "Azot",
+   "Karbonat angidrid",
+   "Vodorod"
+  ],
+  "correct": 2,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-09",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Fotosintez",
+  "question": "Fotosintez natijasida havoga qaysi gaz ajraladi?",
+  "options": [
+   "Karbonat angidrid",
+   "Kislorod",
+   "Is gazi",
+   "Metan"
+  ],
+  "correct": 1,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-10",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Ösimlik organlari",
+  "question": "Ösimlikni tuproqqa mahkamlab turadigan organ qaysi?",
+  "options": [
+   "Barg",
+   "Gul",
+   "Meva",
+   "Ildiz"
+  ],
+  "correct": 3,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-11",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Ösimlik organlari",
+  "question": "Uruğ qaysi organ içida yetiladi?",
+  "options": [
+   "Ildiz",
+   "Meva",
+   "Poya",
+   "Barg"
+  ],
+  "correct": 1,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-12",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Hayvonlar",
+  "question": "Qaysi hayvon suvda yaşab, jabra bilan nafas oladi?",
+  "options": [
+   "Delfin",
+   "Toşbaqa",
+   "Ördak",
+   "Baliq"
+  ],
+  "correct": 3,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-13",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Tabiatni muhofaza qiliş",
+  "question": "Özbekiston «Qizil kitobi»ga nima kiritiladi?",
+  "options": [
+   "Yöqolib ketiş xavfidagi turlar",
+   "Uy hayvonlari",
+   "Ekin navlari",
+   "Dori nomlari"
+  ],
+  "correct": 0,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-14",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Salomatlik",
+  "question": "Kasallik qözğatuvçi mikroblardan saqlaniş uçun eng oddiy çora qaysi?",
+  "options": [
+   "Yuvilmagan meva yeyiş",
+   "Deraza oçmaslik",
+   "Qölni sovunlab yuviş",
+   "Bir soçiqdan köpçilik foydalaniş"
+  ],
+  "correct": 2,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-15",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Yaşaş şaroiti",
+  "question": "Ösimlik ösişi uçun qaysilar kerak?",
+  "options": [
+   "Faqat qoronğilik",
+   "Suv, yoruğlik, issiqlik va havo",
+   "Faqat tuz",
+   "Faqat qum"
+  ],
+  "correct": 1,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-16",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "TIMSS uslubi: oziq zanjiri",
+  "question": "Rasmdagi oziq zanjirida burgut nima bilan oziqlanadi?",
+  "options": [
+   "Öt",
+   "Tulki",
+   "Quyon",
+   "Heç nima"
+  ],
+  "correct": 1,
+  "source": "5-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b5-1.png"
+  ]
+ },
+ {
+  "id": "b5-17",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "PISA uslubi: sabab va oqibat",
+  "question": "Rasmdagi zanjirda quyonlar keskin kamaysa, avval qaysi hayvon oziqsiz qoladi?",
+  "options": [
+   "Tulki",
+   "Öt",
+   "Heç qaysi",
+   "Faqat öt köpayadi, boşqa özgariş yöq"
+  ],
+  "correct": 0,
+  "source": "5-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b5-1.png"
+  ]
+ },
+ {
+  "id": "b5-18",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "PISA uslubi: tajriba",
+  "question": "Dilşod ikkita bir xil gulning birini qoronği şkafga qöydi. Bir haftadan söng u sarğaydi. Sababi nima?",
+  "options": [
+   "Yoruğlik yetişmagan",
+   "Suv juda köp bölgan",
+   "Tuvak kiçik",
+   "Havo issiq"
+  ],
+  "correct": 0,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-19",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "TIMSS uslubi: tajriba rejasi",
+  "question": "Tajribada faqat yoruğlik ta’sirini biliş uçun ikkala tuvakda nima bir xil bölişi kerak?",
+  "options": [
+   "Faqat tuvak rangi",
+   "Yoruğlik miqdori",
+   "Heç nima",
+   "Suv, tuproq va harorat"
+  ],
+  "correct": 3,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b5-20",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "PISA uslubi: ekologiya",
+  "question": "Daryo böyiga taşlangan plastik idişlar haqida qaysi fikr töğri?",
+  "options": [
+   "Bir kunda çirib ketadi",
+   "Baliqlarga oziq böladi",
+   "Juda uzoq vaqt çirimaydi va tabiatga zarar yetkazadi",
+   "Suvni tozalaydi"
+  ],
+  "correct": 2,
+  "source": "5-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-01",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Botanika",
+  "question": "Ösimliklarni örganadigan fan qaysi?",
+  "options": [
+   "Zoologiya",
+   "Anatomiya",
+   "Geologiya",
+   "Botanika"
+  ],
+  "correct": 3,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-02",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Hujayra",
+  "question": "Ösimlik hujayrasini hayvon hujayrasidan farqlaydigan tuzilma qaysi?",
+  "options": [
+   "Sellulozali hujayra devori",
+   "Yadro",
+   "Sitoplazma",
+   "Membrana"
+  ],
+  "correct": 0,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-03",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Hujayra",
+  "question": "Fotosintez hujayraning qaysi organoidida boradi?",
+  "options": [
+   "Xloroplast",
+   "Yadro",
+   "Vakuola",
+   "Mitoxondriya"
+  ],
+  "correct": 0,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-04",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Hujayra",
+  "question": "Irsiy axborot asosan hujayraning qaysi qismida saqlanadi?",
+  "options": [
+   "Vakuola",
+   "Hujayra devori",
+   "Hujayra şirasi",
+   "Yadro"
+  ],
+  "correct": 3,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-05",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Ildiz",
+  "question": "Ösimlik tuproqdan suv va mineral moddalarni nima orqali şimadi?",
+  "options": [
+   "Barg oğizçalari",
+   "Gul kosasi",
+   "Poya pöstloği",
+   "Ildiz tuklari"
+  ],
+  "correct": 3,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-06",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Ildiz özgarişi",
+  "question": "Sabzi va lavlagining yöğonlaşgan qismi nima?",
+  "options": [
+   "Tugunak",
+   "Ildizmeva",
+   "Piyozboş",
+   "Meva"
+  ],
+  "correct": 1,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-07",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Poya özgarişi",
+  "question": "Kartoşka tugunagi qaysi organning özgargan şakli?",
+  "options": [
+   "Poyaning",
+   "Ildizning",
+   "Bargning",
+   "Gulning"
+  ],
+  "correct": 0,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-08",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Barg",
+  "question": "Barglarda suv buğlaniş va gaz almaşinuvi nima orqali boradi?",
+  "options": [
+   "Oğizçalar",
+   "Ildiz tuklari",
+   "Tomirlar uçi",
+   "Kurtak"
+  ],
+  "correct": 0,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-09",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Gul",
+  "question": "Gulning uruğçi qismi qaysilardan iborat?",
+  "options": [
+   "Çangdon va çang ipi",
+   "Kosaça va tojbarg",
+   "Tumşuqça, ustunça, tugunça",
+   "Gulband va gulörni"
+  ],
+  "correct": 2,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-10",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Köpayiş",
+  "question": "Çangning uruğçi tumşuqçasiga tuşişi nima deyiladi?",
+  "options": [
+   "Uruğlaniş",
+   "Unib çiqiş",
+   "Çanglaniş",
+   "Köçat qiliş"
+  ],
+  "correct": 2,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-11",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Vegetativ köpayiş",
+  "question": "Qulupnay tabiatda asosan qanday vegetativ yöl bilan köpayadi?",
+  "options": [
+   "Spora bilan",
+   "Kurtaklanib bölinib",
+   "Jingalak (gajak) novdalar bilan",
+   "Ildiz tuklari bilan"
+  ],
+  "correct": 2,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-12",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Uruğ",
+  "question": "Uruğ unib çiqişi uçun qaysi şaroit şart?",
+  "options": [
+   "Faqat yoruğlik",
+   "Namlik, havo va mos harorat",
+   "Faqat ögit",
+   "Faqat şamol"
+  ],
+  "correct": 1,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-13",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Ösimliklar sinflari",
+  "question": "Ikki pallali ösimlikka misol qaysi?",
+  "options": [
+   "Loviya",
+   "Buğdoy",
+   "Makkajöxori",
+   "Şoli"
+  ],
+  "correct": 0,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-14",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Sporali ösimliklar",
+  "question": "Qaysi ösimlik uruğsiz, spora bilan köpayadi?",
+  "options": [
+   "Olma",
+   "Paxta",
+   "Qirqquloq",
+   "Terak"
+  ],
+  "correct": 2,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-15",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Ösimlik oilalari",
+  "question": "Ğöza qaysi oilaga mansub?",
+  "options": [
+   "Ra’nodoşlar",
+   "Dukkakdoşlar",
+   "Ituzumdoşlar",
+   "Gulxayridoşlar"
+  ],
+  "correct": 3,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-16",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Poya",
+  "question": "Daraxt kesimidagi yillik halqalar nimani bilişga yordam beradi?",
+  "options": [
+   "Daraxt rangini",
+   "Daraxt yoşini",
+   "Ildiz uzunligini",
+   "Gul sonini"
+  ],
+  "correct": 1,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b6-17",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "TIMSS uslubi: diagramma",
+  "question": "Diagrammaga qarang. Qaysi tuvakdagi nihol eng tez ösgan?",
+  "options": [
+   "2-tuvak",
+   "3-tuvak",
+   "Hammasi teng",
+   "1-tuvak"
+  ],
+  "correct": 3,
+  "source": "6-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b6-1.png"
+  ]
+ },
+ {
+  "id": "b6-18",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "PISA uslubi: xulosa",
+  "question": "Diagrammada 1-tuvak suğorilgan va yoruğda, 3-tuvak suğorilmagan. Qanday xulosa çiqadi?",
+  "options": [
+   "Yoruğlik zararli",
+   "Niholga suv kerak emas",
+   "Suv niholning ösişiga ta’sir qiladi",
+   "Tuvak rangi muhim"
+  ],
+  "correct": 2,
+  "source": "6-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b6-1.png"
+  ]
+ },
+ {
+  "id": "b6-19",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "TIMSS uslubi: hujayra",
+  "question": "Rasmdagi ösimlik hujayrasida 3 raqami bilan qaysi organoid belgilangan?",
+  "options": [
+   "Yadro",
+   "Xloroplast",
+   "Vakuola",
+   "Hujayra devori"
+  ],
+  "correct": 1,
+  "source": "6-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b6-2.png"
+  ]
+ },
+ {
+  "id": "b6-20",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "PISA uslubi: tajriba",
+  "question": "Ösimlik bargi yodli sinamada kökardi. Bu bargda nima borligini körsatadi?",
+  "options": [
+   "Yoğ",
+   "Kraxmal",
+   "Tuz",
+   "Kislorod"
+  ],
+  "correct": 1,
+  "source": "6-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-01",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya",
+  "question": "Hayvonlarni örganadigan fan qaysi?",
+  "options": [
+   "Botanika",
+   "Zoologiya",
+   "Mikologiya",
+   "Gistologiya"
+  ],
+  "correct": 1,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-02",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Sodda hayvonlar",
+  "question": "Qaysi biri bir hujayrali hayvon?",
+  "options": [
+   "Amyoba",
+   "Gidra",
+   "Yomğir çuvalçangi",
+   "Çumoli"
+  ],
+  "correct": 0,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-03",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Sodda hayvonlar",
+  "question": "Bezgak kasalligini nima qözğatadi?",
+  "options": [
+   "Gripp virusi",
+   "Bezgak paraziti",
+   "Askarida",
+   "Zamburuğ"
+  ],
+  "correct": 1,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-04",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Böşliqiçlilar",
+  "question": "Gidra qaysi tipga kiradi?",
+  "options": [
+   "Mollyuskalar",
+   "Böşliqiçlilar",
+   "Böğimoyoqlilar",
+   "Xordalilar"
+  ],
+  "correct": 1,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-05",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Çuvalçanglar",
+  "question": "Askarida odamning qaysi organida parazitlik qiladi?",
+  "options": [
+   "Yurakda",
+   "Miya pardasida",
+   "İngiçka içakda",
+   "Miyada"
+  ],
+  "correct": 2,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-06",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Halqali çuvalçanglar",
+  "question": "Yomğir çuvalçangining foydasi nima?",
+  "options": [
+   "Ekin bargini yeydi",
+   "Kasallik tarqatadi",
+   "Suvni ifloslantiradi",
+   "Tuproqni yumşatib, unumdorligini oşiradi"
+  ],
+  "correct": 3,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-07",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Mollyuskalar",
+  "question": "Şilliqqurt qaysi tipga mansub?",
+  "options": [
+   "Mollyuskalar",
+   "Böğimoyoqlilar",
+   "Yassi çuvalçanglar",
+   "Xordalilar"
+  ],
+  "correct": 0,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-08",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Haşarotlar",
+  "question": "Haşarotlarning neça juft oyoği bor?",
+  "options": [
+   "4 juft",
+   "5 juft",
+   "3 juft",
+   "2 juft"
+  ],
+  "correct": 2,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-09",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Böğimoyoqlilar",
+  "question": "Örgimçakning neça juft yuriş oyoği bor?",
+  "options": [
+   "3 juft",
+   "5 juft",
+   "6 juft",
+   "4 juft"
+  ],
+  "correct": 3,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-10",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Haşarotlar rivojlanişi",
+  "question": "Kapalak rivojlanişining töğri tartibi qaysi?",
+  "options": [
+   "Tuxum, gumbak, qurt, kapalak",
+   "Tuxum, qurt, gumbak, kapalak",
+   "Qurt, tuxum, kapalak, gumbak",
+   "Tuxum, kapalak, qurt, gumbak"
+  ],
+  "correct": 1,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-11",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Baliqlar",
+  "question": "Baliqlar nima bilan nafas oladi?",
+  "options": [
+   "Öpka",
+   "Traxeya",
+   "Jabra",
+   "Teri pufagi"
+  ],
+  "correct": 2,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-12",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Amfibiyalar",
+  "question": "Qurbaqa qaysi sinfga kiradi?",
+  "options": [
+   "Sudralib yuruvçilar",
+   "Baliqlar",
+   "Sutemizuvçilar",
+   "Suvda hamda quruqlikda yaşovçilar"
+  ],
+  "correct": 3,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-13",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Reptiliyalar",
+  "question": "Kaltakesak qaysi sinfga mansub?",
+  "options": [
+   "Sudralib yuruvçilar",
+   "Amfibiyalar",
+   "Quşlar",
+   "Sutemizuvçilar"
+  ],
+  "correct": 0,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-14",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Quşlar",
+  "question": "Quşlarning uçişga moslaşgan belgisi qaysi?",
+  "options": [
+   "Oğir suyaklar",
+   "Tişli jağ",
+   "Jabra",
+   "Içi kövak yengil suyaklar"
+  ],
+  "correct": 3,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-15",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Sutemizuvçilar",
+  "question": "Qaysi biri sutemizuvçi?",
+  "options": [
+   "Pingvin",
+   "Akula",
+   "Timsoh",
+   "Körşapalak"
+  ],
+  "correct": 3,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-16",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Sutemizuvçilar",
+  "question": "Delfin nima bilan nafas oladi?",
+  "options": [
+   "Jabra",
+   "Öpka",
+   "Teri",
+   "Traxeya"
+  ],
+  "correct": 1,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-17",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "TIMSS uslubi: oziq zanjiri",
+  "question": "Rasmdagi oziq zanjirida birlamçi mahsulot nimadan iborat?",
+  "options": [
+   "Çörtan",
+   "Skopa",
+   "Plankton",
+   "Mayda baliq"
+  ],
+  "correct": 2,
+  "source": "7-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b7-1.png"
+  ]
+ },
+ {
+  "id": "b7-18",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "PISA uslubi: ekologik muvozanat",
+  "question": "Rasmdagi zanjirda çörtan köplab ovlansa, mayda baliqlar soni avval qanday özgaradi?",
+  "options": [
+   "Köpayadi",
+   "Kamayadi",
+   "Özgarmaydi",
+   "Darhol yöqoladi"
+  ],
+  "correct": 0,
+  "source": "7-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b7-1.png"
+  ]
+ },
+ {
+  "id": "b7-19",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "PISA uslubi: biologik kuraş",
+  "question": "Fermer zararkunanda haşarotlarga qarşi kimyoviy vosita örniga nimani qöllasa, tabiatga zarar kamroq böladi?",
+  "options": [
+   "Ularning tabiiy kuşandalarini",
+   "Köproq zahar",
+   "Daladagi quşlarni haydaş",
+   "Suvni töxtatiş"
+  ],
+  "correct": 0,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b7-20",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Nima uçun kanali yerlarda yurgandan keyin tanani tekşiriş kerak?",
+  "options": [
+   "Kana foydali bölgani uçun",
+   "Kana terini isitadi",
+   "Kana kasallik yuqtirişi mumkin",
+   "Kana faqat ösimlik yeydi"
+  ],
+  "correct": 2,
+  "source": "7-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-01",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Tayanç-harakat",
+  "question": "Katta odam skeletida taxminan neçta suyak bor?",
+  "options": [
+   "206 ta",
+   "106 ta",
+   "306 ta",
+   "500 ta"
+  ],
+  "correct": 0,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-02",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Qon",
+  "question": "Qonning kislorod taşiydigan hujayralari qaysi?",
+  "options": [
+   "Eritrotsitlar",
+   "Leykotsitlar",
+   "Trombotsitlar",
+   "Neyronlar"
+  ],
+  "correct": 0,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-03",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "İmmunitet",
+  "question": "Organizmni mikroblardan himoya qiladigan qon hujayralari qaysi?",
+  "options": [
+   "Eritrotsitlar",
+   "Leykotsitlar",
+   "Trombotsitlar",
+   "Osteotsitlar"
+  ],
+  "correct": 1,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-04",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Qon",
+  "question": "Qon ivişida qaysilar qatnaşadi?",
+  "options": [
+   "Eritrotsitlar",
+   "Neyronlar",
+   "Alveolalar",
+   "Trombotsitlar"
+  ],
+  "correct": 3,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-05",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Qon aylaniş",
+  "question": "Odam yuragi neçta kameradan iborat?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "correct": 3,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-06",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Nafas oliş",
+  "question": "Gaz almaşinuvi öpkaning qayerida boradi?",
+  "options": [
+   "Traxeyada",
+   "Alveolalarda",
+   "Burun böşliğida",
+   "Hiqildoqda"
+  ],
+  "correct": 1,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-07",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Hazm qiliş",
+  "question": "Ovqat hazm böliş qayerda boşlanadi?",
+  "options": [
+   "Oğiz böşliğida",
+   "Oşqozonda",
+   "Ingiçka içakda",
+   "Jigarda"
+  ],
+  "correct": 0,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-08",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Hazm qiliş",
+  "question": "Oziq moddalar qonga asosan qayerda söriladi?",
+  "options": [
+   "Oğizda",
+   "Qiziloöngaçda",
+   "Yöğon içakda",
+   "Ingiçka içakda"
+  ],
+  "correct": 3,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-09",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Hazm bezlari",
+  "question": "Ötni qaysi organ işlab çiqaradi?",
+  "options": [
+   "Oşqozon",
+   "Jigar",
+   "Buyrak",
+   "Taloq"
+  ],
+  "correct": 1,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-10",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Ayiriş",
+  "question": "Qonni tozalab, siydik hosil qiladigan organ qaysi?",
+  "options": [
+   "Jigar",
+   "Öpka",
+   "Yurak",
+   "Buyrak"
+  ],
+  "correct": 3,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-11",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Endokrin tizim",
+  "question": "Insulin qaysi bezda işlab çiqariladi?",
+  "options": [
+   "Qalqonsimon bezda",
+   "Buyrak usti bezida",
+   "Me’da osti bezida",
+   "Gipofizda"
+  ],
+  "correct": 2,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-12",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Nerv tizimi",
+  "question": "Nerv tizimining asosiy hujayrasi qaysi?",
+  "options": [
+   "Neyron",
+   "Eritrotsit",
+   "Osteotsit",
+   "Epiteliy"
+  ],
+  "correct": 0,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-13",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Sezgi organlari",
+  "question": "Muvozanatni saqlaş organi qayerda joylaşgan?",
+  "options": [
+   "Közda",
+   "Burunda",
+   "İçki quloqda",
+   "Tilda"
+  ],
+  "correct": 2,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-14",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Köriş",
+  "question": "Közga tuşgan tasvir qayerda hosil böladi?",
+  "options": [
+   "Şox pardada",
+   "Tör pardada",
+   "Qoraçiqda",
+   "Qovoqda"
+  ],
+  "correct": 1,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-15",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Vitaminlar",
+  "question": "Raxit kasalligi asosan qaysi vitamin yetişmaganda rivojlanadi?",
+  "options": [
+   "D vitamini",
+   "C vitamini",
+   "B₁ vitamini",
+   "K vitamini"
+  ],
+  "correct": 0,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-16",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Birinçi yordam",
+  "question": "Arteriyadan qon ketganda qanday birinçi yordam beriladi?",
+  "options": [
+   "Yarani issiq suvga tiqiş",
+   "Yaradan pastini boğlaş",
+   "Yaradan yuqorisidan jgut qöyiş",
+   "Heç narsa qilmaslik"
+  ],
+  "correct": 2,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-17",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "TIMSS uslubi: diagramma",
+  "question": "Diagrammaga qarang. Yugurganda puls tinç holatga nisbatan neçtaga oşgan?",
+  "options": [
+   "28",
+   "78",
+   "50",
+   "222"
+  ],
+  "correct": 1,
+  "source": "8-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b8-1.png"
+  ]
+ },
+ {
+  "id": "b8-18",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "PISA uslubi: tuşuntiriş",
+  "question": "Nima uçun yugurganda puls tezlaşadi?",
+  "options": [
+   "Qon miqdori kamayadi",
+   "Öpka işlamay qoladi",
+   "Muskullarga köproq kislorod kerak böladi",
+   "Suyaklar uzayadi"
+  ],
+  "correct": 2,
+  "source": "8-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b8-1.png"
+  ]
+ },
+ {
+  "id": "b8-19",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Antibiotiklar haqida qaysi fikr töğri?",
+  "options": [
+   "Gripp virusini öldiradi",
+   "Har qanday isitmada içiladi",
+   "Viruslarga ta’sir qilmaydi, şifokor tayinlaganda içiladi",
+   "Yarmida töxtatiş mumkin"
+  ],
+  "correct": 2,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b8-20",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "PISA uslubi: profilaktika",
+  "question": "Vaksina organizmda nima hosil qiladi?",
+  "options": [
+   "Yangi virus",
+   "Qandli diabet",
+   "Qon guruhi",
+   "Kasallikka qarşi immunitet"
+  ],
+  "correct": 3,
+  "source": "8-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-01",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya",
+  "question": "Hujayra nazariyasiga köra barça tirik organizmlar nimadan tuzilgan?",
+  "options": [
+   "Hujayralardan",
+   "Atomlardan boşqa heç nimadan",
+   "Kristallardan",
+   "Töqimasiz moddadan"
+  ],
+  "correct": 0,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-02",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Organoidlar",
+  "question": "Hujayraning «energiya stansiyasi» qaysi organoid?",
+  "options": [
+   "Ribosoma",
+   "Golji majmuasi",
+   "Lizosoma",
+   "Mitoxondriya"
+  ],
+  "correct": 3,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-03",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Organoidlar",
+  "question": "Oqsil sintezi qaysi organoidda boradi?",
+  "options": [
+   "Lizosomada",
+   "Vakuolada",
+   "Ribosomada",
+   "Sentriolada"
+  ],
+  "correct": 2,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-04",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Nuklein kislotalar",
+  "question": "DNK tarkibiga qaysi azotli asos kirmaydi?",
+  "options": [
+   "Adenin",
+   "Timin",
+   "Guanin",
+   "Uratsil"
+  ],
+  "correct": 3,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-05",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Nuklein kislotalar",
+  "question": "DNKda adeninga qaysi asos komplementar?",
+  "options": [
+   "Guanin",
+   "Sitozin",
+   "Uratsil",
+   "Timin"
+  ],
+  "correct": 3,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-06",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Oqsil biosintezi",
+  "question": "DNKdan i-RNK sintezlanişi qanday ataladi?",
+  "options": [
+   "Transkripsiya",
+   "Translyatsiya",
+   "Replikatsiya",
+   "Mutatsiya"
+  ],
+  "correct": 0,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-07",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Organik moddalar",
+  "question": "Oqsillarning monomeri nima?",
+  "options": [
+   "Glyukoza",
+   "Nukleotidlar",
+   "Yoğ kislotalari",
+   "Aminokislotalar"
+  ],
+  "correct": 3,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-08",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Hujayra bölinişi",
+  "question": "Somatik hujayralar qanday bölinadi?",
+  "options": [
+   "Meyoz",
+   "Kurtaklaniş",
+   "Mitoz",
+   "Sporalaniş"
+  ],
+  "correct": 2,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-09",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Meyoz",
+  "question": "Meyoz natijasida qanday hujayralar hosil böladi?",
+  "options": [
+   "Diploid teri hujayralari",
+   "Gaploid jinsiy hujayralar",
+   "Poliploid ildiz hujayralari",
+   "Yadrosiz hujayralar"
+  ],
+  "correct": 1,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-10",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Irsiyat",
+  "question": "Odam somatik hujayrasida neçta xromosoma bor?",
+  "options": [
+   "23",
+   "48",
+   "44",
+   "46"
+  ],
+  "correct": 3,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-11",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Ontogenez",
+  "question": "Uruğlangan tuxum hujayra qanday ataladi?",
+  "options": [
+   "Gameta",
+   "Zigota",
+   "Spora",
+   "Kurtak"
+  ],
+  "correct": 1,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-12",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Genetika",
+  "question": "Mendel tajribalarini qaysi ösimlikda ötkazgan?",
+  "options": [
+   "Buğdoy",
+   "Ğöza",
+   "Nöxat",
+   "Makkajöxori"
+  ],
+  "correct": 2,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-13",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Genetika masalasi",
+  "question": "Aa × Aa çatiştirilganda fenotip böyiça nisbat (töliq dominantlik) qanday?",
+  "options": [
+   "3 : 1",
+   "1 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "correct": 0,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-14",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Genetika masalasi",
+  "question": "Aa × aa çatiştirilganda avlodda aa genotipli organizmlar uluşi qança?",
+  "options": [
+   "25 %",
+   "50 %",
+   "75 %",
+   "100 %"
+  ],
+  "correct": 1,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-15",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Seleksiya",
+  "question": "Seleksiya nima bilan şuğullanadi?",
+  "options": [
+   "Yangi nav va zotlar yaratiş bilan",
+   "Qazilmalarni öqiş bilan",
+   "Ob-havoni kuzatiş bilan",
+   "Dori sotiş bilan"
+  ],
+  "correct": 0,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-16",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Hayotiy jarayonlar",
+  "question": "Fermentlar qanday vazifani bajaradi?",
+  "options": [
+   "Irsiy axborot saqlaydi",
+   "Kimyoviy reaksiyalarni tezlaştiradi",
+   "Hujayra devorini hosil qiladi",
+   "Faqat energiya zaxirasi böladi"
+  ],
+  "correct": 1,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-17",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "TIMSS uslubi: komplementarlik",
+  "question": "DNK zanjiri A–T–G–C bölsa, unga komplementar zanjir qaysi?",
+  "options": [
+   "U–A–C–G",
+   "T–A–C–G",
+   "A–T–G–C",
+   "G–C–A–T"
+  ],
+  "correct": 1,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-18",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "Bitta hujayra ketma-ket 3 marta mitoz bilan bölinsa, neçta hujayra hosil böladi?",
+  "options": [
+   "8",
+   "3",
+   "6",
+   "9"
+  ],
+  "correct": 0,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-19",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "PISA uslubi: irsiyat",
+  "question": "Ota-ona qöy közli (dominant), farzand kök közli. Ota-onaning genotipi qanday bölgan?",
+  "options": [
+   "Ikkalasi ham AA",
+   "Biri AA, biri aa",
+   "Ikkalasi ham Aa",
+   "Ikkalasi ham aa"
+  ],
+  "correct": 2,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b9-20",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Nima uçun yaqin qarindoşlar orasidagi nikoh xavfli?",
+  "options": [
+   "Xromosomalar soni ikki barobar oşadi",
+   "DNK yöqoladi",
+   "Zararli retsessiv genlar juftlaşişi ehtimoli ortadi",
+   "Qon guruhi özgaradi"
+  ],
+  "correct": 2,
+  "source": "9-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-01",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Hayot darajalari",
+  "question": "Hayotning eng quyi tuzilişi darajasi qaysi?",
+  "options": [
+   "Molekulyar",
+   "Organizm",
+   "Populyatsiya",
+   "Biosfera"
+  ],
+  "correct": 0,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-02",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Hujayra tarkibi",
+  "question": "Tirik organizmlarda eng köp uçraydigan anorganik modda qaysi?",
+  "options": [
+   "Tuz",
+   "Kislota",
+   "Suv",
+   "Is gazi"
+  ],
+  "correct": 2,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-03",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Metabolizm",
+  "question": "ATF hujayrada qanday vazifani bajaradi?",
+  "options": [
+   "Irsiy axborot taşuvçi",
+   "Universal energiya manbai",
+   "Quriliş oqsili",
+   "Gormon"
+  ],
+  "correct": 1,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-04",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Metabolizm",
+  "question": "Glikoliz hujayraning qayerida boradi?",
+  "options": [
+   "Yadroda",
+   "Ribosomada",
+   "Sitoplazmada",
+   "Xloroplastda"
+  ],
+  "correct": 2,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-05",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Fotosintez",
+  "question": "Fotosintezning yoruğlik bosqiçi qayerda boradi?",
+  "options": [
+   "Stromada faqat",
+   "Tilakoid membranalarida",
+   "Mitoxondriyada",
+   "Yadroda"
+  ],
+  "correct": 1,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-06",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetik kod",
+  "question": "Uç nukleotiddan iborat kod birligi nima deyiladi?",
+  "options": [
+   "Triplet (kodon)",
+   "Gen",
+   "Allel",
+   "Xromatida"
+  ],
+  "correct": 0,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-07",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika",
+  "question": "Organizmning barça genlari majmui nima?",
+  "options": [
+   "Genotip",
+   "Fenotip",
+   "Kariotip",
+   "Populyatsiya"
+  ],
+  "correct": 0,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-08",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Meyoz",
+  "question": "Gomologik xromosomalarning ayrim qismlarini almaşinişi qanday ataladi?",
+  "options": [
+   "Krossingover",
+   "Konyugatsiyasiz böliniş",
+   "Translyatsiya",
+   "Partenogenez"
+  ],
+  "correct": 0,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-09",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Jins genetikasi",
+  "question": "Odamda ögil bolaning jinsiy xromosomalari qaysi?",
+  "options": [
+   "XX",
+   "XO",
+   "XY",
+   "YY"
+  ],
+  "correct": 2,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-10",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Jinsga birikkan irsiyat",
+  "question": "Daltonizm geni qayerda joylaşgan?",
+  "options": [
+   "Y xromosomada",
+   "21-xromosomada",
+   "X xromosomada",
+   "Mitoxondriyada"
+  ],
+  "correct": 2,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-11",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Mutatsiyalar",
+  "question": "Daun sindromi nima bilan boğliq?",
+  "options": [
+   "Vitamin yetişmasligi",
+   "Virus yuqişi",
+   "Şikastlaniş",
+   "21-juftda ortiqça xromosoma"
+  ],
+  "correct": 3,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-12",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Evolyutsiya",
+  "question": "Tabiiy tanlaniş nazariyasi muallifi kim?",
+  "options": [
+   "G. Mendel",
+   "L. Paster",
+   "R. Guk",
+   "Ç. Darvin"
+  ],
+  "correct": 3,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-13",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Evolyutsiya",
+  "question": "Evolyutsiyaning boşlanğiç birligi nima?",
+  "options": [
+   "Hujayra",
+   "Populyatsiya",
+   "Biosfera",
+   "Organ"
+  ],
+  "correct": 1,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-14",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Biotexnologiya",
+  "question": "Gen injeneriyasi yordamida bakteriyalardan olinadigan dori qaysi?",
+  "options": [
+   "Aspirin",
+   "Insulin",
+   "Yod",
+   "Oş tuzi"
+  ],
+  "correct": 1,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-15",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Evolyutsiya dalillari",
+  "question": "Gomologik organlarga misol qaysi?",
+  "options": [
+   "Kapalak va quş qanoti",
+   "Odam qöli va kit suzgiçi",
+   "Kaktus tikani va arining nişi",
+   "Baliq va delfin şakli"
+  ],
+  "correct": 1,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-16",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Metabolizm",
+  "question": "Kislorodsiz nafas oliş natijasida muskullarda nima töplanadi?",
+  "options": [
+   "Kraxmal",
+   "Xlorofill",
+   "Insulin",
+   "Sut kislotasi"
+  ],
+  "correct": 3,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-17",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "TIMSS uslubi: genetika masalasi",
+  "question": "AA × aa çatiştirişdan olingan F₁ avlodning genotipi qanday?",
+  "options": [
+   "Hammasi AA",
+   "Yarmi aa",
+   "1 : 2 : 1",
+   "Hammasi Aa"
+  ],
+  "correct": 3,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-18",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "PISA uslubi: Çargaff qoidasi",
+  "question": "DNKning 20 % i adenin bölsa, guanin neça foiz?",
+  "options": [
+   "20 %",
+   "60 %",
+   "30 %",
+   "80 %"
+  ],
+  "correct": 2,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-19",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "PISA uslubi: tabiiy tanlaniş",
+  "question": "Bakteriyalar antibiotikka çidamli bölib qoliş sababi nima?",
+  "options": [
+   "Çidamlilari tirik qolib köpayadi",
+   "Antibiotik ularni oziqlantiradi",
+   "Bakteriyalar öylab moslaşadi",
+   "Antibiotik virusga aylanadi"
+  ],
+  "correct": 0,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b10-20",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "PISA uslubi: ilmiy savodxonlik",
+  "question": "Genetik özgartirilgan mahsulot haqida eng ilmiy yondaşuv qaysi?",
+  "options": [
+   "Mişmişga işoniş",
+   "Reklamaga qarab qaror qiliş",
+   "Rangiga qarab baholaş",
+   "Tadqiqot natijalari va nazorat xulosalariga tayaniş"
+  ],
+  "correct": 3,
+  "source": "10-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-01",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya",
+  "question": "Ekologiya nimani örganadi?",
+  "options": [
+   "Faqat hujayra tuzilişini",
+   "Faqat genlarni",
+   "Toğ jinslarini",
+   "Organizmlarning muhit bilan munosabatini"
+  ],
+  "correct": 3,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-02",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologik omillar",
+  "question": "Abiotik omilga misol qaysi?",
+  "options": [
+   "Yirtqiçlik",
+   "Parazitizm",
+   "Harorat",
+   "Raqobat"
+  ],
+  "correct": 2,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-03",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologik omillar",
+  "question": "Biotik omilga misol qaysi?",
+  "options": [
+   "Yoruğlik",
+   "Yirtqiçlik",
+   "Namlik",
+   "Şamol"
+  ],
+  "correct": 1,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-04",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekosistema",
+  "question": "Ekosistemada organik moddani hosil qiluvçilar kimlar?",
+  "options": [
+   "Konsumentlar",
+   "Produtsentlar",
+   "Redutsentlar",
+   "Parazitlar"
+  ],
+  "correct": 1,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-05",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekosistema",
+  "question": "Çirindilarni parçalovçi organizmlar qanday ataladi?",
+  "options": [
+   "Produtsentlar",
+   "Konsumentlar",
+   "Simbiontlar",
+   "Redutsentlar"
+  ],
+  "correct": 3,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-06",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Organizmlar munosabati",
+  "question": "Likenda zamburuğ va suv ötining munosabati qanday?",
+  "options": [
+   "Parazitizm",
+   "Yirtqiçlik",
+   "Raqobat",
+   "Simbioz"
+  ],
+  "correct": 3,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-07",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Biosfera",
+  "question": "Biosfera haqidagi ta’limotni kim yaratgan?",
+  "options": [
+   "Ç. Darvin",
+   "K. Linney",
+   "V. I. Vernadskiy",
+   "I. Pavlov"
+  ],
+  "correct": 2,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-08",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Biosfera",
+  "question": "Ozon qatlami nimadan himoya qiladi?",
+  "options": [
+   "Ultrabinafşa nurlardan",
+   "Yomğirdan",
+   "Şamoldan",
+   "Tovuşdan"
+  ],
+  "correct": 0,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-09",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Global muammolar",
+  "question": "İssiqxona effektini kuçaytiradigan asosiy gazlardan biri qaysi?",
+  "options": [
+   "Karbonat angidrid",
+   "Argon",
+   "Neon",
+   "Geliy"
+  ],
+  "correct": 0,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-10",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologik muammolar",
+  "question": "Orol dengizining qurişiga asosiy sabab nima?",
+  "options": [
+   "Vulqon otilişi",
+   "Daryo suvlarining suğoriş uçun köp olinişi",
+   "Baliq ovlaniş",
+   "Muzlik davri"
+  ],
+  "correct": 1,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-11",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Umumbiologiya",
+  "question": "Hujayra nazariyasi, evolyutsiya va genetika qonunlari qaysi turkumga kiradi?",
+  "options": [
+   "Umumbiologik qonuniyatlar",
+   "Fizika qonunlari",
+   "Huquq normalari",
+   "Grammatik qoidalar"
+  ],
+  "correct": 0,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-12",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolyutsiya",
+  "question": "Analogik organlarga misol qaysi?",
+  "options": [
+   "Odam qöli va körşapalak qanoti",
+   "Ot oyoği va odam qöli",
+   "Kit suzgiçi va it panjasi",
+   "Kapalak va quş qanoti"
+  ],
+  "correct": 3,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-13",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolyutsiya omillari",
+  "question": "Yangi tur hosil böliş jarayonida qaysi omil asosiy yönaltiruvçi hisoblanadi?",
+  "options": [
+   "Tabiiy tanlaniş",
+   "Tasodifiy yomğir",
+   "Odat",
+   "Xohiş"
+  ],
+  "correct": 0,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-14",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Muhofaza",
+  "question": "Tabiatda qörirxonalarning asosiy vazifasi nima?",
+  "options": [
+   "Ov qiliş",
+   "Tabiiy majmua va turlarni asraş",
+   "Zavod quriş",
+   "Çiqindi saqlaş"
+  ],
+  "correct": 1,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-15",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Populyatsiya",
+  "question": "Populyatsiya nima?",
+  "options": [
+   "Barça turlar yiğindisi",
+   "Bir turning muayyan hududda yaşovçi individlari töplami",
+   "Bitta organizm",
+   "Bitta töqima"
+  ],
+  "correct": 1,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-16",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Agroekosistema",
+  "question": "Ekin almaşlab ekişning foydasi nima?",
+  "options": [
+   "Suv keraksiz böladi",
+   "Quyoş kerak bölmaydi",
+   "Tuproq unumdorligi saqlanadi va zararkunanda kamayadi",
+   "Tuproq şörlanadi"
+  ],
+  "correct": 2,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-17",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "TIMSS uslubi: energiya piramidasi",
+  "question": "Rasmda energiya piramidasi berilgan. 10 % qoidasiga köra «?» örnida qança energiya böladi?",
+  "options": [
+   "100 kJ",
+   "10 kJ",
+   "900 kJ",
+   "1 000 kJ"
+  ],
+  "correct": 0,
+  "source": "11-sinf biologiya dasturi asosida",
+  "images": [
+   "assets/q/b11-1.png"
+  ]
+ },
+ {
+  "id": "b11-18",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "PISA uslubi: ekologik tahlil",
+  "question": "Dalada bitta turdagi ekin uzoq yil ekilsa, nima uçun xavf ortadi?",
+  "options": [
+   "Biologik xilma-xillik ortadi",
+   "Tuproq öz-özidan boyiydi",
+   "Zararkunanda va kasalliklar töplanib qoladi",
+   "Haşarotlar butunlay yöqoladi"
+  ],
+  "correct": 2,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-19",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "PISA uslubi: evtrofikatsiya",
+  "question": "Köldagi suvga köp ögit oqib tuşsa, birinçi bölib nima yuz beradi?",
+  "options": [
+   "Baliqlar köpayadi",
+   "Suv tozalanadi",
+   "Kislorod doimiy oşadi",
+   "Suv ötlari keskin köpayadi"
+  ],
+  "correct": 3,
+  "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "b11-20",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "PISA uslubi: barqaror rivojlaniş",
+  "question": "Uyda energiyani tejaş tabiatga qanday foyda beradi?",
+  "options": [
+   "Ozon yemiriladi",
+   "Haroratni keskin oşiradi",
+   "Yoqilği sarfi va zararli gazlar kamayadi",
+   "Suvni ifloslantiradi"
+  ],
+  "correct": 2,
+  "source": "11-sinf biologiya dasturi asosida"
  }
 ]
