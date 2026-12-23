@@ -52,3 +52,4 @@
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .school-card, .class-card, .heat-table tr { break-inside: avoid; }
 }
+#filters[hidden] { display: none; }
