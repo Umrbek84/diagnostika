@@ -1,890 +1,5 @@
 [
  {
-  "id": "p-kim-1-s4",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Modda va jism",
-  "question": "Kimyoviy hodisa (reaksiya) fizika hodisasidan qanday asosiy xususiyati bilan farq qiladi?",
-  "options": [
-   "Yangi xossaga ega bo'lgan yangi modda hosil bo'lishi bilan",
-   "Moddaning faqat shakli o'zgarishi bilan",
-   "Agregat holati o'zgarishi bilan",
-   "Haroratning o'zgarmasligi bilan"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-2-s4",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Valentlik",
-  "question": "H₂O va CO₂ birikmalarida kislorodning valentligi nechaga teng?",
-  "options": [
-   "I",
-   "II (ikki valentli)",
-   "IV",
-   "VI"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-3-s4",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Molyar massa",
-  "question": "Sulfat kislotaning (H₂SO₄) nisbiy molekulyar massasini hisoblang (Ar: H=1, S=32, O=16):",
-  "options": [
-   "82 g/mol",
-   "100 g/mol",
-   "98 g/mol",
-   "96 g/mol"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-4-s4",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Davriy qonun",
-  "question": "Kimyoviy elementlar davriy qonunini 1869-yilda kashf etgan olim kim?",
-  "options": [
-   "D. Dalton",
-   "A. Avogadro",
-   "A. Lavuazye",
-   "D.I. Mendeleyev"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-5-s4",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Avogadro qonuni",
-  "question": "Normal sharoitda (n.sh.) 1 mol har qanday gaz qanday hajmni egallaydi?",
-  "options": [
-   "1 litr",
-   "22.4 litr",
-   "44.8 litr",
-   "11.2 litr"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-6-s4",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Kimyoviy bog'lanish",
-  "question": "Osh tuzi (NaCl) kristall panjarasida atomlar orasida qanday bog'lanish mavjud?",
-  "options": [
-   "Vodorod bog'lanish",
-   "Metall bog'lanish",
-   "Ionli bog'lanish",
-   "Kovalent qutbsiz"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-7-s4",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Elektrolitik dissotsilanish",
-  "question": "Suvli eritmada vodorod kationlarini (H⁺) hosil qilib dissotsilanuvchi murakkab moddalar nima deyiladi?",
-  "options": [
-   "Asoslar",
-   "Tuzlar",
-   "Oksidlar",
-   "Kislotalar"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-8-s4",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Muhit ko'rsatkichi (pH)",
-  "question": "Neytral suvli eritmada vodorod ko'rsatkichi (pH) nechaga teng?",
-  "options": [
-   "pH = 7",
-   "pH = 1",
-   "pH = 14",
-   "pH = 0"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-9-s4",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Oksidlanish-qaytarilish",
-  "question": "Kimyoviy reaksiyada elektron bergan zarracha qanday jarayonga uchraydi?",
-  "options": [
-   "Qaytariladi",
-   "Neytrallanadi",
-   "Oksidlanadi (o'zi esa qaytaruvchi bo'ladi)",
-   "Cho'kmaga tushadi"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-10-s4",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Alkanlar",
-  "question": "To'yingan uglevodorodlar (alkanlar) gomologik qatorining umumiy formulasi qaysi?",
-  "options": [
-   "C_n H_2n",
-   "C_n H_(2n-2)",
-   "C_n H_(2n-6)",
-   "C_n H_(2n+2)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-11-s4",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Tuzilish nazariyasi",
-  "question": "Organik moddalar kimyoviy tuzilish nazariyasini yaratgan rus olimi kim?",
-  "options": [
-   "A.M. Butlerov",
-   "N.N. Zinin",
-   "F. Völer",
-   "V.V. Markovnikov"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-12-s4",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Alkenlar",
-  "question": "Etilen (C₂H₄) molekulasidagi uglerod atomlari orasida qanday bog' mavjud?",
-  "options": [
-   "Faqat oddiy bog'",
-   "Bitta qo'shbog' (bitta σ va bitta π bog')",
-   "Vodorod bog'",
-   "Uchbog'"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-13-s4",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Aromatik uglevodorodlar",
-  "question": "Benzol molekulasi (C₆H₆) formulasini halqa ko'rinishida taklif etgan olim kim?",
-  "options": [
-   "G. Kolbe",
-   "M. Bertlo",
-   "A. Zaytsev",
-   "A. Kekule"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-14-s4",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Spirtlar",
-  "question": "Tibbiyotda va sanoatda keng qo'llaniladigan bir atomli to'yingan spirt — etil spirtining formulasi qaysi?",
-  "options": [
-   "C₂H₅OH",
-   "C₃H₇OH",
-   "C₂H₄(OH)₂",
-   "CH₃OH"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-15-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Karbon kislotalar",
-  "question": "Sirka kislotasining (etan kislota) formulasi to'g'ri ko'rsatilgan qatorni toping:",
-  "options": [
-   "C₃H₇COOH",
-   "CH₃COOH",
-   "HCOOH",
-   "C₂H₅COOH"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-16-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Murakkab efirlar va yog'lar",
-  "question": "Yog'lar (triglitseridlar) qanday moddalarning o'zaro ta'sirlashuvidan hosil bo'ladi?",
-  "options": [
-   "Benzol va azot kislotadan",
-   "Etanol va sirka kislotadan",
-   "Glitserin va yuqori yog' kislotalaridan",
-   "Glyukoza va aminokislotadan"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-17-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Uglevodlar",
-  "question": "Fotosintez natijasida yashil o'simliklarda hosil bo'ladigan eng muhim monosaxarid qaysi?",
-  "options": [
-   "Glyukoza (C₆H₁₂O₆)",
-   "Saxaroza",
-   "Selluloza",
-   "Kraxmal"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-18-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Aminokislotalar va oqsillar",
-  "question": "Oqsil molekulasida aminokislota qoldiqlari o'zaro qanday bog' orqali birlashadi?",
-  "options": [
-   "Glikozid bog'",
-   "Peptid bog' (-CO-NH-)",
-   "Murakkab efir bog'i",
-   "Metall bog'"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-19-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Polimerlar",
-  "question": "Polietilen qaysi monomerning polimerlanish reaksiyasidan olinadi?",
-  "options": [
-   "Propilen",
-   "Metan",
-   "Etilen (CH₂=CH₂)",
-   "Atsetilen"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-20-s4",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Kimyoviy muvozanat",
-  "question": "Tizimga tashqaridan ta'sir etilganda muvozanat shu ta'sirni kamaytiradigan tomonga siljiydi. Bu qaysi prinsip?",
-  "options": [
-   "Gess qonuni",
-   "Vant-Goff qoidasi",
-   "Avogadro qonuni",
-   "Le Shatelye prinsipi"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-21-s5",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Sof modda va aralashmalar",
-  "question": "Quyidagi moddalardan qaysi biri toza (yakka) kimyoviy birikmaga misol bo'ladi?",
-  "options": [
-   "Distillangan suv (H₂O)",
-   "Dengiz suvi",
-   "Havo",
-   "Tuproq"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-22-s5",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Atom tuzilishi",
-  "question": "Atom yadrosi qanday elementar zarrachalardan tashkil topgan?",
-  "options": [
-   "Protonlar va elektronlar",
-   "Protonlar va neytronlar",
-   "Faqat pozitronlar",
-   "Faqat elektronlar"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-23-s5",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Valentlik",
-  "question": "Suv molekulasida (H₂O) kislorod atomining valentligi nechaga teng?",
-  "options": [
-   "III (uch)",
-   "I (bir)",
-   "II (ikki)",
-   "IV (to'rt)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-24-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Davriy qonun",
-  "question": "Mendeleyev davriy sistemasida elementning tartib raqami uning qanday asosiy xususiyatiga teng?",
-  "options": [
-   "Elementning zichligiga",
-   "Atomning nisbiy atom massasiga",
-   "Neytronlar soniga",
-   "Atom yadrosidagi protonlar soniga (yadro zaryadiga)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-25-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Kislotalar",
-  "question": "Sulfat kislotasining kimyoviy formulasi to'g'ri ko'rsatilgan qatorni toping:",
-  "options": [
-   "HCl",
-   "H₂SO₄",
-   "HNO₃",
-   "H₃PO₄"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-26-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Lakmus indikatori",
-  "question": "Kislotali muhitda ko'k lakmus qog'ozi qanday rangga kiradi?",
-  "options": [
-   "Sariq rangga",
-   "Binafsha rangga",
-   "Qizil rangga",
-   "Ko'k rangga"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-27-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Oksidlar",
-  "question": "Elementning kislorod bilan hosil qilgan binar birikmasi nima deb ataladi?",
-  "options": [
-   "Tuz",
-   "Kislota",
-   "Asos",
-   "Oksid"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-28-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Kimyoviy bog'lanish turlari",
-  "question": "Elektrmanfiyligi bir xil yoki deyarli teng bo'lgan nometall atomlari orasida (masalan, O₂, N₂) qanday bog'lanish hosil bo'ladi?",
-  "options": [
-   "Qutbsiz kovalent bog'lanish",
-   "Metall bog'lanish",
-   "Qutbli kovalent bog'lanish",
-   "Ionli bog'lanish"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-29-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Modda miqdori (Mol)",
-  "question": "1 mol har qanday moddada nechta molekula yoki atom bo'ladi (Avogadro doimiysi)?",
-  "options": [
-   "22.4 * 10²³ ta",
-   "1.66 * 10⁻²⁴ ta",
-   "6.02 * 10²³ ta",
-   "3.14 * 10²³ ta"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-30-s5",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Gazlarning molyar hajmi",
-  "question": "Normal sharoitda (n.sh.) 1 mol ixtiyoriy gaz qancha hajm egallaydi?",
-  "options": [
-   "44.8 litr",
-   "1.0 litr",
-   "11.2 litr",
-   "22.4 litr"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-31-s5",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Elektrolitik dissotsilanish",
-  "question": "Suvda eriganda yoki suyuqlantirilganda musbat kationlar va manfiy anionlarga ajraluvchi moddalar qanday ataladi?",
-  "options": [
-   "Elektrolitlar",
-   "Noelektrolitlar",
-   "Ingibitorlar",
-   "Katalizatorlar"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-32-s5",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Oksidlanish-qaytarilish reaksiyalari",
-  "question": "Oksidlanish-qaytarilish reaksiyasida elektron qabul qilib olgan element qanday nomlanadi va uning oksidlanish darajasi qanday o'zgaradi?",
-  "options": [
-   "Indikator; o'zgarmaydi",
-   "Oksidlovchi; oksidlanish darajasi kamayadi",
-   "Qaytaruvchi; oksidlanish darajasi ortadi",
-   "Katalizator; o'zgarmaydi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-33-s5",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Metallarning faollik qatori",
-  "question": "Metallarning elektrokimyoviy faollik qatorida vodoroddan chapda joylashgan metallar kislotalardan nimani siqib chiqaradi?",
-  "options": [
-   "Xlor gazini",
-   "Kislorod gazini",
-   "Suvni",
-   "Vodorod gazini (H₂)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-34-s5",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Alkanlar",
-  "question": "To'yingan uglevodorodlar (alkanlar)ning umumiy formulasi qaysi?",
-  "options": [
-   "C_n H_(2n+2)",
-   "C_n H_(2n-6)",
-   "C_n H_(2n)",
-   "C_n H_(2n-2)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-35-s5",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Alkenlar",
-  "question": "Molekulasida bitta qo'shbog' bo'lgan to'yinmagan uglevodorod (masalan, etilen C₂H₄) qaysi sinfga mansub?",
-  "options": [
-   "Alkadienlar",
-   "Alkenlar",
-   "Alkinlar",
-   "Arenlar"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-36-s5",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Kimyo. Eritmalar konsentratsiyasi",
-  "question": "180 g suvda 20 g osh tuzi (NaCl) eritilganda hosil bo'lgan eritmaning foiz konsentratsiyasini (w%) hisoblang:",
-  "options": [
-   "20%",
-   "9%",
-   "10%",
-   "11.1%"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-38-s5",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Organik kimyo. Murakkab efirlar va gidroliz",
-  "question": "Karbon kislota va spirt o'rtasidagi eterifikatsiya reaksiyasi natijasida qanday birikmalar sinfi hosil bo'ladi?",
-  "options": [
-   "Aminlar",
-   "Murakkab efirlar",
-   "Aldegidlar",
-   "Oddiy efirlar"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-39-s5",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Tuzlar gidrolizi va muhit",
-  "question": "Kuchsiz asos va kuchli kislotadan hosil bo'lgan tuz (masalan, NH₄Cl) suvda eriganda qanday muhit hosil qiladi?",
-  "options": [
-   "Ishqoriy muhit (pH > 7)",
-   "Neytral muhit (pH = 7)",
-   "Kislotali muhit (pH < 7)",
-   "Kuchsiz ishqoriy muhit"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-40-s5",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Polimerlar. Yuqori molekulyar birikmalar",
-  "question": "Monomer molekulalarining qo'shilishi natijasida kichik molekulali moddalar (suv va h.k.) ajralib chiqishi bilan boradigan polimerlanish nima deyiladi?",
-  "options": [
-   "Izomerlanish",
-   "Polimerlanish",
-   "Katalitik kreking",
-   "Polikondensatlanish"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-41-s6",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Kislorodning fizik xossalari",
-  "question": "Kislorod gazi qanday rang va hidga ega?",
-  "options": [
-   "Rangsiz va hidsiz gaz",
-   "Sariq rangli, ötkir hidli",
-   "Kök rangli, şirin hidli",
-   "Qönğir rangli, hidli"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-42-s6",
-  "subject": "Kimyo",
-  "grade": 7,
-  "topic": "Kimyo. Suvning tarkibi",
-  "question": "Suv molekulasi (H₂O) qaysi elementlarning atomlaridan taşkil topgan?",
-  "options": [
-   "Faqat vodorod atomlaridan",
-   "2 ta vodorod va 1 ta kislorod atomidan",
-   "Azot va kisloroddan",
-   "1 ta vodorod va 2 ta kislorod atomidan"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-43-s6",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Asoslar",
-  "question": "Öyuvçi natriy (kaustik soda) deb ataluvçi asosning kimyoviy formulasi qaysi?",
-  "options": [
-   "NaCl",
-   "Ca(OH)₂",
-   "NaOH",
-   "KOH"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-44-s6",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Tuzlar nomenklaturasi",
-  "question": "Oş tuzi deb ataladigan kimyoviy moddaning ilmiy nomi va formulasi qaysi?",
-  "options": [
-   "Magniy nitrat (Mg(NO₃)₂)",
-   "Kalsiy karbonat (CaCO₃)",
-   "Kaliy sulfat (K₂SO₄)",
-   "Natriy xlorid (NaCl)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-45-s6",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Fenolftalein indikatori",
-  "question": "Işqoriy (asosli) eritmaga fenolftalein tomizilganda eritma qanday rangga kiradi?",
-  "options": [
-   "Rangsiz bölib qoladi",
-   "Malina rangiga",
-   "Kök rangga",
-   "Sariq rangga"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-46-s6",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo. Metallar xossasi",
-  "question": "Oddiy xona haroratida suyuq holatda böladigan yagona metall qaysi?",
-  "options": [
-   "Temir (Fe)",
-   "Qörğoşin (Pb)",
-   "Simob (Hg)",
-   "Mis (Cu)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-47-s6",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Allotropiya",
-  "question": "Uglerod elementining ikkita eng maşhur allotropik şakl özgarişi qaysilar?",
-  "options": [
-   "Temir va pölat",
-   "Oq fosfor va qizil fosfor",
-   "Kislorod va ozon",
-   "Olmos va grafit"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-48-s6",
-  "subject": "Kimyo",
-  "grade": 8,
-  "topic": "Kimyo",
-  "question": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turdagi kimyoviy reaksiyaga misol böladi?",
-  "options": [
-   "Örin oliş reaksiyasi",
-   "Almaşiniş reaksiyasi",
-   "Birikiş reaksiyasi",
-   "Parçalaniş reaksiyasi"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-49-s6",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo",
-  "question": "Davriy jadvalning VIIA guruhida joylaşgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
-  "options": [
-   "Xalkogenlar",
-   "Işqoriy metallar",
-   "Galogenlar",
-   "Inert gazlar"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-50-s6",
-  "subject": "Kimyo",
-  "grade": 9,
-  "topic": "Kimyo. Ammiak sintezi",
-  "question": "Ammiak (NH₃) sanoat miqyosida qaysi oddiy moddalarning bevosita birikişidan olinadi?",
-  "options": [
-   "Ammoniy xlorid va ohak",
-   "Havo va suv",
-   "Azot va kislorod",
-   "Azot va vodorod"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-51-s6",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Alkinlar",
-  "question": "Tarkibida bitta uçboğ (-C≡C-) tutgan töyinmagan uglevodorodlarning eng oddiy vakili atsetilenning formulasi qaysi?",
-  "options": [
-   "C₂H₂",
-   "C₂H₆",
-   "CH₄",
-   "C₂H₄"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-52-s6",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Aromatik uglevodorodlar (Benzol)",
-  "question": "Benzol molekulasining kimyoviy formulasi va undagi gibridlaniş turi qanday?",
-  "options": [
-   "C₆H₁₀; gibridlanmagan",
-   "C₆H₆; sp² gibridlangan",
-   "C₆H₁₂; sp³ gibridlangan",
-   "C₆H₁₄; sp gibridlangan"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-53-s6",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Bir atomli spirtlar",
-  "question": "Bir atomli töyingan spirtlarning umumiy formulasi qaysi?",
-  "options": [
-   "CₙH₂ₙ₊₁COOH",
-   "CₙH₂ₙ",
-   "CₙH₂ₙ₊₂",
-   "CₙH₂ₙ₊₁OH"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-54-s6",
-  "subject": "Kimyo",
-  "grade": 10,
-  "topic": "Organik kimyo. Karbon kislotalar",
-  "question": "Sirka kislotasi (etan kislota) tarkibidagi funksional guruh qanday ataladi?",
-  "options": [
-   "Karboksil guruhi (-COOH)",
-   "Aminoguruh (-NH₂)",
-   "Karbonil guruhi (>C=O)",
-   "Gidroksil guruhi (-OH)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-55-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyo. Molyar massa hisoblaş",
-  "question": "Glyukozaning (C₆H₁₂O₆) molyar massasini (M, g/mol) hisoblang (Ar: C=12, H=1, O=16):",
-  "options": [
-   "174 g/mol",
-   "180 g/mol",
-   "192 g/mol",
-   "96 g/mol"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-56-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Kimyoviy kinetika. Vant-Goff qoidasi",
-  "question": "Harorat koeffitsiyenti γ = 2 bölgan reaksiyaning harorati 20°C dan 50°C gaça (ΔT = 30°C) kötarilganda reaksiya tezligi neça marta ortadi?",
-  "options": [
-   "16 marta",
-   "6 marta",
-   "8 marta",
-   "3 marta"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-57-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Analitik kimyo. Eritmalar pH körsatkiçi",
-  "question": "Vodorod ionlari konsentratsiyasi [H⁺] = 10⁻⁴ mol/l bölgan eritmaning pH qiymati neçaga teng va u qanday muhitni körsatadi?",
-  "options": [
-   "pH = 4; kislotali muhit",
-   "pH = 14; öta işqoriy",
-   "pH = 7; neytral muhit",
-   "pH = 10; işqoriy muhit"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-58-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Organik kimyo. Aminokislotalarning amfoterligi",
-  "question": "Aminokislotalar nima sababdan amfoter (ham kislota, ham asos xossasiga ega) xususiyat körsatadi?",
-  "options": [
-   "Ular polimer bölgani uçun",
-   "-COOH va -NH₂ guruhlari bölgani uçun",
-   "Tarkibida metall atomi bölganligi uçun",
-   "Suvda yaxşi eriganligi uçun"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-59-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Elektrokimyo. Metallar korroziyasi",
-  "question": "Temir buyumlarni korroziyadan (zanglaşdan) himoya qiliş uçun uni özidan faolroq metall (masalan, rux) bilan qoplaş qanday himoya usuli deyiladi?",
-  "options": [
-   "Termik işlov (toblaş)",
-   "Katodli qoplama (qalaylaş)",
-   "Anodli qoplama (ruxlaş)",
-   "Legirlaş (qotişma hosil qiliş)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-kim-60-s6",
-  "subject": "Kimyo",
-  "grade": 11,
-  "topic": "Biokimyo. Uglevodlar (Kraxmal va Sellyuloza)",
-  "question": "Kraxmalga yod (I₂) eritmasi taʼsir ettirilganda qanday xarakterli sifat reaksiyasi kuzatiladi?",
-  "options": [
-   "Oq çökma hosil böladi",
-   "Qizil çökma tuşadi",
-   "Gaz ajralib çiqadi",
-   "Töq kök rang hosil böladi"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-ot-1-s4",
   "subject": "Ona tili",
   "grade": 5,
@@ -12751,5 +11866,1535 @@
   ],
   "correct": 2,
   "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "c7-01",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo fani",
+  "question": "Kimyo fani nimani örganadi?",
+  "options": [
+   "Faqat yulduzlarni",
+   "Faqat tirik organizmlarni",
+   "Faqat harakatni",
+   "Moddalar, ularning xossalari va özgarişlarini"
+  ],
+  "correct": 3,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-02",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Formulalar",
+  "question": "Suvning kimyoviy formulasi qaysi?",
+  "options": [
+   "CO₂",
+   "O₂",
+   "H₂O",
+   "NaCl"
+  ],
+  "correct": 2,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-03",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyoviy belgilar",
+  "question": "Kislorodning kimyoviy belgisi qaysi?",
+  "options": [
+   "K",
+   "H",
+   "Os",
+   "O"
+  ],
+  "correct": 3,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-04",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Oddiy va murakkab moddalar",
+  "question": "Qaysi biri oddiy modda?",
+  "options": [
+   "Temir",
+   "Suv",
+   "Oş tuzi",
+   "Karbonat angidrid"
+  ],
+  "correct": 0,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-05",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Moddalar",
+  "question": "Qaysi biri aralaşma?",
+  "options": [
+   "Havo",
+   "Distillangan suv",
+   "Mis",
+   "Kislorod"
+  ],
+  "correct": 0,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-06",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Fizik va kimyoviy hodisalar",
+  "question": "Qaysi hodisa kimyoviy hodisa?",
+  "options": [
+   "Muzning erişi",
+   "Qoğozning yirtilişi",
+   "Temirning zanglaşi",
+   "Suvning buğlanişi"
+  ],
+  "correct": 2,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-07",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Atom",
+  "question": "Atom qanday zarralardan tuzilgan?",
+  "options": [
+   "Faqat molekulalardan",
+   "Yadro va elektronlardan",
+   "Faqat ionlardan",
+   "Tomçilardan"
+  ],
+  "correct": 1,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-08",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Masala",
+  "question": "H₂O ning nisbiy molekulyar massasi qança?",
+  "options": [
+   "10",
+   "16",
+   "18",
+   "34"
+  ],
+  "correct": 2,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-09",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Avogadro soni",
+  "question": "Bir mol moddada neçta zarra bor?",
+  "options": [
+   "3,14·10²³",
+   "6,02·10²³",
+   "22,4·10²³",
+   "1000"
+  ],
+  "correct": 1,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-10",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Molar hajm",
+  "question": "Normal şaroitda 1 mol gazning hajmi qança?",
+  "options": [
+   "22,4 litr",
+   "2,24 litr",
+   "11,2 litr",
+   "44 litr"
+  ],
+  "correct": 0,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-11",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kislorod",
+  "question": "Yonişni qöllab-quvvatlaydigan gaz qaysi?",
+  "options": [
+   "Azot",
+   "Karbonat angidrid",
+   "Kislorod",
+   "Geliy"
+  ],
+  "correct": 2,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-12",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Vodorod",
+  "question": "Eng yengil gaz qaysi?",
+  "options": [
+   "Kislorod",
+   "Azot",
+   "Xlor",
+   "Vodorod"
+  ],
+  "correct": 3,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-13",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Eritmalar",
+  "question": "200 g eritmada 20 g tuz erigan. Tuzning massa ulişi qança?",
+  "options": [
+   "20 %",
+   "2 %",
+   "10 %",
+   "11 %"
+  ],
+  "correct": 2,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-14",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "İndikatorlar",
+  "question": "Lakmus kislotali muhitda qanday rangga kiradi?",
+  "options": [
+   "Kök",
+   "Yaşil",
+   "Rangsiz",
+   "Qizil"
+  ],
+  "correct": 3,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-15",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Noorganik birikmalar",
+  "question": "Qaysi modda kislota?",
+  "options": [
+   "NaOH",
+   "HCl",
+   "CaO",
+   "NaCl"
+  ],
+  "correct": 1,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-16",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "TIMSS uslubi: diagramma",
+  "question": "Diagrammaga köra havoda qaysi gaz eng köp?",
+  "options": [
+   "Azot",
+   "Kislorod",
+   "Boşqa gazlar",
+   "Hammasi teng"
+  ],
+  "correct": 0,
+  "source": "7-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c7-1.png"
+  ]
+ },
+ {
+  "id": "c7-17",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "Diagrammaga köra 100 litr havoda taxminan qança litr kislorod bor?",
+  "options": [
+   "78 litr",
+   "1 litr",
+   "50 litr",
+   "21 litr"
+  ],
+  "correct": 3,
+  "source": "7-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c7-1.png"
+  ]
+ },
+ {
+  "id": "c7-18",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Yonayotgan yoğ ustiga suv quyiş nega xavfli?",
+  "options": [
+   "Suv yoğni muzlatadi",
+   "Yoğ saçraydi va alanga kuçayadi",
+   "Suv kislorodga aylanadi",
+   "Alanga darhol öçadi"
+  ],
+  "correct": 1,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-19",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "PISA uslubi: aralaşmalarni ajratiş",
+  "question": "Loyqa suvdan qumni ajratişning eng oddiy usuli qaysi?",
+  "options": [
+   "Magnit bilan tortiş",
+   "Filtrlaş",
+   "Yondiriş",
+   "Muzlatiş"
+  ],
+  "correct": 1,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c7-20",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Yopiq xonada köp odam bölsa, nega derazani oçiş kerak?",
+  "options": [
+   "Karbonat angidrid köpayib, kislorod kamayadi",
+   "Azot yöqolib qoladi",
+   "Vodorod töplanadi",
+   "Havo suvga aylanadi"
+  ],
+  "correct": 0,
+  "source": "7-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-01",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Davriy qonun",
+  "question": "Davriy qonunni kim kaşf etgan?",
+  "options": [
+   "A. Lavuazye",
+   "D. İ. Mendeleyev",
+   "J. Dalton",
+   "M. Kyuri"
+  ],
+  "correct": 1,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-02",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Davriy sistema",
+  "question": "Elementning tartib raqami nimani körsatadi?",
+  "options": [
+   "Yadro zaryadini",
+   "Neytronlar sonini",
+   "Atom massasini",
+   "Molekulalar sonini"
+  ],
+  "correct": 0,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-03",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Atom tuzilişi",
+  "question": "Atom yadrosi qanday zarralardan iborat?",
+  "options": [
+   "Proton va elektron",
+   "Faqat elektron",
+   "Neytron va elektron",
+   "Proton va neytron"
+  ],
+  "correct": 3,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-04",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "İzotoplar",
+  "question": "İzotoplar bir-biridan nimasi bilan farq qiladi?",
+  "options": [
+   "Neytronlar soni bilan",
+   "Protonlar soni bilan",
+   "Elektronlar soni bilan",
+   "Yadro zaryadi bilan"
+  ],
+  "correct": 0,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-05",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Davriy sistema",
+  "question": "Davriy sistemada davr raqami nimani bildiradi?",
+  "options": [
+   "Taşqi elektronlar sonini",
+   "Elektron qavatlar sonini",
+   "Neytronlar sonini",
+   "İzotoplar sonini"
+  ],
+  "correct": 1,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-06",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyoviy boğlaniş",
+  "question": "NaCl da qanday kimyoviy boğlaniş bor?",
+  "options": [
+   "İon boğlaniş",
+   "Kovalent qutbsiz",
+   "Metall boğlaniş",
+   "Vodorod boğlaniş"
+  ],
+  "correct": 0,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-07",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyoviy boğlaniş",
+  "question": "H₂ molekulasida qanday boğlaniş bor?",
+  "options": [
+   "İon",
+   "Kovalent qutbli",
+   "Kovalent qutbsiz",
+   "Metall"
+  ],
+  "correct": 2,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-08",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Oksidlaniş-qaytariliş",
+  "question": "Oksidlaniş nima?",
+  "options": [
+   "Elektron qabul qiliş",
+   "Elektron beriş",
+   "Proton beriş",
+   "Neytron qabul qiliş"
+  ],
+  "correct": 1,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-09",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Oksidlaniş darajasi",
+  "question": "H₂SO₄ da oltingugurtning oksidlaniş darajasi qança?",
+  "options": [
+   "+4",
+   "−2",
+   "+2",
+   "+6"
+  ],
+  "correct": 3,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-10",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Galogenlar",
+  "question": "Qaysi element galogen?",
+  "options": [
+   "Natriy",
+   "Argon",
+   "Kalsiy",
+   "Xlor"
+  ],
+  "correct": 3,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-11",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "İnert gazlar",
+  "question": "Qaysi element inert gaz?",
+  "options": [
+   "Ftor",
+   "Neon",
+   "Azot",
+   "Magniy"
+  ],
+  "correct": 1,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-12",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "İşqoriy metallar",
+  "question": "İşqoriy metallarga qaysi biri kiradi?",
+  "options": [
+   "Temir",
+   "Alyuminiy",
+   "Kaliy",
+   "Rux"
+  ],
+  "correct": 2,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-13",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Reaksiya tezligi",
+  "question": "Katalizator nima qiladi?",
+  "options": [
+   "Reaksiyada töliq yonib ketadi",
+   "Reaksiyani tezlaştiradi, özi sarflanmaydi",
+   "Mahsulot massasini ikki barobar oşiradi",
+   "Haroratni doim pasaytiradi"
+  ],
+  "correct": 1,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-14",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Masala",
+  "question": "36 g suv neça mol böladi?",
+  "options": [
+   "1 mol",
+   "18 mol",
+   "2 mol",
+   "0,5 mol"
+  ],
+  "correct": 2,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-15",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Stexiometriya",
+  "question": "2H₂ + O₂ → 2H₂O reaksiyasida 2 mol vodorodga neça mol kislorod kerak?",
+  "options": [
+   "2 mol",
+   "4 mol",
+   "0,5 mol",
+   "1 mol"
+  ],
+  "correct": 3,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-16",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "TIMSS uslubi: atom modeli",
+  "question": "Rasmda qaysi element atomi tasvirlangan?",
+  "options": [
+   "Neon",
+   "Magniy",
+   "Natriy",
+   "Xlor"
+  ],
+  "correct": 2,
+  "source": "8-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c8-1.png"
+  ]
+ },
+ {
+  "id": "c8-17",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "PISA uslubi: model tahlili",
+  "question": "Rasmdagi atom taşqi qavatidagi elektronini bersa, nima hosil böladi?",
+  "options": [
+   "Manfiy ion",
+   "Neytron",
+   "Yangi izotop",
+   "Musbat ion"
+  ],
+  "correct": 3,
+  "source": "8-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c8-1.png"
+  ]
+ },
+ {
+  "id": "c8-18",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Uyda xlorli tozalaş vositasini kislotali vosita bilan aralaştiriş nega taqiqlanadi?",
+  "options": [
+   "Vosita muzlab qoladi",
+   "Faqat rangi özgaradi",
+   "Zaharli xlor gazi ajraladi",
+   "Toza kislorod ajraladi"
+  ],
+  "correct": 2,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-19",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Yod yetişmasligining oldini oliş uçun nima tavsiya etiladi?",
+  "options": [
+   "Yodlangan tuz isteʼmol qiliş",
+   "Köproq şakar yeyiş",
+   "Faqat qaynatilgan suv içiş",
+   "Tuzsiz ovqatlaniş"
+  ],
+  "correct": 0,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c8-20",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "TIMSS uslubi: tuşuntiriş",
+  "question": "Nima uçun inert gazlar boşqa moddalar bilan qiyin reaksiyaga kirişadi?",
+  "options": [
+   "Taşqi elektron qavati tugallangan",
+   "Yadrosi yöq",
+   "Elektroni yöq",
+   "Massasi juda kiçik"
+  ],
+  "correct": 0,
+  "source": "8-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-01",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Elektrolitik dissotsiatsiya",
+  "question": "Suvda eritilganda ionlarga ajraladigan moddalar qanday ataladi?",
+  "options": [
+   "Elektrolitlar",
+   "Noelektrolitlar",
+   "İzotoplar",
+   "Katalizatorlar"
+  ],
+  "correct": 0,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-02",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Elektrolitlar",
+  "question": "Qaysi modda elektrolit emas?",
+  "options": [
+   "NaCl",
+   "Şakar",
+   "HCl",
+   "KOH"
+  ],
+  "correct": 1,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-03",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kislotalar",
+  "question": "Kislota dissotsiatsiyalanganda qaysi ion hosil böladi?",
+  "options": [
+   "OH⁻",
+   "H⁺",
+   "Na⁺",
+   "O²⁻"
+  ],
+  "correct": 1,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-04",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Asoslar",
+  "question": "Asos dissotsiatsiyalanganda qaysi ion hosil böladi?",
+  "options": [
+   "H⁺",
+   "Cl⁻",
+   "OH⁻",
+   "SO₄²⁻"
+  ],
+  "correct": 2,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-05",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Reaksiya turlari",
+  "question": "Kislota va asos orasidagi reaksiya qanday ataladi?",
+  "options": [
+   "Parçalaniş",
+   "Neytrallaniş",
+   "Yoniş",
+   "Sublimatsiya"
+  ],
+  "correct": 1,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-06",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Uglerod guruhi",
+  "question": "Uglerodning allotropik şakliga qaysi biri kiradi?",
+  "options": [
+   "Olmos",
+   "Qum",
+   "Soda",
+   "Ohak"
+  ],
+  "correct": 0,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-07",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kremniy",
+  "question": "Qum asosan qaysi moddadan iborat?",
+  "options": [
+   "CaCO₃",
+   "SiO₂",
+   "NaCl",
+   "Al₂O₃"
+  ],
+  "correct": 1,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-08",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Sifat reaksiyasi",
+  "question": "Karbonat angidridni aniqlaş uçun nima işlatiladi?",
+  "options": [
+   "Toza suv",
+   "Spirt",
+   "Yoğ",
+   "Ohakli suv"
+  ],
+  "correct": 3,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-09",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Azot birikmalari",
+  "question": "Ammiakning formulasi qaysi?",
+  "options": [
+   "N₂O",
+   "HNO₃",
+   "NO₂",
+   "NH₃"
+  ],
+  "correct": 3,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-10",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Metallar",
+  "question": "Qaysi metall xona haroratida suyuq?",
+  "options": [
+   "Simob",
+   "Temir",
+   "Mis",
+   "Alyuminiy"
+  ],
+  "correct": 0,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-11",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Metallurgiya",
+  "question": "Alyuminiy asosan qaysi usulda olinadi?",
+  "options": [
+   "Filtrlaş bilan",
+   "Haydaş bilan",
+   "Elektroliz bilan",
+   "Muzlatiş bilan"
+  ],
+  "correct": 2,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-12",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Metallurgiya",
+  "question": "Temir olinadigan domna peçida asosiy qaytaruvçi nima?",
+  "options": [
+   "Kislorod",
+   "Azot",
+   "Uglerod (II) oksid",
+   "Suv"
+  ],
+  "correct": 2,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-13",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Suv qattiqligi",
+  "question": "Suvning qattiqligi qaysi ionlarga boğliq?",
+  "options": [
+   "Na⁺ va K⁺",
+   "Cl⁻ va F⁻",
+   "H⁺ va OH⁻",
+   "Ca²⁺ va Mg²⁺"
+  ],
+  "correct": 3,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-14",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Metallar aktivligi",
+  "question": "Qaysi metall kislotadan vodorod siqib çiqarmaydi?",
+  "options": [
+   "Rux",
+   "Magniy",
+   "Temir",
+   "Mis"
+  ],
+  "correct": 3,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-15",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Reaksiyalar",
+  "question": "Zn + 2HCl reaksiyasida qaysi gaz ajraladi?",
+  "options": [
+   "Xlor",
+   "Kislorod",
+   "Vodorod",
+   "Azot"
+  ],
+  "correct": 2,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-16",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "TIMSS uslubi: pH şkalasi",
+  "question": "Rasmdagi pH şkalasida kislotali muhit qaysi harf bilan belgilangan?",
+  "options": [
+   "Y",
+   "X",
+   "Z",
+   "Heç biri"
+  ],
+  "correct": 1,
+  "source": "9-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c9-1.png"
+  ]
+ },
+ {
+  "id": "c9-17",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "PISA uslubi: kundalik hayot",
+  "question": "Sovunli suv rasmdagi qaysi nuqtaga yaqin?",
+  "options": [
+   "Z",
+   "X",
+   "Y",
+   "0 nuqtasiga"
+  ],
+  "correct": 0,
+  "source": "9-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c9-1.png"
+  ]
+ },
+ {
+  "id": "c9-18",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "PISA uslubi: ekologiya",
+  "question": "Kislotali yomğir asosan qaysi gazlar tufayli paydo böladi?",
+  "options": [
+   "Geliy va neon",
+   "Faqat kislorod",
+   "SO₂ va azot oksidlari",
+   "Vodorod va argon"
+  ],
+  "correct": 2,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-19",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "PISA uslubi: kundalik hayot",
+  "question": "Çoynakdagi quyqani ketkaziş uçun nima qöllaniladi?",
+  "options": [
+   "Limon kislotasi eritmasi",
+   "Oş tuzi",
+   "Şakar eritmasi",
+   "Yoğ"
+  ],
+  "correct": 0,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c9-20",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "PISA uslubi: korroziya",
+  "question": "Nima uçun temir buyumlar böyaladi?",
+  "options": [
+   "Massasini kamaytiradi",
+   "Elektr ötkazişini oşiradi",
+   "Temirni qattiqroq qiladi",
+   "Havo va namdan ajratib, zanglaşdan saqlaydi"
+  ],
+  "correct": 3,
+  "source": "9-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-01",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo",
+  "question": "Organik kimyo asosan qaysi element birikmalarini örganadi?",
+  "options": [
+   "Natriy",
+   "Temir",
+   "Uglerod",
+   "Kremniy"
+  ],
+  "correct": 2,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-02",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Tuziliş nazariyasi",
+  "question": "Organik birikmalarning tuziliş nazariyasini kim yaratgan?",
+  "options": [
+   "D. İ. Mendeleyev",
+   "A. Avogadro",
+   "E. Rezerford",
+   "A. M. Butlerov"
+  ],
+  "correct": 3,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-03",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Valentlik",
+  "question": "Organik birikmalarda uglerod neça valentli?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "correct": 0,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-04",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Alkanlar",
+  "question": "Metanning formulasi qaysi?",
+  "options": [
+   "CH₄",
+   "C₂H₄",
+   "C₂H₂",
+   "C₆H₆"
+  ],
+  "correct": 0,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-05",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Alkanlar",
+  "question": "Alkanlarning umumiy formulasi qaysi?",
+  "options": [
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₋₂",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₋₆"
+  ],
+  "correct": 2,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-06",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Alkenlar",
+  "question": "Qoş boğ tutgan uglevodorodlar qanday ataladi?",
+  "options": [
+   "Alkanlar",
+   "Alkenlar",
+   "Alkinlar",
+   "Arenlar"
+  ],
+  "correct": 1,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-07",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Alkinlar",
+  "question": "Atsetilenning formulasi qaysi?",
+  "options": [
+   "C₂H₄",
+   "C₂H₆",
+   "C₂H₂",
+   "CH₄"
+  ],
+  "correct": 2,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-08",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Arenlar",
+  "question": "Benzolning formulasi qaysi?",
+  "options": [
+   "C₆H₁₂",
+   "C₆H₆",
+   "C₆H₁₄",
+   "C₅H₁₀"
+  ],
+  "correct": 1,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-09",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Spirtlar",
+  "question": "Etil spirtining formulasi qaysi?",
+  "options": [
+   "CH₃OH",
+   "CH₃COOH",
+   "C₂H₅OH",
+   "C₆H₅OH"
+  ],
+  "correct": 2,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-10",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Karbon kislotalar",
+  "question": "Sirka kislota formulasi qaysi?",
+  "options": [
+   "HCOOH",
+   "CH₃COOH",
+   "C₂H₅OH",
+   "CH₃CHO"
+  ],
+  "correct": 1,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-11",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Gomologik qator",
+  "question": "Gomologlar bir-biridan qaysi guruhga farq qiladi?",
+  "options": [
+   "OH",
+   "COOH",
+   "NH₂",
+   "CH₂"
+  ],
+  "correct": 3,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-12",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "İzomeriya",
+  "question": "İzomerlar deb nimaga aytiladi?",
+  "options": [
+   "Tarkibi har xil, rangi bir xil moddalarga",
+   "Tarkibi bir xil, tuzilişi har xil moddalarga",
+   "Faqat atom massasi teng elementlarga",
+   "Faqat gaz moddalarga"
+  ],
+  "correct": 1,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-13",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Polimerlar",
+  "question": "Polietilen qaysi moddadan olinadi?",
+  "options": [
+   "Metan",
+   "Etilen",
+   "Benzol",
+   "Glitserin"
+  ],
+  "correct": 1,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-14",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Uglevodlar",
+  "question": "Glyukozaning formulasi qaysi?",
+  "options": [
+   "C₁₂H₂₂O₁₁",
+   "C₂H₆O",
+   "C₆H₆",
+   "C₆H₁₂O₆"
+  ],
+  "correct": 3,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-15",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Oqsillar",
+  "question": "Oqsillar qaysi moddalardan tuzilgan?",
+  "options": [
+   "Yoğ kislotalaridan",
+   "Monosaxaridlardan",
+   "Aminokislotalardan",
+   "Spirtlardan"
+  ],
+  "correct": 2,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-16",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "TIMSS uslubi: tuziliş formulasi",
+  "question": "Rasmda qaysi moddaning tuziliş formulasi berilgan?",
+  "options": [
+   "Metan",
+   "Etilen",
+   "Atsetilen",
+   "Etan"
+  ],
+  "correct": 3,
+  "source": "10-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c10-1.png"
+  ]
+ },
+ {
+  "id": "c10-17",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "PISA uslubi: model tahlili",
+  "question": "Rasmdagi modda qaysi sinfga kiradi?",
+  "options": [
+   "Alkanlar",
+   "Alkenlar",
+   "Alkinlar",
+   "Spirtlar"
+  ],
+  "correct": 0,
+  "source": "10-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c10-1.png"
+  ]
+ },
+ {
+  "id": "c10-18",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Gaz hidi sezilgan xonada birinçi navbatda nima qiliş kerak?",
+  "options": [
+   "Olov yoqmay, derazani oçiş va gazni yopiş",
+   "Gugurt yoqib tekşiriş",
+   "Çiroqni yoqiş",
+   "Eşik-derazani yopiş"
+  ],
+  "correct": 0,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-19",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "PISA uslubi: ekologiya",
+  "question": "Plastik çiqindilar muammosini kamaytiriş yöli qaysi?",
+  "options": [
+   "Qayta işlaş va köp marta foydalaniş",
+   "Oçiq joyda yondiriş",
+   "Ariqqa taşlaş",
+   "Yerga kömiş"
+  ],
+  "correct": 0,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c10-20",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "PISA uslubi: salomatlik",
+  "question": "Metan çala yonganda hosil böladigan zaharli gaz qaysi?",
+  "options": [
+   "Kislorod",
+   "Azot",
+   "Geliy",
+   "Is gazi (CO)"
+  ],
+  "correct": 3,
+  "source": "10-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-01",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Asosiy qonunlar",
+  "question": "Massaning saqlaniş qonuniga köra reaksiyada nima özgarmaydi?",
+  "options": [
+   "Moddalar formulasi",
+   "Molekulalar xossasi",
+   "Moddalarning umumiy massasi",
+   "Agregat holat"
+  ],
+  "correct": 2,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-02",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Atom tuzilişi",
+  "question": "s-orbitalga köpi bilan neçta elektron joylaşadi?",
+  "options": [
+   "2",
+   "6",
+   "10",
+   "14"
+  ],
+  "correct": 0,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-03",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Atom tuzilişi",
+  "question": "Uçinçi elektron qavatda köpi bilan neçta elektron böladi?",
+  "options": [
+   "8",
+   "18",
+   "2",
+   "32"
+  ],
+  "correct": 1,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-04",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Reaksiya tezligi",
+  "question": "Reaksiya tezligiga qaysi omil taʼsir qiladi?",
+  "options": [
+   "İdiş rangi",
+   "Hafta kuni",
+   "İdiş yorliği",
+   "Harorat"
+  ],
+  "correct": 3,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-05",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Reaksiya tezligi",
+  "question": "Vant-Goff qoidasiga köra harorat 10 °C oşsa, tezlik taxminan neça marta oşadi?",
+  "options": [
+   "2–4",
+   "10–20",
+   "100",
+   "Özgarmaydi"
+  ],
+  "correct": 0,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-06",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyoviy muvozanat",
+  "question": "Kimyoviy muvozanat holatida nima yuz beradi?",
+  "options": [
+   "Töğri va teskari reaksiya tezliklari teng böladi",
+   "Reaksiya butunlay töxtaydi",
+   "Faqat töğri reaksiya boradi",
+   "Moddalar yöqoladi"
+  ],
+  "correct": 0,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-07",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyoviy muvozanat",
+  "question": "Muvozanatni siljitiş tamoyili kim nomi bilan ataladi?",
+  "options": [
+   "Le-Şatelye",
+   "Avogadro",
+   "Butlerov",
+   "Mendeleyev"
+  ],
+  "correct": 0,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-08",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Termokimyo",
+  "question": "Issiqlik ajralib çiqadigan reaksiya qanday ataladi?",
+  "options": [
+   "Endotermik",
+   "Fotokimyoviy",
+   "Elektrolitik",
+   "Ekzotermik"
+  ],
+  "correct": 3,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-09",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Elektroliz",
+  "question": "Elektrolizda katodda qanday jarayon boradi?",
+  "options": [
+   "Oksidlaniş",
+   "Qaytariliş",
+   "Neytrallaniş",
+   "Gidroliz"
+  ],
+  "correct": 1,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-10",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Gidroliz",
+  "question": "Tuzning suv bilan taʼsirlaşişi qanday ataladi?",
+  "options": [
+   "Elektroliz",
+   "Gidroliz",
+   "Piroliz",
+   "Kreking"
+  ],
+  "correct": 1,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-11",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "pH",
+  "question": "pH = 3 bölgan eritmaning muhiti qanday?",
+  "options": [
+   "İşqoriy",
+   "Neytral",
+   "Kislotali",
+   "Tuzsiz"
+  ],
+  "correct": 2,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-12",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Eritmalar",
+  "question": "1 litr eritmada 0,5 mol modda bölsa, molyar konsentratsiyasi qança?",
+  "options": [
+   "2 mol/l",
+   "5 mol/l",
+   "0,05 mol/l",
+   "0,5 mol/l"
+  ],
+  "correct": 3,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-13",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Masala",
+  "question": "4 g NaOH neça mol böladi? (M = 40 g/mol)",
+  "options": [
+   "1 mol",
+   "10 mol",
+   "0,1 mol",
+   "0,4 mol"
+  ],
+  "correct": 2,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-14",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Dispers sistemalar",
+  "question": "Kolloid eritmani çin eritmadan qaysi hodisa bilan farqlaş mumkin?",
+  "options": [
+   "Fotoeffekt",
+   "Tindal effekti",
+   "Diffraksiya panjarasi",
+   "Elektroliz"
+  ],
+  "correct": 1,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-15",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Allotropiya",
+  "question": "Allotropiyaga misol qaysi juftlik?",
+  "options": [
+   "Suv va muz",
+   "NaCl va KCl",
+   "Kislorod va ozon",
+   "Metan va etan"
+  ],
+  "correct": 2,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-16",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "TIMSS uslubi: energiya diagrammasi",
+  "question": "Rasmdagi energiya diagrammasi qanday reaksiyani körsatadi?",
+  "options": [
+   "Endotermik",
+   "İssiqlik effekti yöq",
+   "Ekzotermik",
+   "Muvozanatdagi"
+  ],
+  "correct": 2,
+  "source": "11-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c11-1.png"
+  ]
+ },
+ {
+  "id": "c11-17",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "PISA uslubi: grafik tahlili",
+  "question": "Rasmdagi reaksiyaga katalizator qöşilsa, nima özgaradi?",
+  "options": [
+   "Reagentlar energiyasi oşadi",
+   "Mahsulotlar energiyasi oşadi",
+   "Ajralgan issiqlik ikki barobar böladi",
+   "Aktivlaniş energiyasi pasayadi"
+  ],
+  "correct": 3,
+  "source": "11-sinf kimyo dasturi asosida",
+  "images": [
+   "assets/q/c11-1.png"
+  ]
+ },
+ {
+  "id": "c11-18",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "PISA uslubi: kundalik hayot",
+  "question": "Ovqat muzlatgiçda uzoqroq saqlanadi. Sababi?",
+  "options": [
+   "Past haroratda reaksiyalar sekinlaşadi",
+   "Muzlatgiçda kislorod yöq",
+   "Bakteriyalar kristallga aylanadi",
+   "Ovqat massasi kamayadi"
+  ],
+  "correct": 0,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-19",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "PISA uslubi: reaksiya tezligi",
+  "question": "Maydalangan yoğoç yaxlit töngakka qaraganda tez yonadi. Sababi?",
+  "options": [
+   "Massasi oşadi",
+   "Tarkibi özgaradi",
+   "Harorati doim yuqori",
+   "Kislorod bilan töqnaşiş yuzasi katta"
+  ],
+  "correct": 3,
+  "source": "11-sinf kimyo dasturi asosida"
+ },
+ {
+  "id": "c11-20",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "PISA uslubi: energiya özgarişi",
+  "question": "Akkumulyatorda energiya qanday özgaradi (zaryadsizlanişda)?",
+  "options": [
+   "Elektr energiyasi yadroviy energiyaga",
+   "Kimyoviy energiya elektr energiyasiga",
+   "İssiqlik mexanikaga",
+   "Yoruğlik kimyoviy energiyaga"
+  ],
+  "correct": 1,
+  "source": "11-sinf kimyo dasturi asosida"
  }
 ]
