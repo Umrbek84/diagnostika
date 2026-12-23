@@ -47,6 +47,14 @@
   document.addEventListener('DOMContentLoaded', async () => {
     initTheme();
     initVisitorCounter();
+    DN.gate($('gateMon'));
+    DN.gate($('gateDav'));
+    DN.onChange(() => {
+      if (!$('view-monitoring').hidden) renderMonitoring();
+      if (!$('view-davomat').hidden) renderDavomat();
+    });
+    flushPending();
+    setInterval(flushPending, 30000);
     bindUI();
     await loadLocalData();
     loadResults();
@@ -296,7 +304,7 @@
       });
     });
 
-    ['monSearch', 'monSchool', 'monSubject', 'monStatus'].forEach((id) => {
+    ['monSearch', 'monSchool', 'monClass', 'monSubject', 'monStatus'].forEach((id) => {
       $(id).addEventListener('input', renderMonitoring);
       $(id).addEventListener('change', renderMonitoring);
     });
@@ -310,8 +318,8 @@
         renderDavomat();
       });
     });
-    $('davSearch')?.addEventListener('input', renderDavomat);
-    $('davSort')?.addEventListener('change', renderDavomat);
+    $('davSchool').addEventListener('change', renderDavomat);
+    $('davSubject').addEventListener('change', renderDavomat);
 
     // Keyboard shortcuts during exam
     document.addEventListener('keydown', (e) => {
@@ -527,6 +535,7 @@
     });
     if (name === 'monitoring') renderMonitoring();
     if (name === 'davomat') renderDavomat();
+    if (location.hash.slice(1) !== name) history.replaceState(null, '', name === 'home' ? location.pathname : name === 'monitoring' || name === 'davomat' ? '#' + name : location.pathname);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -547,7 +556,6 @@
     $('kpiSubjects').textContent = String(subjects.length);
     $('kpiQuestions').textContent = formatNum(state.questions.length);
     $('kpiTeachers').textContent = String(new Set(state.questions.map((q) => q.grade)).size);
-    $('kpiSubmitted').textContent = formatNum(state.results.length);
     if ($('visitSessionTests')) $('visitSessionTests').textContent = formatNum(state.results.length);
 
     populateGateDropdowns(subjects);
@@ -1112,38 +1120,37 @@
     } catch (_) { return ''; }
   }
 
-  async function sendResultToSheet(record) {
-    const url = CFG.rosterUrl;
-    if (!url) return;
+  // Natija serverga yetib borguncha qurilmada navbatda turadi va qayta yuboriladi
+  const PENDING = 'diag_pending_v1';
+  const readPending = () => { try { return JSON.parse(localStorage.getItem(PENDING) || '[]'); } catch (_) { return []; } };
+  const writePending = (list) => { try { localStorage.setItem(PENDING, JSON.stringify(list)); } catch (_) {} };
+  let sending = false;
+
+  function sendResultToSheet(record) {
+    if (!CFG.rosterUrl) return;
+    const { details, ...body } = record;
+    body.topics = record.topics.map(({ topic, correct, total }) => ({ topic, correct, total }));
+    body.weakTopics = record.weakTopics.join('; ');
+    writePending([...readPending(), body]);
+    flushPending();
+  }
+
+  async function flushPending() {
+    if (sending || !CFG.rosterUrl) return;
+    sending = true;
     try {
-      await fetch(url, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          id: record.id,
-          date: record.date,
-          school: record.school,
-          klass: record.klass,
-          subject: record.subject,
-          name: record.name,
-          correct: record.correct,
-          total: record.total,
-          percent: record.percent,
-          timeText: record.timeText,
-          switches: record.switches,
-          weakTopics: record.weakTopics.join('; '),
-          topics: record.topics,
-          answers: (record.details || []).map((d) => ({
-            id: d.id,
-            topic: d.topic,
-            userAns: d.userAns ?? null,
-            correct: d.correct,
-            isCorrect: d.isCorrect
-          }))
-        })
-      });
-    } catch (e) { console.warn('Sheet submit error', e); }
+      for (const body of readPending()) {
+        // Content-Type berilmaydi: oddiy söröv, javobini öqisa böladi
+        const res = await fetch(CFG.rosterUrl, { method: 'POST', body: JSON.stringify(body), keepalive: true });
+        const j = await res.json();
+        writePending(readPending().filter((x) => x.id !== body.id));
+        if (!j.ok) console.warn('Natija qabul qilinmadi', body.id);
+        else DN.refresh();
+      }
+    } catch (_) {
+      showToast('Natija hali yuborilmadi. Internet ulangaç, avtomatik yuboriladi.', '⏳');
+    }
+    sending = false;
   }
 
   // ---------- SESSION AUTO-SAVE ----------
@@ -1255,14 +1262,30 @@
     renderMath($('reviewList'));
   }
 
+  function classList(school) {
+    return [...new Set(DN.roster().filter((r) => !school || r.school === school).map((r) => r.klass))].sort((a, b) => a.localeCompare(b, 'uz', { numeric: true }));
+  }
+
+  function fillSelect(el, first, items) {
+    const v = el.value;
+    el.innerHTML = `<option value="">${first}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join('');
+    el.value = items.includes(v) ? v : '';
+  }
+
   // ---------- MONITORING ----------
   function renderMonitoring() {
+    $('monContent').hidden = !DN.ready();
+    if (!DN.ready()) return;
+    const results = DN.results();
+    fillSelect($('monClass'), 'Barça sinflar', classList($('monSchool').value));
+    const klass = $('monClass').value;
     const q = ($('monSearch').value || '').toLowerCase().trim();
     const school = $('monSchool').value;
     const subject = $('monSubject').value;
     const status = $('monStatus').value;
 
-    const filtered = state.results.filter((r) => {
+    const filtered = results.filter((r) => {
+      if (klass && r.klass !== klass) return false;
       if (q && !(r.name || '').toLowerCase().includes(q)) return false;
       if (school && r.school !== school) return false;
       if (subject && r.subject !== subject) return false;
@@ -1284,8 +1307,8 @@
 
     // Öquvçilar kesimida ösiş dinamikasi (xronologik tartibda)
     const historyMap = new Map();
-    state.results.forEach((r) => {
-      const k = `${r.school}|${r.subject}|${r.name}`;
+    results.forEach((r) => {
+      const k = `${r.school}|${r.klass}|${r.subject}|${r.name}`;
       if (!historyMap.has(k)) historyMap.set(k, []);
       historyMap.get(k).push(r);
     });
@@ -1293,7 +1316,7 @@
 
     $('monitoringBody').innerHTML = filtered.map((r, idx) => {
       const cls = r.percent < 60 ? 'weak' : r.percent < 80 ? 'mid' : 'good';
-      const hist = historyMap.get(`${r.school}|${r.subject}|${r.name}`) || [];
+      const hist = historyMap.get(`${r.school}|${r.klass}|${r.subject}|${r.name}`) || [];
       let dynHtml = '';
       if (hist.length >= 2) {
         const chain = hist.map((h) => `${String(h.percent).replace('.', ',')}%`).join(' → ');
@@ -1323,16 +1346,17 @@
   }
 
   function openTeacherDetailModal(resId) {
-    const target = state.results.find((r) => r.id === resId);
+    const results = DN.results();
+    const target = results.find((r) => r.id === resId);
     if (!target) return;
 
-    const allAttempts = state.results
-      .filter((r) => r.name === target.name && r.school === target.school && r.subject === target.subject)
+    const allAttempts = results
+      .filter((r) => r.name === target.name && r.school === target.school && r.klass === target.klass && r.subject === target.subject)
       .sort((a, b) => getResultTime(a) - getResultTime(b));
 
     let dynamicsBanner = '';
     if (allAttempts.length >= 2) {
-      const chain = allAttempts.map((a, i) => `${i + 1}-hafta: <b>${String(a.percent).replace('.', ',')}%</b>`).join(' → ');
+      const chain = allAttempts.map((a, i) => `${i + 1}-urinış: <b>${String(a.percent).replace('.', ',')}%</b>`).join(' → ');
       const diff = Math.round((allAttempts[allAttempts.length - 1].percent - allAttempts[0].percent) * 10) / 10;
       const diffStr = diff > 0 ? `+${String(diff).replace('.', ',')}%` : `${String(diff).replace('.', ',')}%`;
       const diffCol = diff >= 0 ? 'var(--ok)' : 'var(--bad)';
@@ -1345,7 +1369,7 @@
     }
 
     $('tdName').textContent = target.name;
-    $('tdMeta').textContent = `${target.school} · ${target.subject}`;
+    $('tdMeta').textContent = `${target.school} · ${target.klass} sinf · ${target.subject}`;
 
     const renderBody = (selected) => {
       const wrong = selected.wrong ?? Math.max(0, (selected.total || 40) - (selected.correct || 0) - (selected.skipped || 0));
@@ -1445,36 +1469,42 @@
 
   // ---------- DAVOMAT ----------
   function renderDavomat() {
-    const q = ($('davSearch').value || '').toLowerCase().trim();
-    const sort = $('davSort').value;
-    const all = getDefaultSchools().map((school) => {
-      const list = state.results.filter((r) => r.school === school);
-      return {
-        school,
-        tests: list.length,
-        pupils: new Set(list.map((r) => `${r.klass || r.grade}|${String(r.name).toLowerCase()}`)).size,
-        grades: Array.from(new Set(list.map((r) => Number(r.grade)))).sort((a, b) => a - b).join(', '),
-        avg: list.length ? Math.round((list.reduce((s, r) => s + r.percent, 0) / list.length) * 10) / 10 : null
-      };
+    $('davContent').hidden = !DN.ready();
+    if (!DN.ready()) return;
+    const roster = DN.roster();
+    const schools = getDefaultSchools();
+    fillSelect($('davSchool'), 'Barça maktablar', schools);
+    fillSelect($('davSubject'), 'Barça fanlar', CFG.subjects || []);
+    const subject = $('davSubject').value;
+    const done = new Set(DN.results().filter((r) => !subject || r.subject === subject).map((r) => `${r.school}|${r.klass}|${r.name}`));
+    const rows = [];
+    let total = 0, came = 0;
+    schools.filter((s) => !$('davSchool').value || s === $('davSchool').value).forEach((school) => {
+      classList(school).forEach((klass) => {
+        const list = roster.filter((r) => r.school === school && r.klass === klass);
+        const missed = list.filter((r) => !done.has(`${r.school}|${r.klass}|${r.name}`)).map((r) => r.name);
+        const n = list.length - missed.length;
+        const pc = list.length ? Math.round((n / list.length) * 100) : 0;
+        total += list.length;
+        came += n;
+        rows.push({ school, klass, total: list.length, n, missed, pc });
+      });
     });
-    const active = all.filter((r) => r.tests).length;
-    $('davSchools').textContent = String(active);
-    $('davDone').textContent = String(all.reduce((s, r) => s + r.pupils, 0));
-    $('davDebt').textContent = String(all.length - active);
-    $('davPct').textContent = `${all.length ? Math.round((active / all.length) * 100) : 0}%`;
-
-    const rows = all.filter((r) => !q || r.school.toLowerCase().includes(q));
-    if (sort === 'count') rows.sort((a, b) => b.pupils - a.pupils);
-    else if (sort === 'avg') rows.sort((a, b) => (b.avg ?? -1) - (a.avg ?? -1));
-    $('davomatBody').innerHTML = rows.map((r, i) => `
+    $('davTotal').textContent = String(total);
+    $('davDone').textContent = String(came);
+    $('davDebt').textContent = String(total - came);
+    $('davPct').textContent = `${total ? Math.round((came / total) * 100) : 0}%`;
+    const open = new Set([...$('davomatBody').querySelectorAll('details[open]')].map((d) => d.dataset.k));
+    $('davomatBody').innerHTML = rows.map((r) => `
       <tr>
-        <td>${i + 1}</td>
-        <td><b>${esc(r.school)}</b></td>
-        <td>${r.pupils || '—'}</td>
-        <td>${r.tests || '—'}</td>
-        <td>${esc(r.grades || '—')}</td>
-        <td>${r.avg === null ? '—' : `<span class="status-tag ${r.avg < 60 ? 'weak' : r.avg < 80 ? 'mid' : 'good'}">${String(r.avg).replace('.', ',')}%</span>`}</td>
-      </tr>`).join('') || '<tr><td colspan="6" class="empty-state">Maktab topilmadi.</td></tr>';
+        <td>${esc(r.school)}</td>
+        <td><b>${esc(r.klass)}</b></td>
+        <td>${r.total}</td>
+        <td style="color:var(--ok);font-weight:700;">${r.n || ''}</td>
+        <td style="color:var(--bad);font-weight:700;">${r.missed.length || ''}</td>
+        <td><span class="status-tag ${r.pc < 60 ? 'weak' : r.pc < 90 ? 'mid' : 'good'}">${r.pc}%</span></td>
+        <td>${r.missed.length ? `<details data-k="${esc(r.school + r.klass)}" ${open.has(r.school + r.klass) ? 'open' : ''}><summary>Röyxat</summary>${r.missed.map(esc).join('<br>')}</details>` : '✅'}</td>
+      </tr>`).join('');
   }
 
   // ---------- TOPICS MATRIX ----------

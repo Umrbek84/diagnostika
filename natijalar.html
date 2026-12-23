@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnostika natijalari — Qöşköpir tumani taʼlim bölimi</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta name="description" content="Qöşköpir tumani taʼlim bölimi — 4–11-sinf öquvçilari uçun diagnostika testi va mavzular tahlili." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="stylesheet" href="natijalar.css?v=23" />
+</head>
+<body>
+  <!-- STICKY TOPBAR -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" style="text-decoration:none;">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-title"><strong>Diagnostika</strong><span>diagnostika.umamatov.uz</span></span>
+      </a>
+      <nav class="top-nav" aria-label="Asosiy bölimlar">
+        <a class="nav-pill" href="index.html">Diagnostika</a>
+        <a class="nav-pill" href="index.html#monitoring">Monitoring</a>
+        <a class="nav-pill" href="index.html#davomat">Davomat</a>
+        <a class="nav-pill active" href="natijalar.html">Natijalar</a>
+        <a class="nav-pill" href="tahlil.html">Tahlil</a>
+      </nav>
+      <div class="top-actions"><button type="button" class="icon-btn" id="themeToggle" aria-label="Mavzuni almaştiriş">◐</button></div>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <div class="section-header">
+      <div><h2>📊 Diagnostika natijalari</h2><p>27 va 51-maktab: maktab, sinf va fanlar kesimida avtomatik tahlil.</p></div>
+    </div>
+    <div id="gate"></div>
+    <div class="filter-bar" id="filters" hidden style="margin-bottom:16px;">
+      <select id="fSchool" class="search-box" aria-label="Maktab"></select>
+      <select id="fClass" class="search-box" aria-label="Sinf"></select>
+      <select id="fSubject" class="search-box" aria-label="Fan"></select>
+      <button type="button" class="btn btn-outline btn-sm" id="btnPrint">🖨 Çop etiş</button>
+    </div>
+    <div id="report"></div>
+  </main>
+
+  <!-- OFFICIAL FOOTER (UMRBEK MAMATOV) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="f-top">
+        <img class="f-logo" alt="Umrbek Mamatov" src="assets/umrbek-mamatov.jpg" />
+        <div>
+          <div class="f-name">Umrbek Mamatov</div>
+          <div class="f-role">BOŞ MUTAXASSIS</div>
+          <div class="f-slogan">Taʼlim sifati — kelajak kafolati</div>
+        </div>
+      </div>
+      <div class="f-desc">
+        Qöşköpir tumani taʼlim bölimi — öquvçilar diagnostikasi va mavzular kesimida tahlil portali.
+      </div>
+      <div class="f-links">
+        <a href="https://instagram.com/umrbek_mamatov" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram (@umrbek_mamatov)
+        </a>
+        <a href="https://t.me/umrbek_mamatov" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.44-.751-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.015 3.333-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.141.121.099.155.232.171.326.016.094.036.308.02.475z"/></svg>
+          Telegram (@umrbek_mamatov)
+        </a>
+        <a href="https://facebook.com/umrbek.mamatov" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <a href="tel:+998996601415">
+          <svg viewBox="0 0 24 24"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1.02 1.02 0 0 0-1.02.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/></svg>
+          +998 99 660 14 15
+        </a>
+        <a href="mailto:umrbek84@gmail.com">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          umrbek84@gmail.com
+        </a>
+      </div>
+
+      <div class="f-copy">
+        <span>© 2026 Umrbek Mamatov. Barça huquqlar himoyalangan.</span>
+        <span class="f-visit-inline" title="Sayt taşriflari hisoblagiçi">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          Sayt taşriflari: <strong id="visitLocalCount">1</strong>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating portal back button -->
+  <a id="um-portal-back" href="https://umamatov.uz/" title="Asosiy portalga qaytiş">
+    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+    <span>Asosiy portal</span>
+  </a>
+
+  <script src="config.js?v=23"></script>
+  <script src="natija-data.js?v=23"></script>
+  <script src="natijalar.js?v=23"></script>
+  <script>
+    try { var n = localStorage.getItem('diag_visits_v1') || '1'; document.getElementById('visitLocalCount').textContent = n; } catch (e) {}
+  </script>
+</body>
+</html>

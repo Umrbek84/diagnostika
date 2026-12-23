@@ -1,9 +1,21 @@
-/** @OnlyCurrentDoc */
+var PAPKA_ID = '1ifpd8c6zwJXToOK0k4u8yegyAgei7-mx'; // Drive: diagnostika.umamatov.uz
 // diagnostika-royxat-api: holat, PIN, öquvçilar röyxati, bloklar va natijalar shu jadvalda.
 function doGet(e) {
   var p = (e && e.parameter) || {};
   var s = sozlama_();
   if (p.tur === 'holat') return out_({ ok: true, status: s.ochiq ? 'Ochiq' : 'Yopiq', notice: s.elon });
+  // Monitoring, davomat va natijalar: faqat master kod bilan (test yopiq bölsa ham)
+  if (p.tur === 'natijalar') {
+    var c = CacheService.getScriptCache(), n = Number(c.get('mon') || 0);
+    if (n >= 30) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
+    if (!s.master || p.kod !== s.master) {
+      c.put('mon', String(n + 1), 600);
+      return out_({ ok: false, kod: true, error: 'Kod notöğri' });
+    }
+    var royxat = varaq_('Royxat').getDataRange().getDisplayValues().slice(1).filter(function (r) { return r[2]; })
+      .map(function (r) { return [r[0], r[1], r[2]]; });
+    return out_({ ok: true, natijalar: oqi_(), royxat: royxat });
+  }
   if (!s.ochiq) return out_({ ok: false, yopiq: true, error: 'Test tizimi yopiq' });
 
   var names = varaq_('Royxat').getDataRange().getDisplayValues()
@@ -42,20 +54,72 @@ function doPost(e) {
     .some(function (r) { return r[0] === p.school && r[1] === p.klass && r[2] === p.name; });
   if (!bor) return out_({ ok: false });
   var lock = LockService.getScriptLock();
-  lock.waitLock(20000);
+  lock.waitLock(30000);
   try {
     var vaqt = Utilities.formatDate(new Date(), 'Asia/Tashkent', 'dd.MM.yyyy HH:mm');
     if (p.tur === 'blok') {
       varaq_('BLOKLANGANLAR').appendRow([vaqt, matn_(p.name), matn_(p.school), matn_(p.klass), matn_(p.subject), Number(p.switches) || 4, 'Yopiq']);
-    } else {
-      varaq_('NATIJALAR').appendRow([vaqt, matn_(p.school), matn_(p.klass), matn_(p.subject), matn_(p.name),
-        Number(p.correct) || 0, Number(p.total) || 0, Number(p.percent) || 0, matn_(p.timeText), Number(p.switches) || 0, matn_(p.weakTopics)]);
+      return out_({ ok: true });
     }
+    var sh = natijaVaraq_(), id = String(p.id || '').replace(/[^\w-]/g, '').slice(0, 40);
+    // bir natija qayta yuborilsa, ikki marta yozilmaydi
+    if (id && sh.getLastRow() > 1 && sh.getRange(2, 13, sh.getLastRow() - 1, 1).getValues().some(function (r) { return r[0] === id; })) return out_({ ok: true });
+    var mavzular = (Array.isArray(p.topics) ? p.topics : []).slice(0, 40).map(function (t) {
+      return [String(t.topic || '').slice(0, 120), Number(t.correct) || 0, Number(t.total) || 0];
+    });
+    sh.appendRow([vaqt, matn_(p.school), matn_(p.klass), matn_(p.subject), matn_(p.name),
+      Number(p.correct) || 0, Number(p.total) || 0, Number(p.percent) || 0, matn_(p.timeText), Number(p.switches) || 0, matn_(p.weakTopics),
+      JSON.stringify(mavzular), id, Number(p.skipped) || 0]);
   } finally {
     lock.releaseLock();
   }
+  // natijalar.json darhol yangilanadi; ulgurmasa, monitoring oçilganda yangilanadi
+  try {
+    if (lock.tryLock(8000)) { try { yangila_(); } finally { lock.releaseLock(); } }
+  } catch (err) { console.error(err); }
   return out_({ ok: true });
 }
+
+function natijaVaraq_() {
+  var sh = varaq_('NATIJALAR');
+  if (sh.getMaxColumns() < 14) sh.insertColumnsAfter(sh.getMaxColumns(), 14 - sh.getMaxColumns());
+  if (!sh.getRange(1, 12).getValue()) sh.getRange(1, 12, 1, 3).setValues([['Mavzular', 'ID', 'Javobsiz']]).setFontWeight('bold');
+  return sh;
+}
+
+function jadvaldan_() {
+  var d = natijaVaraq_().getDataRange().getDisplayValues().slice(1);
+  return d.filter(function (r) { return r[4]; }).map(function (r, i) {
+    var m = [];
+    try { m = JSON.parse(r[11] || '[]'); } catch (e) {}
+    return { id: r[12] || 'q' + i, vaqt: r[0], maktab: r[1], sinf: r[2], fan: r[3], ism: r[4], togri: Number(r[5]) || 0, jami: Number(r[6]) || 0,
+      foiz: Number(String(r[7]).replace(',', '.')) || 0, sarf: r[8], chiqish: Number(r[9]) || 0, mavzular: m, javobsiz: Number(r[13]) || 0 };
+  });
+}
+
+// Jadvaldan natijalar.json faylini qayta yozadi
+function yangila_() {
+  var list = jadvaldan_(), matn = JSON.stringify(list), papka = DriveApp.getFolderById(PAPKA_ID);
+  var it = papka.getFilesByName('natijalar.json');
+  if (it.hasNext()) it.next().setContent(matn); else papka.createFile('natijalar.json', matn, 'application/json');
+  PropertiesService.getScriptProperties().setProperty('soni', String(natijaVaraq_().getLastRow()));
+  return list;
+}
+
+function oqi_() {
+  try {
+    var it = DriveApp.getFolderById(PAPKA_ID).getFilesByName('natijalar.json');
+    // jadvaldan qatorlar öçirilgan yoki qöşilgan bölsa, fayl yangilanadi
+    if (!it.hasNext() || PropertiesService.getScriptProperties().getProperty('soni') !== String(natijaVaraq_().getLastRow())) return yangila_();
+    return JSON.parse(it.next().getBlob().getDataAsString());
+  } catch (err) {
+    console.error(err);
+    return jadvaldan_();
+  }
+}
+
+// Bir marta qölda işga tuşiriladi: Drive ruxsati va boş natijalar.json
+function sozlash() { yangila_(); }
 
 function sozlama_() {
   var m = {};

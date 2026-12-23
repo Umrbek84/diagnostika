@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="styles.css?v=22" />
+  <link rel="stylesheet" href="styles.css?v=23" />
+  <link rel="stylesheet" href="natijalar.css?v=23" />
 </head>
 <body>
   <!-- STICKY TOPBAR -->
@@ -30,6 +31,7 @@
         <button type="button" class="nav-pill active" data-nav="home">Diagnostika</button>
         <button type="button" class="nav-pill" data-nav="monitoring">Monitoring</button>
         <button type="button" class="nav-pill" data-nav="davomat">Davomat</button>
+        <a class="nav-pill" href="natijalar.html">Natijalar</a>
         <a class="nav-pill" href="tahlil.html" style="text-decoration:none;">Tahlil</a>
       </nav>
 
@@ -73,10 +75,6 @@
             <div class="kpi-card">
               <span class="kpi-value" id="kpiTeachers">0</span>
               <span class="kpi-label">Qamrab olingan sinflar</span>
-            </div>
-            <div class="kpi-card">
-              <span class="kpi-value" id="kpiSubmitted">0</span>
-              <span class="kpi-label">Topşirganlar</span>
             </div>
           </div>
 
@@ -248,32 +246,22 @@
       <div class="section-header">
         <div>
           <h2>Monitoring va natijalar jadvali</h2>
-          <p>Uşbu qurilmada topşirilgan natijalar — maktab, fan va oqsayotgan mavzular kesimida.</p>
+          <p>Barça qurilmalarda topşirilgan natijalar. Öquvçining ismini bossangiz, diagnostikasi oçiladi.</p>
         </div>
+        <a class="btn btn-primary btn-sm" href="natijalar.html">📊 Diagnostika natijalari</a>
       </div>
-
+      <div id="gateMon"></div>
+      <div id="monContent" hidden>
       <div class="kpi-row" style="margin-bottom:16px;">
-        <div class="kpi-card">
-          <span class="kpi-value" id="monTotal">0</span>
-          <span class="kpi-label">Jami topşirganlar</span>
-        </div>
-        <div class="kpi-card">
-          <span class="kpi-value" id="monAvg">0%</span>
-          <span class="kpi-label">Örtaça natija</span>
-        </div>
-        <div class="kpi-card">
-          <span class="kpi-value" id="monHigh">0</span>
-          <span class="kpi-label">60% va yuqori</span>
-        </div>
-        <div class="kpi-card">
-          <span class="kpi-value" id="monLow">0</span>
-          <span class="kpi-label">60% dan past</span>
-        </div>
+        <div class="kpi-card"><span class="kpi-value" id="monTotal">0</span><span class="kpi-label">Jami topşirilgan test</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="monAvg">0%</span><span class="kpi-label">Örtaça natija</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="monHigh">0</span><span class="kpi-label">60% va yuqori</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="monLow">0</span><span class="kpi-label">60% dan past</span></div>
       </div>
-
       <div class="filter-bar">
-        <input type="search" id="monSearch" class="search-box" placeholder="F.I.Sh. böyiça qidiriş..." style="min-width:0;" />
+        <input type="search" id="monSearch" class="search-box" placeholder="F.I.Ş. böyiça qidiriş..." style="min-width:0;" />
         <select id="monSchool" class="search-box" style="min-width:0;"><option value="">Barça maktablar</option></select>
+        <select id="monClass" class="search-box" style="min-width:0;"><option value="">Barça sinflar</option></select>
         <select id="monSubject" class="search-box" style="min-width:0;"><option value="">Barça fanlar</option></select>
         <select id="monStatus" class="search-box" style="min-width:0;">
           <option value="">Barça natijalar</option>
@@ -281,53 +269,40 @@
           <option value="good">60% va yuqori</option>
         </select>
       </div>
-
       <div class="table-wrap">
         <table class="data-table">
-          <thead>
-            <tr>
-              <th>№</th>
-              <th>F.I.Sh.</th>
-              <th>Maktab, sinf</th>
-              <th>Fan</th>
-              <th>Ball</th>
-              <th>Foiz</th>
-              <th>Eng sust mavzular</th>
-              <th>Vaqt</th>
-              <th>Sana</th>
-            </tr>
-          </thead>
+          <thead><tr><th>№</th><th>F.I.Ş.</th><th>Maktab, sinf</th><th>Fan</th><th>Ball</th><th>Foiz</th><th>Eng sust mavzular</th><th>Vaqt</th><th>Sana</th></tr></thead>
           <tbody id="monitoringBody"></tbody>
         </table>
+      </div>
       </div>
     </section>
 
     <section id="view-davomat" class="container view" hidden>
       <div class="section-header">
         <div>
-          <h2>Davomat va maktablar kesimida tahlil</h2>
-          <p>Uşbu qurilmada topşirilgan testlar böyiça: maktablardan neça öquvçi qatnaşgani va örtaça natijasi.</p>
+          <h2>Davomat</h2>
+          <p>Har bir sinfda neça öquvçi bor, neçtasi test topşirdi va neçtasi topşirmadi.</p>
         </div>
       </div>
+      <div id="gateDav"></div>
+      <div id="davContent" hidden>
       <div class="kpi-row" style="margin-bottom:16px;">
-        <div class="kpi-card"><span class="kpi-value" id="davSchools">0</span><span class="kpi-label">Qatnaşgan maktab</span></div>
-        <div class="kpi-card"><span class="kpi-value" id="davDone">0</span><span class="kpi-label">Qatnaşgan öquvçi</span></div>
-        <div class="kpi-card"><span class="kpi-value" id="davDebt">0</span><span class="kpi-label">Qatnaşmagan maktab</span></div>
-        <div class="kpi-card"><span class="kpi-value" id="davPct">0%</span><span class="kpi-label">Maktablar qamrovi</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davTotal">0</span><span class="kpi-label">Jami öquvçi</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davDone" style="color:var(--ok);">0</span><span class="kpi-label">Qatnaşdi</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davDebt" style="color:var(--bad);">0</span><span class="kpi-label">Qatnaşmadi</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davPct">0%</span><span class="kpi-label">Qatnaşuv</span></div>
       </div>
       <div class="filter-bar" style="margin-bottom:16px;">
-        <input type="search" id="davSearch" class="search-box" placeholder="Maktab nomini qidiriş..." style="min-width:0;" />
-        <select id="davSort" class="search-box" style="min-width:0;">
-          <option value="name">Maktab raqami böyiça</option>
-          <option value="count">Qatnaşçilar soni böyiça</option>
-          <option value="avg">Örtaça natija böyiça</option>
-        </select>
+        <select id="davSchool" class="search-box" style="min-width:0;"><option value="">Barça maktablar</option></select>
+        <select id="davSubject" class="search-box" style="min-width:0;"><option value="">Barça fanlar</option></select>
       </div>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th style="width:48px;">№</th><th>Maktab</th><th>Öquvçi</th><th>Test</th><th>Sinflar</th><th>Örtaça natija</th></tr></thead>
+          <thead><tr><th>Maktab</th><th>Sinf</th><th>Jami</th><th>Qatnaşdi</th><th>Qatnaşmadi</th><th>Qatnaşuv</th><th>Qatnaşmaganlar</th></tr></thead>
           <tbody id="davomatBody"></tbody>
         </table>
+      </div>
       </div>
     </section>
 
@@ -435,8 +410,9 @@
     <span>Asosiy portal</span>
   </a>
 
-  <script src="config.js?v=22"></script>
-  <script src="app.js?v=22" defer></script>
+  <script src="config.js?v=23"></script>
+  <script src="natija-data.js?v=23" defer></script>
+  <script src="app.js?v=23" defer></script>
   <script>window.goatcounter = { path: '/diagnostika-sayti' };</script>
   <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
