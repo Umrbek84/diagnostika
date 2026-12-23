@@ -1642,3 +1642,6 @@ a.nav-pill { text-decoration: none; }
 /* orqa fondagi rasm körinib turişi uçun */
 .notice-strip[hidden] { display: none; }
 .hero-left, .gate-card { background: color-mix(in srgb, var(--surface) 82%, transparent); }
+
+/* "Asosiy portal" tugmasi hisoblagiçni yopib qöymasin */
+footer { padding-bottom: 84px !important; }

@@ -3,6 +3,7 @@
 
   const CFG = window.ATTEST_CONFIG || {};
   const KEYS = {
+    visits: 'diag_visits_v1',
     theme: 'diag_theme_v1',
     session: 'diag_active_session_v1',
     results: 'diag_results_v1',
@@ -68,16 +69,14 @@
     });
   }
 
-  // Umumiy taşriflar soni (GoatCounter). Olib bölmasa, qator körsatilmaydi.
-  async function initVisitorCounter() {
+  // Attestatsiya saytidagi hisoblagiç: uşbu qurilmadan kirişlar soni
+  function initVisitorCounter() {
+    let n = 1;
     try {
-      const r = await fetch('https://umamatov.goatcounter.com/counter/' + encodeURIComponent('/diagnostika-sayti') + '.json');
-      if (!r.ok) return;
-      const j = await r.json();
-      if (!j.count) return;
-      $('visitTotal').textContent = j.count;
-      $('visitBox').hidden = false;
-    } catch (_) {}
+      n = (parseInt(localStorage.getItem(KEYS.visits) || '0', 10) || 0) + 1;
+      localStorage.setItem(KEYS.visits, String(n));
+    } catch (e) {}
+    if ($('visitLocalCount')) $('visitLocalCount').textContent = String(n);
   }
 
   async function loadLocalData() {
