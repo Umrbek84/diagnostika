@@ -263,7 +263,7 @@
     $('gateSchool').addEventListener('change', onGateSchoolChange);
     $('gateGrade').addEventListener('change', () => {
       const prev = $('gateSubject').value;
-      const list = $('gateGrade').value === '4' ? ['Matematika', 'Ona tili'] : getSubjects().filter((s) => s !== 'Ona tili');
+      const list = $('gateGrade').value === '4' ? ['Matematika', 'Ona tili'] : getSubjects();
       $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>' +
         list.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
       if (list.includes(prev)) $('gateSubject').value = prev;

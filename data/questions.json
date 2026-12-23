@@ -1198,5 +1198,5360 @@
   ],
   "correct": 0,
   "source": "namuna"
+ },
+ {
+  "id": "p-bio-1-s4",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Botanika. Hujayra tuzilishi",
+  "question": "O'simlik hujayrasida fotosintez jarayoni qaysi organoidda amalga oshadi?",
+  "options": [
+   "Xloroplastlarda",
+   "Yadroda",
+   "Vakuolada",
+   "Mitoxondriyada"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-2-s4",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Botanika. Ildiz zonalari",
+  "question": "Ildizning suv va erigan mineral moddalarni shimib oluvchi qismi qaysi?",
+  "options": [
+   "O'sish zonasi",
+   "Shimilish zonasi (ildiz tukchalari)",
+   "Bo'linish zonasi",
+   "Ildiz qinchasi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-3-s4",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Botanika. O'simliklar ko'payishi",
+  "question": "Gulli o'simliklarda qo'sh urug'lanish hodisasini kim kashf etgan?",
+  "options": [
+   "G. Mendel",
+   "R. Guk",
+   "S. Navashin",
+   "Ch. Darvin"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-4-s4",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Bir hujayralilar",
+  "question": "Soxta oyoqlari (psevdopodiylari) yordamida harakatlanuvchi sodda hayvon qaysi?",
+  "options": [
+   "Yashil evglena",
+   "Tufelka",
+   "Volvoks",
+   "Oddiy amyoba"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-5-s4",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Bo'g'imoyoqlilar",
+  "question": "Hasharotlarning nechta juft yurish oyoqlari bo'ladi?",
+  "options": [
+   "4 juft (8 ta)",
+   "3 juft (6 ta)",
+   "5 juft (10 ta)",
+   "2 juft (4 ta)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-6-s4",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Xordalilar",
+  "question": "Qushlar va sutemizuvchilar yuragi necha kamerali tuzilgan?",
+  "options": [
+   "2 kamerali",
+   "1 kamerali",
+   "4 kamerali (2 bo'lmacha, 2 qorincha)",
+   "3 kamerali"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-7-s4",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Qon aylanish sistemasi",
+  "question": "Qonning qizil tanachalari (eritrotsitlar) tarkibidagi qaysi oqsil kislorod tashiydi?",
+  "options": [
+   "Albumin",
+   "Fibrinogen",
+   "Aktin",
+   "Gemoglobin"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-8-s4",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Asab sistemasi",
+  "question": "Inson tana muvozanatini va harakatlar aniqligini boshqaruvchi bosh miya bo'limi qaysi?",
+  "options": [
+   "Miyacha",
+   "Gipofiz",
+   "Oraliq miya",
+   "Uzunchoq miya"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-9-s4",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Ayirish sistemasi",
+  "question": "Buyrakning asosiy strukturaviy va funksional birligi nima?",
+  "options": [
+   "Nefrit",
+   "Alveola",
+   "Nefron",
+   "Neyron"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-10-s4",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Umumiy biologiya. Hujayra kimyosi",
+  "question": "Hujayraning universal energiya manbai bo'lgan makroergik birikma qaysi?",
+  "options": [
+   "Glyukoza",
+   "RNK",
+   "DNK",
+   "ATF (Adenozintrifosfat)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-11-s4",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Umumiy biologiya. Hujayra bo'linishi",
+  "question": "Jinsiy hujayralarning xromosomalar soni 2 barobar kamayib bo'linishi qanday ataladi?",
+  "options": [
+   "Meyoz",
+   "Mitoz",
+   "Amitoz",
+   "Shizogoniya"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-12-s4",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika. Mendel qonunlari",
+  "question": "Gregor Mendelning birinchi qonuni qanday ataladi?",
+  "options": [
+   "Birikkan holda irsiylanish",
+   "Birinchi avlod duragaylarining bir xillik qonuni (Dominantlik)",
+   "Erkin birikish qonuni",
+   "Belgilarning ajralish qonuni"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-13-s4",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika. Komplementarlik",
+  "question": "DNK molekulasida adenin (A) nukleotidiga qaysi nukleotid komplementar juft hosil qiladi?",
+  "options": [
+   "Sitozin (S)",
+   "Urasil (U)",
+   "Guanin (G)",
+   "Timin (T)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-14-s4",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika. Xromosomalar",
+  "question": "Sog'lom inson tanasining somatik hujayralarida nechta xromosoma mavjud?",
+  "options": [
+   "46 ta (23 juft)",
+   "48 ta (24 juft)",
+   "23 ta",
+   "44 ta (22 juft)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-15-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolutsiya. Darvin ta'limoti",
+  "question": "Charlz Darvin ta'limotiga ko'ra turlarning paydo bo'lishidagi asosiy harakatlantiruvchi kuch nima?",
+  "options": [
+   "Ichki intilish",
+   "Tabiiy tanlanish va yashash uchun kurash",
+   "Faqat sun'iy tanlash",
+   "Iqlimning isishi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-16-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya. Trofik zanjir",
+  "question": "Ekologik piramidada anorganik moddalardan organik moddalar sintezlovchi avtotroflar qaysi bo'g'inni egallaydi?",
+  "options": [
+   "Konsumentlar",
+   "Redutsentlar",
+   "Produtsentlar",
+   "Parazitlar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-17-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya. Biosfera",
+  "question": "Biosfera haqidagi yaxlit ta'limot asoschisi bo'lgan akademik olim kim?",
+  "options": [
+   "V.I. Vernadskiy",
+   "I. Pavlov",
+   "A. Tensli",
+   "E. Gekkel"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-18-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Biotexnologiya. Hujayra muhandisligi",
+  "question": "Genetik modifikatsiyalangan organizmlar (GMO) qanday usulda yaratiladi?",
+  "options": [
+   "Oddiy payvandlash bilan",
+   "Gen muhandisligi yo'li bilan begona genni kiritish orqali",
+   "Tabiiy chatishtirish bilan",
+   "Faqat kimyoviy o'g'it berish orqali"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-19-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Seleksiya. O'zbekiston yutuqlari",
+  "question": "G'o'zaning serhosil, kasalliklarga chidamli navlarini yaratgan atoqli o'zbek seleksioner olimi kim?",
+  "options": [
+   "Jo'ra Saidov",
+   "Tesha Zohidov",
+   "Sodiq Mirahmedov",
+   "Habib Abdullayev"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-20-s4",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya. Qizil kitob",
+  "question": "O'zbekiston Respublikasi 'Qizil kitobi'ga kiritilgan nodir sutemizuvchi hayvon qaysi?",
+  "options": [
+   "Tulkilar",
+   "Yovvoyi cho'chqa",
+   "Bo'ri",
+   "Qor qoploni (Ilvirs)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-21-s5",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Botanika. O'simlik organlari",
+  "question": "O'simlikning tuproqdan suv va unda erigan mineral moddalarni so'rib oluvchi asosiy vegetativ organi qaysi?",
+  "options": [
+   "Ildiz",
+   "Barg",
+   "Meva",
+   "Gul"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-22-s5",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Botanika. Bargdagi og'izchalar",
+  "question": "Barg yuzasidagi og'izchalar o'simlik hayotida qanday asosiy vazifani bajaradi?",
+  "options": [
+   "Meva hosil qilish",
+   "Gazlar almashinuvi va suv bug'latish (transpiratsiya)",
+   "Ildizni mustahkamlash",
+   "Mineral moddalarni zaxiralash"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-23-s5",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Botanika. O'simlik to'qimalari",
+  "question": "Doimiy bo'linish xususiyatiga ega bo'lib, o'simlikning bo'yiga va eniga o'sishini ta'minlovchi to'qima qaysi?",
+  "options": [
+   "Qoplovchi to'qima",
+   "Asosiy to'qima",
+   "Hosil qiluvchi to'qima (meristema)",
+   "Mexanik to'qima"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-24-s5",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Bir hujayralilar",
+  "question": "Soxta oyoqlari (psevdopodiyalar) yordamida harakatlanuvchi sodda hayvon qaysi?",
+  "options": [
+   "Tufelka (infuzoriya)",
+   "Yashil evglena",
+   "Volvoks",
+   "Oddiy amyoba"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-25-s5",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Bo'g'imoyoqlilar",
+  "question": "Hasharotlarning ko'krak qismida nechta juft yurish oyoqlari joylashgan?",
+  "options": [
+   "5 juft (10 ta)",
+   "3 juft (6 ta)",
+   "2 juft (4 ta)",
+   "4 juft (8 ta)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-26-s5",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Qon hujayralari",
+  "question": "Organizmda kislorod va karbonat angidrid gazlarini tashuvchi qizil qon tanachalari nima deyiladi?",
+  "options": [
+   "Trombotsitlar",
+   "Leykotsitlar",
+   "Eritrotsitlar",
+   "Limfotsitlar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-27-s5",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Yurak tuzilishi",
+  "question": "Odam yuragi necha kameradan iborat?",
+  "options": [
+   "3 kameradan",
+   "2 kameradan",
+   "5 kameradan",
+   "4 kameradan (2 ta bo'lmacha, 2 ta qorincha)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-28-s5",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam fiziologiyasi. Immunitet",
+  "question": "Yot moddalar (antigenlar) va bakteriyalarni qamrab olib hazm qiluvchi (fagotsitoz) qon hujayralari qaysi?",
+  "options": [
+   "Leykotsitlar",
+   "Plazma oqsillari",
+   "Eritrotsitlar",
+   "Trombotsitlar"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-29-s5",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Qushlar moslashuvi",
+  "question": "Qushlarning uchishiga moslashuvi sifatida qaysi skelet suyagida maxsus to'sh qirrasi (til) rivojlangan?",
+  "options": [
+   "Tos suyagida",
+   "Umurtqa pog'onasida",
+   "To'sh suyagida (qirra)",
+   "Kurak suyagida"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-30-s5",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya. Hujayra organoidi (Mitoxondriya)",
+  "question": "Hujayraning 'energiya stansiyasi' hisoblanib, ATF sintezlovchi ikki membranali organoid qaysi?",
+  "options": [
+   "Lizosoma",
+   "Golji majmuasi",
+   "Ribosoma",
+   "Mitoxondriya"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-31-s5",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya. Oqsillar biosintezi",
+  "question": "Hujayrada oqsil biosintezini bevosita amalga oshiruvchi membranasiz kichik organoid qaysi?",
+  "options": [
+   "Ribosoma",
+   "Sentriola",
+   "Vakuola",
+   "Xloroplast"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-32-s5",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya. Hujayra bo'linishi (Mitoz)",
+  "question": "Mitoz bo'linishning qaysi fazasida xromosomalar hujayra ekvatori bo'ylab tiziladi?",
+  "options": [
+   "Profaza",
+   "Metafaza",
+   "Anafaza",
+   "Telofaza"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-33-s5",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika. Mendelning birinchi qonuni",
+  "question": "Dominant va retsessiv gomozigotalar chatishtirilganda (AA x aa) birinchi bo'g'inda qanday qonuniyat kuzatiladi?",
+  "options": [
+   "Belgilarning 3:1 nisbatda ajralish qonuni",
+   "Erkin birikish qonuni",
+   "Chala dominantlik qonuni",
+   "Birinchi bo'g'in duragaylarining bir xillik qonuni"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-34-s5",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika. Xromosoma to'plami",
+  "question": "Odamning tana hujayralaridagi xromosomalarning diploid (2n) to'plami nechta?",
+  "options": [
+   "46 ta (23 juft)",
+   "48 ta",
+   "23 ta",
+   "44 ta"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-35-s5",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Molekulyar biologiya. Komplementarlik qoidasi",
+  "question": "DNK zanjirida Adenin (A) nukleotidiga qaysi nukleotid komplementar ravishda ikkita vodorod bog'i bilan birikadi?",
+  "options": [
+   "Guanin (G)",
+   "Timin (T)",
+   "Sitozin (C)",
+   "Urasil (U)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-36-s5",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya. Trofik zanjir va 10% qoidasi",
+  "question": "Lindeman (10 foiz) qoidasiga ko'ra o'tloqdagi 20 000 kJ biomassaga ega o'tlarni yegan o'txo'r hayvonlarga qancha energiya o'tadi?",
+  "options": [
+   "200 kJ",
+   "20 kJ",
+   "2 000 kJ",
+   "20 000 kJ"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-37-s5",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolutsiya. Gomologik va analogik organlar",
+  "question": "Kelib chiqishi bir xil, ammo bajaradigan vazifasi har xil bo'lgan organlar (masalan, qush qanoti va odam qo'li) qanday organlar deyiladi?",
+  "options": [
+   "Gomologik organlar",
+   "Rudimentlar",
+   "Atavizmlar",
+   "Analogik organlar"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-38-s5",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Genetika. Digibrid chatishtirish",
+  "question": "Genlari birikmagan ikki geterozigota organizmlar chatishtirilganda (AaBb x AaBb) fenotipik ajralish nisbati qanday bo'ladi?",
+  "options": [
+   "1 : 1 : 1 : 1",
+   "9 : 3 : 3 : 1",
+   "3 : 1",
+   "1 : 2 : 1"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-39-s5",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Molekulyar genetika. Transkripsiya",
+  "question": "DNK zanjirining TAC-GGC-TTA fragmentidan transkripsiya natijasida sintezlangan axborot RNK (i-RNK) zanjiri ketma-ketligini toping:",
+  "options": [
+   "UAC-GGC-UUA",
+   "ATC-CCG-AAT",
+   "AUG-CCG-AAU",
+   "ATG-CCG-AAT"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-40-s5",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Biogeotsenologiya. Biosfera ta'limoti",
+  "question": "Yerning tirik organizmlar va ularning hayot faoliyati mahsulotlari tarqalgan qobig'i bo'lgan biosfera haqidagi yaxlit ta'limot asoschisi kim?",
+  "options": [
+   "Ch. Darvin",
+   "J.B. Lamark",
+   "E. Gekkel",
+   "V.I. Vernadskiy"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-41-s6",
+  "subject": "Biologiya",
+  "grade": 5,
+  "topic": "Botanika. Uruğning unib çiqişi",
+  "question": "Uruğ unib çiqişi uçun qanday uçta asosiy şaroit zarur?",
+  "options": [
+   "Suv, havo va yetarli harorat",
+   "Quyoş nuri, tuproq va mineral öğit",
+   "Qoronğulik, sovuq va quruq muhit",
+   "Yoruğlik, mineral öğit va karbonat angidrid"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-42-s6",
+  "subject": "Biologiya",
+  "grade": 6,
+  "topic": "Botanika. Zamburuğlar dunyosi",
+  "question": "Zamburuğlar oziqlaniş xususiyatiga köra ösimliklardan nimasi bilan farq qiladi?",
+  "options": [
+   "Hujayra qobiğiga ega emas",
+   "Tayyor organik moddalar bilan oziqlanadi",
+   "Özidan xlorofill ajratadi",
+   "Suvda yaşaydi va fotosintez qiladi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-43-s6",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Baliqlar nafas olişi",
+  "question": "Suvda erigan kislorod bilan nafas oluvçi baliqlarning asosiy nafas organi nima?",
+  "options": [
+   "Öpka",
+   "Teri qoplami",
+   "Jabralar",
+   "Traxeyalar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-44-s6",
+  "subject": "Biologiya",
+  "grade": 7,
+  "topic": "Zoologiya. Sudralib yuruvçilar",
+  "question": "Sudralib yuruvçilar (kaltakesaklar, ilonlar, toşbaqalar) tanasi qanday qoplangan?",
+  "options": [
+   "Jun bilan",
+   "Nam şilliq teri bilan",
+   "Pat qoplami bilan",
+   "Muguz tangaçalar bilan"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-45-s6",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Ovqat hazm qiliş",
+  "question": "Odam organizmida ozuqa moddalarining (oqsil, yoğ, uglevodlar) asosiy hazm bölişi va qonga sörilişi qaysi organda keçadi?",
+  "options": [
+   "Oşqozonda",
+   "Ingiçka içakda",
+   "Qizilöngaçda",
+   "Yöğon içakda"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-46-s6",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam anatomiyasi. Asab tizimi",
+  "question": "Markaziy asab tizimini qaysi organlar taşkil etadi?",
+  "options": [
+   "Yurak va öpka",
+   "Nerv tolalari",
+   "Boş miya va orqa miya",
+   "Nerv tugunlari"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-47-s6",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Odam fiziologiyasi. Ayiriş tizimi",
+  "question": "Qonni zararli moddalar va ortiqça suvlardan tozalab, siydik hosil qiluvçi asosiy juft aʼzo qaysi?",
+  "options": [
+   "Jigar",
+   "Oşqozon osti bezi",
+   "Öpka",
+   "Buyraklar"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-48-s6",
+  "subject": "Biologiya",
+  "grade": 8,
+  "topic": "Endokrinologiya. Qalqonsimon bez",
+  "question": "Qalqonsimon bez faoliyati va tiroksin gormoni sintezi uçun qaysi kimyoviy element zarur?",
+  "options": [
+   "Yod (I)",
+   "Kalsiy (Ca)",
+   "Fosfor (P)",
+   "Temir (Fe)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-49-s6",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya. Plazmatik membrana",
+  "question": "Hujayra plazmatik membranasining asosini qanday molekulalar qavati taşkil etadi?",
+  "options": [
+   "Bir qavatli uglevodlar",
+   "Nuklein kislotalar",
+   "Ikki qavatli fosfolipidlar",
+   "Kristall mineral tuzlar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-50-s6",
+  "subject": "Biologiya",
+  "grade": 9,
+  "topic": "Sitologiya. Meyoz böliniş",
+  "question": "Meyoz böliniş natijasida xromosomalar töplami qanday özgaradi?",
+  "options": [
+   "Nolga tenglaşadi",
+   "Özgarmay qoladi (2n)",
+   "Ikki baravar ortadi (4n)",
+   "Ikki baravar kamayadi (n)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-51-s6",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Genetika",
+  "question": "Genotip özgarmagan holda taşqi muhit taʼsirida fenotipning özgarişi qanday özgaruvçanlik deb ataladi?",
+  "options": [
+   "Modifikatsion özgaruvçanlik",
+   "Kombinativ özgaruvçanlik",
+   "Korrelyativ özgaruvçanlik",
+   "Mutatsion özgaruvçanlik"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-52-s6",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Seleksiya",
+  "question": "Turli zot yoki navlarni çatiştirganda birinçi böğin duragaylarining ösişi, hosildorligi va yaşovçanligi ota-onadan ança ustun bölişi nima deyiladi?",
+  "options": [
+   "Depressiya",
+   "Geterozis",
+   "Poliploidiya",
+   "Inbriding"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-53-s6",
+  "subject": "Biologiya",
+  "grade": 10,
+  "topic": "Virusologiya. Viruslar tuzilişi",
+  "question": "Viruslarning boşqa barça tirik organizmlardan tub farqi nimada?",
+  "options": [
+   "Ular fotosintez qiladi",
+   "Ularda DNK ham, RNK ham bölmaydi",
+   "Ular köp hujayrali organizmlardir",
+   "Hujayraviy tuzilişga ega emas"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-54-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolutsiya",
+  "question": "Ç. Darvin taʼlimotiga köra organik olam evolutsiyasining asosiy harakatlantiruvçi kuçi nima?",
+  "options": [
+   "Yaşaş uçun kuraş va tabiiy tanlaniş",
+   "Sunʼiy mutagenez",
+   "Organizmlarning içki intilişi",
+   "Iqlim özgarişi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-55-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Ekologiya. Biotik omillar",
+  "question": "Ikki tur organizmlarining özaro foydali va birgalikda yaşaşi (masalan, lişayniklarda zamburuğ va suvöt) qanday nomlanadi?",
+  "options": [
+   "Yirtqiçlik",
+   "Simbioz (mutualizm)",
+   "Kommensalizm",
+   "Parazitizm"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-56-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Genetika. Xromosomaga birikkan irsiylaniş",
+  "question": "Daltonizm (rang ajrata olmaslik) retsessiv geni X xromosomada joylaşgan (X^d). Soğlom taşuvçi ona (X^D X^d) va soğlom ota (X^D Y) oilasida tuğiladigan öğil bolalarda kasallik ehtimoli qanday?",
+  "options": [
+   "Barça öğillar 100% kasal böladi",
+   "Barça öğillar 100% soğlom böladi",
+   "Öğillarning 50 foizida kasallik uçraşi mumkin",
+   "Öğillarning 25 foizida"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-57-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Molekulyar genetika. Genetik kod xususiyatlari",
+  "question": "Bitta aminokislotaning bir neçta har xil tripletlar (kodonlar) bilan kodlanişi genetik kodning qaysi xususiyati hisoblanadi?",
+  "options": [
+   "Ayniganlik (ortiqçalik)",
+   "Universallik",
+   "Bir maʼnolilik",
+   "Ulanuvçanlik"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-58-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Fotosintez. Qoronğilik bosqiçi (Kalvin sikli)",
+  "question": "Fotosintezning qoronğilik bosqiçida karbonat angidrid (CO₂) ning qaytarilişi natijasida qanday yakuniy organik modda sintezlanadi?",
+  "options": [
+   "Kislorod",
+   "Glyukoza (uglevod)",
+   "Suv",
+   "ATF"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-59-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Evolutsiya yönalişlari",
+  "question": "Tirik organizmlarning tuziliş darajasini keskin oşirib, ularga yangi yaşaş muhitlarini egallaş imkonini bergan yirik evolutsion özgariş nima?",
+  "options": [
+   "Umumiy degeneratsiya",
+   "Konvergensiya",
+   "Aromorfoz (Arogenez)",
+   "Idioadaptatsiya"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-bio-60-s6",
+  "subject": "Biologiya",
+  "grade": 11,
+  "topic": "Biologiya va biotexnologiya",
+  "question": "Bakteriya plazmidasiga odamning insulin işlab çiqaruvçi genini kiritiş orqali tibbiy dori vositalarini oliş sohasi qanday ataladi?",
+  "options": [
+   "Hujayra seleksiyasi",
+   "Gibridologik tahlil",
+   "Klonal köpaytiriş",
+   "Gen muhandisligi (rekombinant DNK biotexnologiyasi)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-1-s4",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizika. Modda zichligi",
+  "question": "Moddaning zichligi (ρ) qaysi formula orqali hisoblanadi?",
+  "options": [
+   "ρ = m / V",
+   "ρ = m · V",
+   "ρ = V / m",
+   "ρ = F / S"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-2-s4",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizika. Tezlik",
+  "question": "Avtomobil 2 soatda 144 km yo'l bosdi. Uning tezligini m/s da ifodalang:",
+  "options": [
+   "72 m/s",
+   "20 m/s",
+   "15 m/s",
+   "25 m/s"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-3-s4",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Fizika. Nyuton qonunlari",
+  "question": "Nyutonning ikkinchi qonuni formulasini aniqlang:",
+  "options": [
+   "a = m · F",
+   "F = m / a",
+   "F = m · a",
+   "F = G·(m₁m₂)/R²"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-4-s4",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Fizika. Arximed kuchi",
+  "question": "Suyuqlikka botirilgan jismga ta'sir etuvchi Arximed itarish kuchi qaysi formulaga binoan topiladi?",
+  "options": [
+   "F_A = p · S",
+   "F_A = m · g",
+   "F_A = ρ · V",
+   "F_A = ρ_s · g · V_b"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-5-s4",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Fizika. Issiqlik miqdori",
+  "question": "Jism qizdirilganda olgan issiqlik miqdori qaysi formula orqali topiladi?",
+  "options": [
+   "Q = I² · R · t",
+   "Q = c · m · (t₂ - t₁)",
+   "Q = λ · m",
+   "Q = q · m"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-6-s4",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Fizika. Om qonuni",
+  "question": "Zanjir qismi uchun Om qonuni to'g'ri berilgan variantni tanlang:",
+  "options": [
+   "R = I · U",
+   "U = I / R",
+   "I = U / R",
+   "I = U · R"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-7-s4",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Fizika. Elektr quvvati",
+  "question": "Elektr toki quvvatini hisoblash formulasi va SI dagi birligi qaysi?",
+  "options": [
+   "A = U · I · t (Volt)",
+   "P = U / I (Om)",
+   "P = I² / R (Joul)",
+   "P = U · I (Vatt)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-8-s4",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Fizika. Butunjahon tortishish qonuni",
+  "question": "Ikkita jism orasidagi tortishish kuchi ularning oraliq masofasiga qanday bog'liq?",
+  "options": [
+   "Masofa kvadratiga teskari mutanosib",
+   "Masofaning kubiga teskari",
+   "Masofaga bog'liq emas",
+   "Masofaga to'g'ri mutanosib"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-9-s4",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Fizika. Mexanik tebranishlar",
+  "question": "Matematik mayatnikning tebranish davri formulasi (Gyuygens formulasi) qaysi?",
+  "options": [
+   "T = 2π √(g / l)",
+   "T = 2π √(m / k)",
+   "T = 2π √(l / g)",
+   "T = 1 / ν"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-10-s4",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Fizika. Termodinamika",
+  "question": "Ideal gaz holatining Mendeleyev-Klapeyron tenglamasini toping:",
+  "options": [
+   "P · V = const",
+   "V / T = const",
+   "P / T = const",
+   "P · V = (m / M) · R · T"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-11-s4",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Fizika. Izojarayonlar",
+  "question": "Gaz temperaturasi o'zgarmas bo'lganda (T = const) boradigan jarayon nima deyiladi?",
+  "options": [
+   "Izotermik jarayon (Boyl-Mariott)",
+   "Izobarik jarayon (Gey-Lyussak)",
+   "Adiabatik jarayon",
+   "Izoxorik jarayon (Sharl)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-12-s4",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Fizika. Elektrostatika. Kulon qonuni",
+  "question": "Vakuumda ikkita nuqtaviy zaryad orasidagi o'zaro ta'sir kuchi qaysi qonun bilan topiladi?",
+  "options": [
+   "F = q · v · B",
+   "F = k · (|q₁|·|q₂|) / r²",
+   "F = q · E",
+   "F = k · Δx"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-13-s4",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Fizika. Kondensator sig'imi",
+  "question": "Yassi kondensatorning elektr sig'imi qaysi formula orqali hisoblanadi?",
+  "options": [
+   "C = d / (ε · S)",
+   "W = C·U² / 2",
+   "C = q · U",
+   "C = (ε · ε₀ · S) / d"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-14-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Elektromagnit induksiya",
+  "question": "Elektromagnit induksiya hodisasini 1831-yilda kim kashf etgan?",
+  "options": [
+   "Maykl Faradey",
+   "Jeyms Maksvell",
+   "Nikola Tesla",
+   "Genrix Gers"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-15-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Yorug'lik tezligi",
+  "question": "Yorug'likning vakuumdagi tarqalish tezligi (c) taxminan qanchaga teng?",
+  "options": [
+   "150 000 km/s",
+   "300 000 km/s (3 × 10⁸ m/s)",
+   "340 m/s",
+   "3000 km/s"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-16-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Kvant fizikasi. Fotoeffekt",
+  "question": "Fotoeffekt hodisasining qonunlarini nazariy tushuntirib bergani uchun Albert Eynshteyn qaysi mukofotga sazovor bo'lgan?",
+  "options": [
+   "Kavli mukofoti",
+   "Lorens medali",
+   "Nobel mukofoti",
+   "Faradey medali"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-17-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Foton energiyasi",
+  "question": "Fotonning energiyasi qaysi formula orqali aniqlanadi (Plank formulasi)?",
+  "options": [
+   "E = h · ν",
+   "E = m · c²",
+   "E = p · c",
+   "E = h / λ"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-18-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Atom tuzilishi. Rezerford tajribasi",
+  "question": "Rezerfordning alfa-zarralarni yupqa oltin zarvaraqdan sochish tajribasi natijasida nima kashf etildi?",
+  "options": [
+   "Rentgen nurlari",
+   "Atom markazida musbat zaryadlangan kichik va zich yadro borligi",
+   "Elektronning borligi",
+   "Neytronning borligi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-19-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fizika. Yadro fizikasi",
+  "question": "Atom yadrosi qanday zarralardan tashkil topgan?",
+  "options": [
+   "Faqat protonlardan",
+   "Kvarklar va fotonlardan",
+   "Protonlar va neytronlardan (nuklonlar)",
+   "Elektronlar va pozitronlardan"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-20-s4",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Astronomiya. Quyosh sistemasi",
+  "question": "Astronomik birlik (1 a.b.) nimaga teng?",
+  "options": [
+   "Quyoshning diametriga",
+   "Yorug'likning 1 yilda bosib o'tgan masofasiga",
+   "Oydan Yergacha bo'lgan masofaga",
+   "Yer markazidan Quyosh markazigacha bo'lgan o'rtacha masofaga (~150 mln km)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-21-s5",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizika. Moddaning agregat holatlari",
+  "question": "O'z shakli va hajmini aniq saqlaydigan moddaning agregat holati qaysi?",
+  "options": [
+   "Qattiq holat",
+   "Suyuq holat",
+   "Plazma holati",
+   "Gaz holati"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-22-s5",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizika. Diffuziya hodisasi",
+  "question": "Bir modda molekulalarining boshqa modda molekulalari oralig'iga o'z-o'zidan tarqalishi hodisasi nima deb ataladi?",
+  "options": [
+   "Radiatsiya",
+   "Diffuziya",
+   "Konveksiya",
+   "Kondensatsiya"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-23-s5",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika. Tezlik formulasi",
+  "question": "To'g'ri chiziqli tekis harakatda tezlikni (v) hisoblash formulasi qaysi?",
+  "options": [
+   "v = m / V",
+   "v = a * t² / 2",
+   "v = s / t",
+   "v = s * t"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-24-s5",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika. Kuch birligi",
+  "question": "Xalqaro birliklar sistemasida (SI) kuchning o'lchov birligi nima?",
+  "options": [
+   "Joul (J)",
+   "Vatt (W)",
+   "Paskal (Pa)",
+   "Nyuton (N)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-25-s5",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika. Bosim",
+  "question": "Sirtga tik yo'nalgan bosim kuchining sirt yuziga nisbati qanday kattalikni beradi?",
+  "options": [
+   "Zichlik",
+   "Bosim (p = F / S)",
+   "Quvvat",
+   "Ish"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-26-s5",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Gidrostatika. Arximed kuchi",
+  "question": "Suyuqlik yoki gazga botirilgan jismga yuqoriga tomon itaruvchi qanday kuch ta'sir qiladi?",
+  "options": [
+   "Ishqalanish kuchi",
+   "Elastiklik kuchi",
+   "Arximed kuchi (itaruvchi kuch)",
+   "Og'irlik kuchi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-27-s5",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Issiqlik fizikasi. Issiqlik uzatish turlari",
+  "question": "Suyuqlik yoki gaz oqimlari orqali issiqlikning ko'chirilishi hodisasi nima deb ataladi?",
+  "options": [
+   "Nurlanish",
+   "Sublimatsiya",
+   "Issiqlik o'tkazuvchanlik",
+   "Konveksiya"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-28-s5",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Mexanika. Nyutonning ikkinchi qonuni",
+  "question": "Massasi 4 kg bo'lgan jismga 20 N kuch ta'sir qilganda, u qanday tezlanish oladi?",
+  "options": [
+   "5 m/s²",
+   "0.2 m/s²",
+   "80 m/s²",
+   "16 m/s²"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-29-s5",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Mexanika. Kinetik energiya",
+  "question": "Massasi m = 2 kg bo'lgan jism v = 6 m/s tezlik bilan harakatlanmoqda. Uning kinetik energiyasini toping:",
+  "options": [
+   "72 J",
+   "12 J",
+   "36 J",
+   "18 J"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-30-s5",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektrodinamika. Zanjir qismi uchun Om qonuni",
+  "question": "O'tkazgich uchlaridagi kuchlanish U = 220 V, uning qarshiligi R = 44 Om bo'lsa, undan o'tayotgan tok kuchi qancha?",
+  "options": [
+   "10 A",
+   "9680 A",
+   "0.2 A",
+   "5 A"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-31-s5",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektrodinamika. Qarshiliklarni ulash",
+  "question": "Qarshiliklari 6 Om va 12 Om bo'lgan ikkita o'tkazgich parallel ulanganda ularning umumiy qarshiligi qancha bo'ladi?",
+  "options": [
+   "4 Om",
+   "18 Om",
+   "2 Om",
+   "8 Om"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-32-s5",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Elektrodinamika. Joul-Lens qonuni",
+  "question": "O'tkazgichdan tok o'tganda unda ajralib chiqadigan issiqlik miqdori qaysi formula bilan aniqlanadi?",
+  "options": [
+   "Q = λ * m",
+   "Q = I² * R * t",
+   "Q = q * m",
+   "Q = c * m * Δt"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-33-s5",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Tebranishlar va to'lqinlar. Matematik mayatnik",
+  "question": "Uzunligi l bo'lgan matematik mayatnikning tebranish davri qaysi formula bilan hisoblanadi?",
+  "options": [
+   "T = v / λ",
+   "T = 2π * √(m / k)",
+   "T = 1 / ν",
+   "T = 2π * √(l / g)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-34-s5",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Optika. Yorug'likning sinish qonuni",
+  "question": "Yorug'lik nuri bir muhitdan optik zichroq ikkinchi muhitga o'tganda uning tarqalish tezligi va sinish burchagi qanday o'zgaradi?",
+  "options": [
+   "Tezligi kamayadi va sinish burchagi tushish burchagidan kichik bo'ladi",
+   "Tezligi ortadi va burchak kattalashadi",
+   "Yorug'lik to'liq yutiladi",
+   "Tezligi o'zgarmaydi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-35-s5",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Molekulyar fizika. Ideal gaz holat tenglamasi",
+  "question": "Mendeleyev-Klapeyron tenglamasi qaysi formulada to'g'ri ifodalangan?",
+  "options": [
+   "V / T = const",
+   "P * V = (m / M) * R * T",
+   "P = n * k * T",
+   "P₁ * V₁ = P₂ * V₂"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-36-s5",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Elektromagnetizm. Lorens kuchi",
+  "question": "Magnit maydonida v tezlik bilan harakatlanayotgan q zaryadli zarrachaga ta'sir qiluvchi Lorens kuchi qaysi formula bilan hisoblanadi?",
+  "options": [
+   "F_A = I * B * L * sin α",
+   "F = q * E",
+   "F_L = q * v * B * sin α",
+   "F = k * |q₁ * q₂| / r²"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-37-s5",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Elektrodinamika. Elektromagnit induksiya (Faradey qonuni)",
+  "question": "Konturda hosil bo'ladigan induksiya E.Yu.K. (elektr yurituvchi kuchi) nimaga teng?",
+  "options": [
+   "Konturni kesib o'tuvchi magnit oqimining o'zgarish tezligiga qarama-qarshi ishora bilan (E_i = -ΔФ / Δt)",
+   "Faqat magnit maydon induksiyasiga",
+   "Statik zaryadlar yig'indisiga",
+   "Zanjir qarshiligi va tok ko'paytmasiga"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-38-s5",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Kvant fizikasi. Fotoeffekt uchun Eynshteyn tenglamasi",
+  "question": "Yorug'lik kvanti (foton) energiyasi hν metall yuzasiga tushganda uning energiyasi nimalarga sarflanadi?",
+  "options": [
+   "Atomning ionlashuv energiyasiga",
+   "Elektronning metaldan chiqish ishi (A_chiqish) va uning maksimal kinetik energiyasiga (E_k)",
+   "Yadro reaktsiyasini yuzaga keltirishga",
+   "Faqat metallni qizdirishga"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-39-s5",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Atom va yadro fizikasi. Radioaktiv yemirilish qonuni",
+  "question": "Yarim yemirilish davri T bo'lgan radioaktiv moddaning t = 2T vaqt o'tgach qancha qismi yemirilmay qoladi?",
+  "options": [
+   "Boshlang'ich miqdorining 1/8 qismi",
+   "Hech qancha qolmaydi (0%)",
+   "Boshlang'ich miqdorining 1/4 qismi (25%)",
+   "Boshlang'ich miqdorining 1/2 qismi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-40-s5",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Nisbiylik nazariyasi. Eynshteyn formulasi",
+  "question": "Tinchlikdagi massasi m₀ bo'lgan jismning to'la energiyasi qaysi fundamental formula bilan aniqlanadi?",
+  "options": [
+   "E = p² / (2m)",
+   "E = k * T",
+   "E = h * ν",
+   "E = m * c²"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-41-s6",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizika. Haroratni ölçaş",
+  "question": "Haroratni ölçaş uçun qaysi asbob işlatiladi?",
+  "options": [
+   "Termometr",
+   "Barometr",
+   "Dinamometr",
+   "Manometr"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-42-s6",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika",
+  "question": "Taşqi kuçlar taʼsiri bölmaganda jismning özining tinç yoki töğri çiziqli tekis harakat holatini saqlaş xususiyati nima deyiladi?",
+  "options": [
+   "Deformatsiya",
+   "Inersiya",
+   "Işqalaniş",
+   "Gravitatsiya"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-43-s6",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika. Mexanik iş",
+  "question": "F kuç taʼsirida jism s masofaga köçganda bajarilgan mexanik iş qaysi formula bilan aniqlanadi?",
+  "options": [
+   "A = F / s",
+   "A = m * g",
+   "A = F * s",
+   "A = F * t"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-44-s6",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "Mexanika. Quvvat birligi",
+  "question": "Birlik vaqt içida bajarilgan işni ifodalovçi quvvatning XBS dagi birligi nima?",
+  "options": [
+   "Paskal (Pa)",
+   "Joul (J)",
+   "Nyuton (N)",
+   "Vatt (W)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-45-s6",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Issiqlik miqdori",
+  "question": "Massasi m bölgan jismni Δt haroratga qizdiriş uçun sarflanadigan issiqlik miqdori qaysi formula bilan hisoblanadi?",
+  "options": [
+   "Q = λ * m",
+   "Q = c * m * Δt",
+   "Q = I * U * t",
+   "Q = L * m"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-46-s6",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektr toki. Tok kuçi",
+  "question": "Ötkazgiç köndalang kesimidan t vaqtda ötgan q zaryad orqali tok kuçi qaysi formula bilan aniqlanadi?",
+  "options": [
+   "I = q * t",
+   "I = U * R",
+   "I = q / t",
+   "I = A / q"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-47-s6",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Magnitizm. Doimiy magnitlar",
+  "question": "Doimiy magnitning neçta qutbi bor va ular qanday nomlanadi?",
+  "options": [
+   "4 ta: ikkita Şimoliy (N) va ikkita Janubiy (S)",
+   "3 ta: Şimoliy (N), Janubiy (S) va Markaziy",
+   "1 ta: faqat musbat (+) qutb",
+   "2 ta: Şimoliy (N) va Janubiy (S)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-48-s6",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektr zanjiri. Elektr quvvati",
+  "question": "Elektr asbobi 220 V kuçlaniş ostida işlab, 2 A tok isteʼmol qilmoqda. Uning quvvatini toping:",
+  "options": [
+   "440 W",
+   "222 W",
+   "110 W",
+   "880 W"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-49-s6",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Mexanika. Erkin tuşiş tezlanişi",
+  "question": "Balandlikdan erkin tuşayotgan jism t = 3 soniyada qança masofani bosib ötadi? (g ≈ 10 m/s², h = gt²/2)",
+  "options": [
+   "15 metr",
+   "90 metr",
+   "45 metr",
+   "30 metr"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-50-s6",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Mexanika. Impuls saqlaniş qonuni",
+  "question": "Massasi m = 1000 kg bölgan avtomobil v = 20 m/s tezlik bilan harakatlanmoqda. Uning harakat miqdori (impulsi p = m*v) qança?",
+  "options": [
+   "50 kg*m/s",
+   "200 000 kg*m/s",
+   "2 000 kg*m/s",
+   "20 000 kg*m/s"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-51-s6",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Tölqinlar. Tölqin uzunligi va tezligi",
+  "question": "Çastotasi ν = 500 Hz bölgan tovuş tölqinining havodagi tarqaliş tezligi v = 340 m/s bölsa, tölqin uzunligini (λ = v / ν) toping:",
+  "options": [
+   "0,68 metr",
+   "0,34 metr",
+   "170 metr",
+   "1,47 metr"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-52-s6",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Termodinamika. Termodinamikaning 1-qonuni",
+  "question": "Tizimga berilgan Q issiqlik miqdori nimaga sarflanadi?",
+  "options": [
+   "Jism massasini va hajmini oşirişga",
+   "Içki energiyani özgartirişga va işga",
+   "Faqat bosimni kamaytirişga",
+   "Töliq yöq bölib ketadi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-53-s6",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Elektrostatika. Kulon qonuni",
+  "question": "Nuqtaviy zaryadlar orasidagi masofa 2 marta oşirilsa, ular orasidagi özaro taʼsir kuçi qanday özgaradi?",
+  "options": [
+   "2 marta kamayadi",
+   "Özgarmaydi",
+   "4 marta ortadi",
+   "4 marta kamayadi"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-54-s6",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Optika. Yupqa linza formulasi",
+  "question": "Fokus masofasi F = 0,2 metr bölgan yiğuvçi linzaning optik kuçi (D = 1 / F) neça dioptriyaga teng?",
+  "options": [
+   "5 dptr",
+   "-5 dptr",
+   "2 dptr",
+   "0,2 dptr"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-55-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Elektromagnit tebranişlar. Tomson formulasi",
+  "question": "Induktivligi L va siğimi C bölgan tebraniş konturining xususiy tebraniş davri qaysi formula bilan aniqlanadi?",
+  "options": [
+   "T = 1 / (L * C)",
+   "T = 2π * √(L * C)",
+   "T = 2π * (L / C)",
+   "T = 2π / √(L * C)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-56-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Termodinamika. Karno sikli FIK",
+  "question": "Isitgiçining harorati T₁ = 400 K, sovutgiçining harorati T₂ = 300 K bölgan ideal issiqlik maşinasining maksimal foydali iş koeffitsiyenti (FIK) qançaga teng?",
+  "options": [
+   "33,3%",
+   "75%",
+   "25%",
+   "50%"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-57-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Tölqin optikasi. Difraksion panjara",
+  "question": "Davri d bölgan difraksion panjarada k-tartibli boş maksimum kuzatiliş şarti qaysi formulada töğri ifodalangan?",
+  "options": [
+   "d * sin φ = k * λ",
+   "d * cos φ = k * λ",
+   "d / sin φ = k * λ",
+   "d * λ = k * sin φ"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-58-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Atom fizikasi. Bor postulatlari",
+  "question": "Nils Borning ikkinçi postulatiga köra, elektron bir statsionar orbitadan (E_m) boşqa orbitaga (E_n) ötganda nurlanadigan foton çastotasi nimaga teng?",
+  "options": [
+   "ν = h (E_m − E_n)",
+   "ν = (E_m − E_n) / h",
+   "ν = E_m · E_n / h",
+   "ν = (E_m + E_n) / h"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-59-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Yadro fizikasi",
+  "question": "Atom yadrosini taşkil qiluvçi erkin nuklonlar massalari yiğindisi va yadro massasi orasidagi farq nima deyiladi?",
+  "options": [
+   "Kritik massa",
+   "Nisbiy massa",
+   "Massa defekti (Δm)",
+   "Atom massasi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-fiz-60-s6",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Astronomiya",
+  "question": "Sayyoralarning Quyoş atrofida aylaniş davrlari kvadratlarining ularning orbitasi katta yarim öqlari kublariga nisbati özaro tengligi Keplerning neçançi qonuni?",
+  "options": [
+   "Keplerning birinçi qonuni",
+   "Keplerning ikkinçi qonuni",
+   "Butun olam tortişiş qonuni",
+   "Keplerning uçinçi qonuni"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-1-s4",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Informatika. Axborot tushunchasi",
+  "question": "Kompyuter xotirasida axborotning eng kichik o'lchov birligi nima?",
+  "options": [
+   "Bit",
+   "Gigabayt",
+   "Bayt",
+   "Kilobayt"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-2-s4",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Informatika. Bayt hajmi",
+  "question": "1 Bayt necha bitga teng?",
+  "options": [
+   "16 bit",
+   "8 bit",
+   "1024 bit",
+   "10 bit"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-3-s4",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Informatika. Qurilmalar",
+  "question": "Kompyuterning barcha hisoblash va mantiqiy amallarini bajaruvchi asosiy 'miyasi' qaysi qurilma?",
+  "options": [
+   "Qattiq disk (HDD)",
+   "Monitor",
+   "Protsessor (CPU)",
+   "Klaviatura"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-4-s4",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Informatika. Fayl turlari",
+  "question": ".mp3 kengaytmali fayl qanday turdagi axborotni o'zida saqlaydi?",
+  "options": [
+   "Grafik tasvir",
+   "Matnli hujjat",
+   "Videofayl",
+   "Ovozli (audio) axborot"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-5-s4",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. Matn muharrirlari",
+  "question": "Matn muharririda belgilangan matndan nusxa olish (Copy) klaviatura kombinatsiyasi qaysi?",
+  "options": [
+   "Ctrl + V",
+   "Ctrl + C",
+   "Ctrl + Z",
+   "Ctrl + X"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-6-s4",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. Algoritm turlari",
+  "question": "Qadamlari ketma-ket, birin-ketin bajariladigan algoritm turi nima deyiladi?",
+  "options": [
+   "Takrorlanuvchi (siklik) algoritm",
+   "Tarmoqlanuvchi algoritm",
+   "Chiziqli algoritm",
+   "Murakkab algoritm"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-7-s4",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Elektron jadvallar (Excel)",
+  "question": "Elektron jadvalda formula qaysi belgi bilan boshlanadi?",
+  "options": [
+   "Qo'shish belgisi (+)",
+   "Panjara belgisi (#)",
+   "Dollar belgisi (＄)",
+   "Tenglik belgisi (=)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-8-s4",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Dasturlash (Python)",
+  "question": "Python dasturlash tilida ekranga xabar chiqarish uchun qaysi funksiya qo'llaniladi?",
+  "options": [
+   "print()",
+   "echo()",
+   "output()",
+   "input()"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-9-s4",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Python sikllari",
+  "question": "Pythonda for i in range(1, 6): sikli nechta marta takrorlanadi?",
+  "options": [
+   "4 marta",
+   "Cheksiz",
+   "5 marta (1 dan 5 gacha)",
+   "6 marta"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-10-s4",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Shart operatori",
+  "question": "Pythonda bir nechta muqobil shartlarni tekshirish uchun qaysi kalit so'z ishlatiladi?",
+  "options": [
+   "else if",
+   "elseif",
+   "then",
+   "elif"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-11-s4",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. Veb-dasturlash (HTML)",
+  "question": "HTML tilida giperhavola (link) yaratish uchun qaysi teg ishlatiladi?",
+  "options": [
+   "<a>",
+   "<url>",
+   "<link>",
+   "<href>"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-12-s4",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. CSS stillari",
+  "question": "CSS nima uchun xizmat qiladi?",
+  "options": [
+   "Matnlarni tarjima qilish uchun",
+   "Veb-sahifaning tashqi ko'rinishi va dizaynini bezash uchun",
+   "Serverni boshqarish uchun",
+   "Ma'lumotlar bazasini saqlash uchun"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-13-s4",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. Kompyuter tarmoqlari",
+  "question": "Internetda har bir qurilmaga beriladigan noyob raqamli manzil nima deyiladi?",
+  "options": [
+   "MAC-kod",
+   "URL",
+   "DNS",
+   "IP-manzil"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-14-s4",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. Ma'lumotlar bazasi",
+  "question": "Relyatsion ma'lumotlar bazasidagi asosiy tuzilma nima?",
+  "options": [
+   "Satr va ustunlardan iborat jadvallar",
+   "Faqat matnli fayllar",
+   "Papkalarning daraxti",
+   "Tarmoq graflari"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-15-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Kiberxavfsizlik",
+  "question": "Foydalanuvchining login va parollarini aldov yo'li bilan o'g'irlash xujumi qanday ataladi?",
+  "options": [
+   "DDoS",
+   "Fishing (Phishing)",
+   "Troyalik virus",
+   "Spam"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-16-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Sun'iy intellekt",
+  "question": "Mashinaviy o'rganish (Machine Learning) nimaga asoslanadi?",
+  "options": [
+   "Kompyuter tezligini oshirishga",
+   "Faqat tayyor qoidalarni qo'lda yozishga",
+   "Katta hajmdagi ma'lumotlarni tahlil qilib, qonuniyatlarni mustaqil o'rganishga",
+   "Elektr toki quvvatini tejashga"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-17-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Kriptografiya",
+  "question": "Axborotni begonalardan himoyalash maqsadida uni shifrlash va deshifrlash fani qaysi?",
+  "options": [
+   "Kriptografiya",
+   "Grafika",
+   "Topologiya",
+   "Stenografiya"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-18-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Bulutli texnologiyalar",
+  "question": "Fayllarni internetdagi serverlarda saqlash va istalgan qurilmadan kirish imkonini beruvchi texnologiya nima deyiladi?",
+  "options": [
+   "Lokal tarmoq",
+   "Bulutli texnologiya (Cloud storage)",
+   "Bluetooth",
+   "Fleshka"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-19-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Algoritmlar murakkabligi",
+  "question": "Saralash algoritmlaridan qaysi biri eng samarali hisoblanadi (o'rtacha murakkabligi O(n log n))?",
+  "options": [
+   "Oddiy tekshirish",
+   "Tanlash orqali saralash",
+   "Tezkor saralash (Quick Sort)",
+   "Pufaksimon saralash (Bubble Sort)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-20-s4",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Raqamli gigiyena",
+  "question": "Kuchli va ishonchli parol tuzishning eng asosiy talabi qaysi?",
+  "options": [
+   "Do'stining telefon raqamini kiritish",
+   "Faqat o'z tug'ilgan yili va ismini yozish",
+   "Faqat ketma-ket 12345678 raqamlarini yozish",
+   "Kamida 8-12 ta belgi: katta-kichik harf, raqam va maxsus belgilardan iborat bo'lishi"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-21-s5",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Informatika. Fayl va papkalar",
+  "question": "Fayl nomining kengaytmasi (masalan, .docx, .jpg) nimani bildiradi?",
+  "options": [
+   "Faylning qaysi dasturda yaratilgani va uning turini",
+   "Faylning egasi kim ekanligini",
+   "Faylning qattiq diskdagi manzilini",
+   "Faylning qaysi sanada yaratilganini"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-22-s5",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Informatika. Klaviaturadagi tezkor tugmalar",
+  "question": "Matn yoki fayldan nusxa olish (Copy) uchun qaysi klavishlar birikmasi qo'llaniladi?",
+  "options": [
+   "Ctrl + V",
+   "Ctrl + C",
+   "Ctrl + X",
+   "Ctrl + Z"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-23-s5",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Informatika. Algoritm tushunchasi",
+  "question": "Qo'yilgan maqsadga erishish uchun bajarilishi lozim bo'lgan aniq va tartibli ko'rsatmalar ketma-ketligi nima deyiladi?",
+  "options": [
+   "Operatsion tizim",
+   "Brauzer",
+   "Algoritm",
+   "Dasturlash tili"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-24-s5",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Informatika. Blok-sxema elementlari",
+  "question": "Blok-sxemada 'Shartni tekshirish' (tarmoqlanish) amali qaysi geometrik shakl bilan tasvirlanadi?",
+  "options": [
+   "Oval (ellips) bilan",
+   "To'g'ri to'rtburchak bilan",
+   "Parallelogramm bilan",
+   "Romb shakli bilan"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-25-s5",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. Matn muharriri (MS Word)",
+  "question": "MS Word dasturida sahifa parametrlarini (chekinishlar, orientatsiya) sozlash qaysi menyuda joylashgan?",
+  "options": [
+   "Review (Taqriz)",
+   "Layout (Maket / Разметка страницы)",
+   "Home (Bosh sahifa)",
+   "Insert (Qo'shish)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-26-s5",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. Elektron jadval (MS Excel)",
+  "question": "MS Excel dasturida katakchaga formula kiritish qaysi belgi bilan boshlanishi shart?",
+  "options": [
+   "Qo'shish belgisi (+)",
+   "Panjara belgisi (#)",
+   "Tenglik belgisi (=)",
+   "Dollar belgisi (＄)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-27-s5",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. Kompyuter viruslari",
+  "question": "Kompyuterdagi fayllarga zarar yetkazuvchi va o'zboshimchalik bilan ko'payuvchi zararli dasturlar nima deb ataladi?",
+  "options": [
+   "Utilitlar",
+   "Kodeklar",
+   "Drayverlar",
+   "Kompyuter viruslari"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-28-s5",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Python dasturlash tili asoslari",
+  "question": "Python tilida ekranga matn yoki o'zgaruvchi qiymatini chiqarish uchun qaysi funksiya ishlatiladi?",
+  "options": [
+   "print()",
+   "output()",
+   "input()",
+   "echo()"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-29-s5",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Python ma'lumot turlari",
+  "question": "Python tilida butun sonlar va haqiqiy (o'nli kasr) sonlar qaysi turlarga tegishli?",
+  "options": [
+   "char va double",
+   "str va bool",
+   "int va float",
+   "list va tuple"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-30-s5",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Kompyuter tarmoqlari",
+  "question": "Bir bino yoki xona doirasida kompyuterlarni o'zaro bog'lovchi tarmoq qanday ataladi?",
+  "options": [
+   "WAN (Global tarmoq)",
+   "MAN (Mintaqaviy tarmoq)",
+   "PAN (Shaxsiy tarmoq)",
+   "LAN (Lokal tarmoq)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-31-s5",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Web texnologiyalari (HTML)",
+  "question": "HTML tilida eng katta darajadagi sarlavha qaysi teg bilan yoziladi?",
+  "options": [
+   "<h1>",
+   "<title>",
+   "<head>",
+   "<h6>"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-32-s5",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Excel formulalari",
+  "question": "Excel jadvalida A1 dan A5 gacha bo'lgan katakchalardagi sonlar o'rta arifmetigini hisoblovchi to'g'ri formula qaysi?",
+  "options": [
+   "«=SUM(A1:A5)»",
+   "«=AVERAGE(A1:A5)»",
+   "«=COUNT(A1:A5)»",
+   "«=MAX(A1:A5)»"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-33-s5",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Python shart operatori",
+  "question": "Python dasturida quyidagi kod berilgan. 1-qator: a = 12; 2-qator: if a % 2 == 0:; 3-qator: print('Juft'); 4-qator: else:; 5-qator: print('Toq'). Natija nima chiqadi?",
+  "options": [
+   "Toq",
+   "Xatolik (SyntaxError)",
+   "Hech narsa chiqmaydi",
+   "Juft"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-34-s5",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Vektorli va rastrli grafika",
+  "question": "Rastrli tasvirlarning asosiy elementi nima va uning kattalashtirilgandagi kamchiligi nima?",
+  "options": [
+   "Piksel; kattalashtirilganda tasvir sifati xiralashadi",
+   "To'lqin; faqat oq-qora rangda ko'rinadi",
+   "Vektor chiziq; kattalashtirilganda fayl hajmi kamayadi",
+   "Matematik formula; tasvir aniqligi oshadi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-35-s5",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Axborot xavfsizligi",
+  "question": "Foydalanuvchilarni aldab, soxta saytlar orqali ularning login va parollarini o'g'irlash usuli nima deyiladi?",
+  "options": [
+   "Spam",
+   "Fishing (Phishing)",
+   "Firewall",
+   "Kriptografiya"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-36-s5",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. Python takrorlanish (tsikl)",
+  "question": "Quyidagi Python kodining natijasi nima bo'ladi? 1-qator: s = 0; 2-qator: for i in range(1, 5):; 3-qator: s += i; 4-qator: print(s)",
+  "options": [
+   "15",
+   "6",
+   "10",
+   "4"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-37-s5",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Informatika. Ikki o'lchovli massivlar va ro'yxat metodlari",
+  "question": "Python tilida ro'yxat oxiriga yangi element qo'shish uchun qaysi metod ishlatiladi?",
+  "options": [
+   "append()",
+   "insert()",
+   "add()",
+   "push()"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-38-s5",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Ma'lumotlar bazasi (SQL)",
+  "question": "SQL tilida jadvaldan ma'lum shart bo'yicha ma'lumotlarni saralab tanlab olish uchun qaysi asosiy operatorlar qo'llaniladi?",
+  "options": [
+   "INSERT INTO ... VALUES ...",
+   "SELECT ... FROM ... WHERE ...",
+   "UPDATE ... SET ...",
+   "DELETE FROM ... WHERE ..."
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-39-s5",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Tarmoq protokollari",
+  "question": "Internetda veb-sahifalarni xavfsiz (shifrlangan) uzatishni ta'minlaydigan protokol qaysi?",
+  "options": [
+   "HTTP",
+   "SMTP",
+   "HTTPS",
+   "FTP"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-40-s5",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Informatika. Sun'iy intellekt va neyron to'rlar",
+  "question": "Mashinaviy o'rganishda o'qituvchisiz o'rganish (Unsupervised Learning) qanday vazifalarni hal qilishda qo'llaniladi?",
+  "options": [
+   "Matnlarni qo'lda tarjima qilish",
+   "Dastur kodidagi sintaktik xatolarni topish",
+   "Kompyuter drayverlarini avtomatik yangilash",
+   "Klasterlash va ma'lumotlardagi yashirin qonuniyatlarni topish"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-41-s6",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Informatika. Kompyuter qurilmalari",
+  "question": "Quyidagilardan qaysi biri axborotni kiritiş qurilmalari hisoblanadi?",
+  "options": [
+   "Klaviatura va siçqonça",
+   "Printer va plotter",
+   "Monitor va proyektor",
+   "Karnay (dinamik) va quloqçin"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-42-s6",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Axborot turlari",
+  "question": "Inson sezgi aʼzolari orqali qabul qilinadigan axborotning eng katta qismini (taxminan 80–90%) qaysi aʼzo orqali oladi?",
+  "options": [
+   "Eşitiş aʼzosi (quloq) orqali",
+   "Köriş aʼzosi (köz) orqali",
+   "Teri (teginiş) orqali",
+   "Taʼm biliş aʼzosi (til) orqali"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-43-s6",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Dasturiy taʼminot turlari",
+  "question": "Kompyuter apparat vositalari va foydalanuvçi örtasidagi muloqotni boşqaruvçi asosiy tizimli dastur nima?",
+  "options": [
+   "Brauzer (Google Chrome, Firefox)",
+   "Matn muharriri (Microsoft Word, Notepad)",
+   "Operatsion tizim (Windows, Linux)",
+   "Antivirus dasturi (Kaspersky)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-44-s6",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Informatika. MS PowerPoint",
+  "question": "MS PowerPoint dasturida tayyorlangan taqdimotni (slayd-şouni) boşidan namoyiş qiliş uçun qaysi klaviş bosiladi?",
+  "options": [
+   "Enter",
+   "F12",
+   "F1",
+   "F5"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-45-s6",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Internet. Brauzerlar",
+  "question": "Internetdagi veb-saytlarni köriş uçun möljallangan dasturlar qanday ataladi?",
+  "options": [
+   "Drayver (qurilmani boşqaruvçi dastur)",
+   "Brauzer (Chrome, Firefox, Edge)",
+   "Dasturlaş muhiti (IDLE, PyCharm)",
+   "Arxivator (WinRAR, 7-Zip)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-46-s6",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Qidiruv tizimlari",
+  "question": "Internetda axborot qidiriş xizmatini körsatuvçi eng ommabop global qidiruv tizimi qaysi?",
+  "options": [
+   "Wikipedia",
+   "Gmail",
+   "Google",
+   "YouTube"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-47-s6",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Informatika. Elektron poçta (Email)",
+  "question": "Elektron poçta manzilida foydalanuvçi nomi va poçta serveri domenini ajratib turuvçi maxsus belgi qaysi?",
+  "options": [
+   "$ (dollar belgisi)",
+   "& (ampersand belgisi)",
+   "# (panjara yoki xeş belgisi)",
+   "@ («at», kuçukça belgisi)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-48-s6",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Dasturlaş. Python satrlar (String)",
+  "question": "Python dasturida s = 'Informatika' bölsa, len(s) funksiyasi qanday natija qaytaradi?",
+  "options": [
+   "11",
+   "10",
+   "12",
+   "'I'"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-49-s6",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Dasturlaş. Python röyxat indekslari",
+  "question": "Python tilida mevalar = ['olma', 'anor', 'nok', 'shaftoli'] berilgan. mevalar[1] qaysi elementni bildiradi?",
+  "options": [
+   "'shaftoli'",
+   "'nok'",
+   "'anor'",
+   "'olma'"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-50-s6",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Veb-dasturlaş. CSS tuşunçasi",
+  "question": "HTML hujjatidagi elementlarning taşqi körinişi, rangi, şrifti va joylaşuvini bezaş uçun qaysi texnologiya xizmat qiladi?",
+  "options": [
+   "BIOS (bazaviy kiritiş-çiqariş tizimi)",
+   "SQL (strukturalangan sörövlar tili)",
+   "HTTP (gipermatn uzatiş protokoli)",
+   "CSS (kaskadli uslublar jadvali)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-51-s6",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Informatika. Sanoq tizimlari",
+  "question": "Önlik sanoq tizimidagi 13 soni ikkilik sanoq tizimida qanday yoziladi?",
+  "options": [
+   "1101",
+   "1011",
+   "1001",
+   "1110"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-52-s6",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Dasturlaş. Python funksiyalari (def)",
+  "question": "Python tilida foydalanuvçi funksiyasini eʼlon qiliş qaysi kalit söz bilan boşlanadi?",
+  "options": [
+   "void",
+   "def",
+   "fun",
+   "function"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-53-s6",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Tarmoq texnologiyalari. IP-manzil",
+  "question": "IPv4 protokolida IP-manzil neçta baytdan (yoki bitdan) iborat?",
+  "options": [
+   "2 bayt (16 bit)",
+   "16 bayt (128 bit)",
+   "8 bayt (64 bit)",
+   "4 bayt (32 bit)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-54-s6",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Maʼlumotlar bazasi. Jadval kalitlari",
+  "question": "Maʼlumotlar bazasi jadvalida har bir yozuvni (satrni) bir qiymatli, takrorlanmas tarzda identifikatsiya qiluvçi maydon nima deyiladi?",
+  "options": [
+   "Birlamçi kalit (Primary Key)",
+   "Saralaş filtri (Filter)",
+   "Taşqi kalit (Foreign Key)",
+   "Oddiy (unikal bölmagan) indeks"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-55-s6",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Kriptografiya. Asimmetrik şifrlaş",
+  "question": "Asimmetrik şifrlaş tizimida qanday kalitlar juftligidan foydalaniladi?",
+  "options": [
+   "Bitta umumiy maxfiy kalit (Secret key) va uning nusxasi",
+   "Oçiq kalit (Public key) va maxfiy kalit (Private key)",
+   "Foydalanuvçi logini (Login) va unga mos parol (Password)",
+   "Faqat raqamli sertifikat va unga tegişli seriya raqami"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-56-s6",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Dasturlaş. Python rekursiv funksiyasi",
+  "question": "Quyidagi rekursiv Python funksiyasining f(4) çaqiruvidagi natijasini toping. 1-qator: def f(n):; 2-qator: if n <= 1: return 1; 3-qator: return n * f(n - 1)",
+  "options": [
+   "12",
+   "16",
+   "24",
+   "4"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-57-s6",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Algoritmlar murakkabligi",
+  "question": "Tezkor saralaş (Quick Sort) va birlaştirib saralaş (Merge Sort) algoritmlarining örtaça vaqt murakkabligi qanday baholanadi?",
+  "options": [
+   "O(n log n)",
+   "O(log n)",
+   "O(n² log n)",
+   "O(n²)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-58-s6",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Tarmoq texnologiyalari. OSI modeli",
+  "question": "Xalqaro OSI tarmoq modelida maʼlumotlarni yönaltiriş (marşrutlaş va IP-adreslaş) qaysi poğonada amalga oşiriladi?",
+  "options": [
+   "Fizik poğona (Physical layer, 1-daraja)",
+   "Tarmoq poğonasi (Network layer, 3-daraja)",
+   "Amaliy poğona (Application layer, 7-daraja)",
+   "Transport poğonasi (Transport layer, 4-daraja)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-59-s6",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Dasturlaş. Obyektga yönaltirilgan dasturlaş (OOP)",
+  "question": "Mavjud klassning xususiyat va metodlarini yangi klassga özlaştiriş imkonini beruvçi OOP tamoyili nima deyiladi?",
+  "options": [
+   "Inkapsulyatsiya (Encapsulation)",
+   "Abstraksiya (Abstraction)",
+   "Vorislik, meros (Inheritance)",
+   "Polimorfizm (Polymorphism)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-inf-60-s6",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Zamonaviy axborot texnologiyalari",
+  "question": "Maʼlumotlar markazlaşmagan holda, kriptografik boğlangan bloklar zanjiridan iborat taqsimlangan reyestrda saqlanadigan texnologiya nima?",
+  "options": [
+   "Virtual xotira (Virtual memory)",
+   "VPN server",
+   "Peer-to-peer torrent tarmoği",
+   "Blokçeyn (Blockchain)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-1-s4",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Modda va jism",
+  "question": "Kimyoviy hodisa (reaksiya) fizika hodisasidan qanday asosiy xususiyati bilan farq qiladi?",
+  "options": [
+   "Yangi xossaga ega bo'lgan yangi modda hosil bo'lishi bilan",
+   "Moddaning faqat shakli o'zgarishi bilan",
+   "Agregat holati o'zgarishi bilan",
+   "Haroratning o'zgarmasligi bilan"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-2-s4",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Valentlik",
+  "question": "H₂O va CO₂ birikmalarida kislorodning valentligi nechaga teng?",
+  "options": [
+   "I",
+   "II (ikki valentli)",
+   "IV",
+   "VI"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-3-s4",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Molyar massa",
+  "question": "Sulfat kislotaning (H₂SO₄) nisbiy molekulyar massasini hisoblang (Ar: H=1, S=32, O=16):",
+  "options": [
+   "82 g/mol",
+   "100 g/mol",
+   "98 g/mol",
+   "96 g/mol"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-4-s4",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Davriy qonun",
+  "question": "Kimyoviy elementlar davriy qonunini 1869-yilda kashf etgan olim kim?",
+  "options": [
+   "D. Dalton",
+   "A. Avogadro",
+   "A. Lavuazye",
+   "D.I. Mendeleyev"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-5-s4",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Avogadro qonuni",
+  "question": "Normal sharoitda (n.sh.) 1 mol har qanday gaz qanday hajmni egallaydi?",
+  "options": [
+   "1 litr",
+   "22.4 litr",
+   "44.8 litr",
+   "11.2 litr"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-6-s4",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Kimyoviy bog'lanish",
+  "question": "Osh tuzi (NaCl) kristall panjarasida atomlar orasida qanday bog'lanish mavjud?",
+  "options": [
+   "Vodorod bog'lanish",
+   "Metall bog'lanish",
+   "Ionli bog'lanish",
+   "Kovalent qutbsiz"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-7-s4",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Elektrolitik dissotsilanish",
+  "question": "Suvli eritmada vodorod kationlarini (H⁺) hosil qilib dissotsilanuvchi murakkab moddalar nima deyiladi?",
+  "options": [
+   "Asoslar",
+   "Tuzlar",
+   "Oksidlar",
+   "Kislotalar"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-8-s4",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Muhit ko'rsatkichi (pH)",
+  "question": "Neytral suvli eritmada vodorod ko'rsatkichi (pH) nechaga teng?",
+  "options": [
+   "pH = 7",
+   "pH = 1",
+   "pH = 14",
+   "pH = 0"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-9-s4",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Oksidlanish-qaytarilish",
+  "question": "Kimyoviy reaksiyada elektron bergan zarracha qanday jarayonga uchraydi?",
+  "options": [
+   "Qaytariladi",
+   "Neytrallanadi",
+   "Oksidlanadi (o'zi esa qaytaruvchi bo'ladi)",
+   "Cho'kmaga tushadi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-10-s4",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Alkanlar",
+  "question": "To'yingan uglevodorodlar (alkanlar) gomologik qatorining umumiy formulasi qaysi?",
+  "options": [
+   "C_n H_2n",
+   "C_n H_(2n-2)",
+   "C_n H_(2n-6)",
+   "C_n H_(2n+2)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-11-s4",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Tuzilish nazariyasi",
+  "question": "Organik moddalar kimyoviy tuzilish nazariyasini yaratgan rus olimi kim?",
+  "options": [
+   "A.M. Butlerov",
+   "N.N. Zinin",
+   "F. Völer",
+   "V.V. Markovnikov"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-12-s4",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Alkenlar",
+  "question": "Etilen (C₂H₄) molekulasidagi uglerod atomlari orasida qanday bog' mavjud?",
+  "options": [
+   "Faqat oddiy bog'",
+   "Bitta qo'shbog' (bitta σ va bitta π bog')",
+   "Vodorod bog'",
+   "Uchbog'"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-13-s4",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Aromatik uglevodorodlar",
+  "question": "Benzol molekulasi (C₆H₆) formulasini halqa ko'rinishida taklif etgan olim kim?",
+  "options": [
+   "G. Kolbe",
+   "M. Bertlo",
+   "A. Zaytsev",
+   "A. Kekule"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-14-s4",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Spirtlar",
+  "question": "Tibbiyotda va sanoatda keng qo'llaniladigan bir atomli to'yingan spirt — etil spirtining formulasi qaysi?",
+  "options": [
+   "C₂H₅OH",
+   "C₃H₇OH",
+   "C₂H₄(OH)₂",
+   "CH₃OH"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-15-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Karbon kislotalar",
+  "question": "Sirka kislotasining (etan kislota) formulasi to'g'ri ko'rsatilgan qatorni toping:",
+  "options": [
+   "C₃H₇COOH",
+   "CH₃COOH",
+   "HCOOH",
+   "C₂H₅COOH"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-16-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Murakkab efirlar va yog'lar",
+  "question": "Yog'lar (triglitseridlar) qanday moddalarning o'zaro ta'sirlashuvidan hosil bo'ladi?",
+  "options": [
+   "Benzol va azot kislotadan",
+   "Etanol va sirka kislotadan",
+   "Glitserin va yuqori yog' kislotalaridan",
+   "Glyukoza va aminokislotadan"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-17-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Uglevodlar",
+  "question": "Fotosintez natijasida yashil o'simliklarda hosil bo'ladigan eng muhim monosaxarid qaysi?",
+  "options": [
+   "Glyukoza (C₆H₁₂O₆)",
+   "Saxaroza",
+   "Selluloza",
+   "Kraxmal"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-18-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Aminokislotalar va oqsillar",
+  "question": "Oqsil molekulasida aminokislota qoldiqlari o'zaro qanday bog' orqali birlashadi?",
+  "options": [
+   "Glikozid bog'",
+   "Peptid bog' (-CO-NH-)",
+   "Murakkab efir bog'i",
+   "Metall bog'"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-19-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Polimerlar",
+  "question": "Polietilen qaysi monomerning polimerlanish reaksiyasidan olinadi?",
+  "options": [
+   "Propilen",
+   "Metan",
+   "Etilen (CH₂=CH₂)",
+   "Atsetilen"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-20-s4",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Kimyoviy muvozanat",
+  "question": "Tizimga tashqaridan ta'sir etilganda muvozanat shu ta'sirni kamaytiradigan tomonga siljiydi. Bu qaysi prinsip?",
+  "options": [
+   "Gess qonuni",
+   "Vant-Goff qoidasi",
+   "Avogadro qonuni",
+   "Le Shatelye prinsipi"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-21-s5",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Sof modda va aralashmalar",
+  "question": "Quyidagi moddalardan qaysi biri toza (yakka) kimyoviy birikmaga misol bo'ladi?",
+  "options": [
+   "Distillangan suv (H₂O)",
+   "Dengiz suvi",
+   "Havo",
+   "Tuproq"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-22-s5",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Atom tuzilishi",
+  "question": "Atom yadrosi qanday elementar zarrachalardan tashkil topgan?",
+  "options": [
+   "Protonlar va elektronlar",
+   "Protonlar va neytronlar",
+   "Faqat pozitronlar",
+   "Faqat elektronlar"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-23-s5",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Valentlik",
+  "question": "Suv molekulasida (H₂O) kislorod atomining valentligi nechaga teng?",
+  "options": [
+   "III (uch)",
+   "I (bir)",
+   "II (ikki)",
+   "IV (to'rt)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-24-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Davriy qonun",
+  "question": "Mendeleyev davriy sistemasida elementning tartib raqami uning qanday asosiy xususiyatiga teng?",
+  "options": [
+   "Elementning zichligiga",
+   "Atomning nisbiy atom massasiga",
+   "Neytronlar soniga",
+   "Atom yadrosidagi protonlar soniga (yadro zaryadiga)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-25-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Kislotalar",
+  "question": "Sulfat kislotasining kimyoviy formulasi to'g'ri ko'rsatilgan qatorni toping:",
+  "options": [
+   "HCl",
+   "H₂SO₄",
+   "HNO₃",
+   "H₃PO₄"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-26-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Lakmus indikatori",
+  "question": "Kislotali muhitda ko'k lakmus qog'ozi qanday rangga kiradi?",
+  "options": [
+   "Sariq rangga",
+   "Binafsha rangga",
+   "Qizil rangga",
+   "Ko'k rangga"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-27-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Oksidlar",
+  "question": "Elementning kislorod bilan hosil qilgan binar birikmasi nima deb ataladi?",
+  "options": [
+   "Tuz",
+   "Kislota",
+   "Asos",
+   "Oksid"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-28-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Kimyoviy bog'lanish turlari",
+  "question": "Elektrmanfiyligi bir xil yoki deyarli teng bo'lgan nometall atomlari orasida (masalan, O₂, N₂) qanday bog'lanish hosil bo'ladi?",
+  "options": [
+   "Qutbsiz kovalent bog'lanish",
+   "Metall bog'lanish",
+   "Qutbli kovalent bog'lanish",
+   "Ionli bog'lanish"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-29-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Modda miqdori (Mol)",
+  "question": "1 mol har qanday moddada nechta molekula yoki atom bo'ladi (Avogadro doimiysi)?",
+  "options": [
+   "22.4 * 10²³ ta",
+   "1.66 * 10⁻²⁴ ta",
+   "6.02 * 10²³ ta",
+   "3.14 * 10²³ ta"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-30-s5",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Gazlarning molyar hajmi",
+  "question": "Normal sharoitda (n.sh.) 1 mol ixtiyoriy gaz qancha hajm egallaydi?",
+  "options": [
+   "44.8 litr",
+   "1.0 litr",
+   "11.2 litr",
+   "22.4 litr"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-31-s5",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Elektrolitik dissotsilanish",
+  "question": "Suvda eriganda yoki suyuqlantirilganda musbat kationlar va manfiy anionlarga ajraluvchi moddalar qanday ataladi?",
+  "options": [
+   "Elektrolitlar",
+   "Noelektrolitlar",
+   "Ingibitorlar",
+   "Katalizatorlar"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-32-s5",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Oksidlanish-qaytarilish reaksiyalari",
+  "question": "Oksidlanish-qaytarilish reaksiyasida elektron qabul qilib olgan element qanday nomlanadi va uning oksidlanish darajasi qanday o'zgaradi?",
+  "options": [
+   "Indikator; o'zgarmaydi",
+   "Oksidlovchi; oksidlanish darajasi kamayadi",
+   "Qaytaruvchi; oksidlanish darajasi ortadi",
+   "Katalizator; o'zgarmaydi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-33-s5",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Metallarning faollik qatori",
+  "question": "Metallarning elektrokimyoviy faollik qatorida vodoroddan chapda joylashgan metallar kislotalardan nimani siqib chiqaradi?",
+  "options": [
+   "Xlor gazini",
+   "Kislorod gazini",
+   "Suvni",
+   "Vodorod gazini (H₂)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-34-s5",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Alkanlar",
+  "question": "To'yingan uglevodorodlar (alkanlar)ning umumiy formulasi qaysi?",
+  "options": [
+   "C_n H_(2n+2)",
+   "C_n H_(2n-6)",
+   "C_n H_(2n)",
+   "C_n H_(2n-2)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-35-s5",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Alkenlar",
+  "question": "Molekulasida bitta qo'shbog' bo'lgan to'yinmagan uglevodorod (masalan, etilen C₂H₄) qaysi sinfga mansub?",
+  "options": [
+   "Alkadienlar",
+   "Alkenlar",
+   "Alkinlar",
+   "Arenlar"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-36-s5",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Kimyo. Eritmalar konsentratsiyasi",
+  "question": "180 g suvda 20 g osh tuzi (NaCl) eritilganda hosil bo'lgan eritmaning foiz konsentratsiyasini (w%) hisoblang:",
+  "options": [
+   "20%",
+   "9%",
+   "10%",
+   "11.1%"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-38-s5",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Organik kimyo. Murakkab efirlar va gidroliz",
+  "question": "Karbon kislota va spirt o'rtasidagi eterifikatsiya reaksiyasi natijasida qanday birikmalar sinfi hosil bo'ladi?",
+  "options": [
+   "Aminlar",
+   "Murakkab efirlar",
+   "Aldegidlar",
+   "Oddiy efirlar"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-39-s5",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Tuzlar gidrolizi va muhit",
+  "question": "Kuchsiz asos va kuchli kislotadan hosil bo'lgan tuz (masalan, NH₄Cl) suvda eriganda qanday muhit hosil qiladi?",
+  "options": [
+   "Ishqoriy muhit (pH > 7)",
+   "Neytral muhit (pH = 7)",
+   "Kislotali muhit (pH < 7)",
+   "Kuchsiz ishqoriy muhit"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-40-s5",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Polimerlar. Yuqori molekulyar birikmalar",
+  "question": "Monomer molekulalarining qo'shilishi natijasida kichik molekulali moddalar (suv va h.k.) ajralib chiqishi bilan boradigan polimerlanish nima deyiladi?",
+  "options": [
+   "Izomerlanish",
+   "Polimerlanish",
+   "Katalitik kreking",
+   "Polikondensatlanish"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-41-s6",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Kislorodning fizik xossalari",
+  "question": "Kislorod gazi qanday rang va hidga ega?",
+  "options": [
+   "Rangsiz va hidsiz gaz",
+   "Sariq rangli, ötkir hidli",
+   "Kök rangli, şirin hidli",
+   "Qönğir rangli, hidli"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-42-s6",
+  "subject": "Kimyo",
+  "grade": 7,
+  "topic": "Kimyo. Suvning tarkibi",
+  "question": "Suv molekulasi (H₂O) qaysi elementlarning atomlaridan taşkil topgan?",
+  "options": [
+   "Faqat vodorod atomlaridan",
+   "2 ta vodorod va 1 ta kislorod atomidan",
+   "Azot va kisloroddan",
+   "1 ta vodorod va 2 ta kislorod atomidan"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-43-s6",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Asoslar",
+  "question": "Öyuvçi natriy (kaustik soda) deb ataluvçi asosning kimyoviy formulasi qaysi?",
+  "options": [
+   "NaCl",
+   "Ca(OH)₂",
+   "NaOH",
+   "KOH"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-44-s6",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Tuzlar nomenklaturasi",
+  "question": "Oş tuzi deb ataladigan kimyoviy moddaning ilmiy nomi va formulasi qaysi?",
+  "options": [
+   "Magniy nitrat (Mg(NO₃)₂)",
+   "Kalsiy karbonat (CaCO₃)",
+   "Kaliy sulfat (K₂SO₄)",
+   "Natriy xlorid (NaCl)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-45-s6",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Fenolftalein indikatori",
+  "question": "Işqoriy (asosli) eritmaga fenolftalein tomizilganda eritma qanday rangga kiradi?",
+  "options": [
+   "Rangsiz bölib qoladi",
+   "Malina rangiga",
+   "Kök rangga",
+   "Sariq rangga"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-46-s6",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo. Metallar xossasi",
+  "question": "Oddiy xona haroratida suyuq holatda böladigan yagona metall qaysi?",
+  "options": [
+   "Temir (Fe)",
+   "Qörğoşin (Pb)",
+   "Simob (Hg)",
+   "Mis (Cu)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-47-s6",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Allotropiya",
+  "question": "Uglerod elementining ikkita eng maşhur allotropik şakl özgarişi qaysilar?",
+  "options": [
+   "Temir va pölat",
+   "Oq fosfor va qizil fosfor",
+   "Kislorod va ozon",
+   "Olmos va grafit"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-48-s6",
+  "subject": "Kimyo",
+  "grade": 8,
+  "topic": "Kimyo",
+  "question": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turdagi kimyoviy reaksiyaga misol böladi?",
+  "options": [
+   "Örin oliş reaksiyasi",
+   "Almaşiniş reaksiyasi",
+   "Birikiş reaksiyasi",
+   "Parçalaniş reaksiyasi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-49-s6",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo",
+  "question": "Davriy jadvalning VIIA guruhida joylaşgan elementlar (F, Cl, Br, I) umumiy qanday nomlanadi?",
+  "options": [
+   "Xalkogenlar",
+   "Işqoriy metallar",
+   "Galogenlar",
+   "Inert gazlar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-50-s6",
+  "subject": "Kimyo",
+  "grade": 9,
+  "topic": "Kimyo. Ammiak sintezi",
+  "question": "Ammiak (NH₃) sanoat miqyosida qaysi oddiy moddalarning bevosita birikişidan olinadi?",
+  "options": [
+   "Ammoniy xlorid va ohak",
+   "Havo va suv",
+   "Azot va kislorod",
+   "Azot va vodorod"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-51-s6",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Alkinlar",
+  "question": "Tarkibida bitta uçboğ (-C≡C-) tutgan töyinmagan uglevodorodlarning eng oddiy vakili atsetilenning formulasi qaysi?",
+  "options": [
+   "C₂H₂",
+   "C₂H₆",
+   "CH₄",
+   "C₂H₄"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-52-s6",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Aromatik uglevodorodlar (Benzol)",
+  "question": "Benzol molekulasining kimyoviy formulasi va undagi gibridlaniş turi qanday?",
+  "options": [
+   "C₆H₁₀; gibridlanmagan",
+   "C₆H₆; sp² gibridlangan",
+   "C₆H₁₂; sp³ gibridlangan",
+   "C₆H₁₄; sp gibridlangan"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-53-s6",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Bir atomli spirtlar",
+  "question": "Bir atomli töyingan spirtlarning umumiy formulasi qaysi?",
+  "options": [
+   "CₙH₂ₙ₊₁COOH",
+   "CₙH₂ₙ",
+   "CₙH₂ₙ₊₂",
+   "CₙH₂ₙ₊₁OH"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-54-s6",
+  "subject": "Kimyo",
+  "grade": 10,
+  "topic": "Organik kimyo. Karbon kislotalar",
+  "question": "Sirka kislotasi (etan kislota) tarkibidagi funksional guruh qanday ataladi?",
+  "options": [
+   "Karboksil guruhi (-COOH)",
+   "Aminoguruh (-NH₂)",
+   "Karbonil guruhi (>C=O)",
+   "Gidroksil guruhi (-OH)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-55-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyo. Molyar massa hisoblaş",
+  "question": "Glyukozaning (C₆H₁₂O₆) molyar massasini (M, g/mol) hisoblang (Ar: C=12, H=1, O=16):",
+  "options": [
+   "174 g/mol",
+   "180 g/mol",
+   "192 g/mol",
+   "96 g/mol"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-56-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Kimyoviy kinetika. Vant-Goff qoidasi",
+  "question": "Harorat koeffitsiyenti γ = 2 bölgan reaksiyaning harorati 20°C dan 50°C gaça (ΔT = 30°C) kötarilganda reaksiya tezligi neça marta ortadi?",
+  "options": [
+   "16 marta",
+   "6 marta",
+   "8 marta",
+   "3 marta"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-57-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Analitik kimyo. Eritmalar pH körsatkiçi",
+  "question": "Vodorod ionlari konsentratsiyasi [H⁺] = 10⁻⁴ mol/l bölgan eritmaning pH qiymati neçaga teng va u qanday muhitni körsatadi?",
+  "options": [
+   "pH = 4; kislotali muhit",
+   "pH = 14; öta işqoriy",
+   "pH = 7; neytral muhit",
+   "pH = 10; işqoriy muhit"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-58-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Organik kimyo. Aminokislotalarning amfoterligi",
+  "question": "Aminokislotalar nima sababdan amfoter (ham kislota, ham asos xossasiga ega) xususiyat körsatadi?",
+  "options": [
+   "Ular polimer bölgani uçun",
+   "-COOH va -NH₂ guruhlari bölgani uçun",
+   "Tarkibida metall atomi bölganligi uçun",
+   "Suvda yaxşi eriganligi uçun"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-59-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Elektrokimyo. Metallar korroziyasi",
+  "question": "Temir buyumlarni korroziyadan (zanglaşdan) himoya qiliş uçun uni özidan faolroq metall (masalan, rux) bilan qoplaş qanday himoya usuli deyiladi?",
+  "options": [
+   "Termik işlov (toblaş)",
+   "Katodli qoplama (qalaylaş)",
+   "Anodli qoplama (ruxlaş)",
+   "Legirlaş (qotişma hosil qiliş)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-kim-60-s6",
+  "subject": "Kimyo",
+  "grade": 11,
+  "topic": "Biokimyo. Uglevodlar (Kraxmal va Sellyuloza)",
+  "question": "Kraxmalga yod (I₂) eritmasi taʼsir ettirilganda qanday xarakterli sifat reaksiyasi kuzatiladi?",
+  "options": [
+   "Oq çökma hosil böladi",
+   "Qizil çökma tuşadi",
+   "Gaz ajralib çiqadi",
+   "Töq kök rang hosil böladi"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-1-s4",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Matematika. Bo'linish alomatlari",
+  "question": "Son 3 ga qoldiqsiz bo'linishi uchun uning qanday xususiyati bo'lishi kerak?",
+  "options": [
+   "Raqamlar yig'indisi 3 ga bo'linishi kerak",
+   "Oxirgi ikki raqami 3 ga bo'linishi kerak",
+   "Juft son bo'lishi kerak",
+   "Oxirgi raqami 3 bo'lishi kerak"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-2-s4",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Matematika. EKUB va EKUK",
+  "question": "24 va 36 sonlarining Eng Katta Umumiy Bo'luvchisini (EKUB) toping:",
+  "options": [
+   "72",
+   "12",
+   "6",
+   "24"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-3-s4",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Nisbat va proporsiya",
+  "question": "Proporsiyaning noma'lum hadini toping: x : 15 = 4 : 5",
+  "options": [
+   "20",
+   "10",
+   "12",
+   "16"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-4-s4",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Manfiy sonlar amallari",
+  "question": "Hisoblang: -15 - (-23) + (-8) = ?",
+  "options": [
+   "-30",
+   "-46",
+   "16",
+   "0"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-5-s4",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Algebra. Qisqa ko'paytirish formulalari",
+  "question": "Ikkita son yig'indisining kvadrati formulasini aniqlang: (a + b)² = ?",
+  "options": [
+   "a² + ab + b²",
+   "a² + 2ab + b²",
+   "a² + b²",
+   "a² - 2ab + b²"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-6-s4",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Geometriya. Uchburchak burchaklari",
+  "question": "Har qanday uchburchakning ichki burchaklari yig'indisi nechaga teng?",
+  "options": [
+   "360°",
+   "90°",
+   "180°",
+   "270°"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-7-s4",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Algebra. Kvadrat tenglama va Viyet teoremasi",
+  "question": "x² - 7x + 12 = 0 tenglamaning ildizlari yig'indisi va ko'paytmasini toping:",
+  "options": [
+   "x₁ + x₂ = 12, x₁ · x₂ = 7",
+   "x₁ + x₂ = -7, x₁ · x₂ = -12",
+   "x₁ + x₂ = -7, x₁ · x₂ = 12",
+   "x₁ + x₂ = 7, x₁ · x₂ = 12"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-8-s4",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Geometriya. Pifagor teoremasi",
+  "question": "To'g'ri burchakli uchburchakning katetlari 6 sm va 8 sm. Gipotenuzasi uzunligini toping:",
+  "options": [
+   "10 sm",
+   "14 sm",
+   "12 sm",
+   "9 sm"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-9-s4",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Algebra. Arifmetik progressiya",
+  "question": "Arifmetik progressiyada a₁ = 3, d = 4 bo'lsa, uning 10-hadi (a₁₀) nechaga teng?",
+  "options": [
+   "36",
+   "43",
+   "39",
+   "40"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-10-s4",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Algebra. Geometrik progressiya",
+  "question": "Geometrik progressiyada b₁ = 2, q = 3 bo'lsa, dastlabki 4 ta hadining yig'indisi (S₄) nechaga teng?",
+  "options": [
+   "54",
+   "81",
+   "78",
+   "80"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-11-s4",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Algebra. Trigonometrik ayniyatlar",
+  "question": "Asosiy trigonometrik ayniyat to'g'ri berilgan qatorni aniqlang:",
+  "options": [
+   "sin²α + cos²α = 1",
+   "sin²α - cos²α = 1",
+   "tgα · ctgα = 0",
+   "sinα + cosα = 1"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-12-s4",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Geometriya. Stereometriya aksiomalari",
+  "question": "Fazoda bir to'g'ri chiziqda yotmagan uchta nuqta orqali nechta tekislik o'tkazish mumkin?",
+  "options": [
+   "Ikkita tekislik",
+   "Faqat bitta tekislik",
+   "Uchta tekislik",
+   "Cheksiz ko'p tekislik"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-13-s4",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Algebra. Ko'rsatkichli tenglamalar",
+  "question": "Tenglamani yeching: 2^(x+3) = 64. x ning qiymati nechaga teng?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "3"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-14-s4",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Algebra. Logarifm xossalari",
+  "question": "Hisoblang: log₂ 32 - log₃ 27 = ?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "5"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-15-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Algebra. Hosila tushunchasi",
+  "question": "f(x) = 3x⁴ - 5x² + 7 funksiyaning hosilasini toping:",
+  "options": [
+   "f'(x) = 12x⁴ - 5x",
+   "f'(x) = 12x³ - 10x",
+   "f'(x) = 7x³ - 10x",
+   "f'(x) = 12x³ - 10x + 7"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-16-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Algebra. Boshlang'ich funksiya va integral",
+  "question": "f(x) = 3x² funksiyaning boshlang'ich funksiyalari to'plami qaysi?",
+  "options": [
+   "F(x) = 6x + C",
+   "F(x) = 3x³ + C",
+   "F(x) = x³ + C",
+   "F(x) = x² + C"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-17-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Geometriya. Silindr hajmi",
+  "question": "Asosining radiusi R = 3 sm, balandligi H = 5 sm bo'lgan silindr hajmini toping:",
+  "options": [
+   "45π sm³",
+   "15π sm³",
+   "90π sm³",
+   "30π sm³"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-18-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Geometriya. Konus hajmi",
+  "question": "Asosining yuzi S = 18 sm², balandligi H = 7 sm bo'lgan konusning hajmini toping:",
+  "options": [
+   "63 sm³",
+   "42 sm³",
+   "36 sm³",
+   "126 sm³"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-19-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Algebra. Ehtimollar nazariyasi",
+  "question": "O'yin suyagi (kubik) bir marta tashlanganda juft son tushish ehtimolligini toping:",
+  "options": [
+   "1/6",
+   "2/3",
+   "1/2 (yoki 0.5)",
+   "1/3"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-20-s4",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Geometriya. Shar hajmi va yuzasi",
+  "question": "Radiusi R bo'lgan sharning to'la sirtining yuzasi qaysi formula orqali hisoblanadi?",
+  "options": [
+   "S = 2πR²",
+   "S = (4/3)πR³",
+   "S = πR²",
+   "S = 4πR²"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-21-s5",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Matematika. Oddiy kasrlar",
+  "question": "Surati maxrajidan kichik bo'lgan kasr qanday kasr deb ataladi?",
+  "options": [
+   "To'g'ri kasr",
+   "Noto'g'ri kasr",
+   "Aralash kasr",
+   "O'nli kasr"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-22-s5",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Geometriya. Burchaklar",
+  "question": "90 gradusdan kichik bo'lgan burchak qanday burchak deb ataladi?",
+  "options": [
+   "To'g'ri burchak",
+   "O'tkir burchak",
+   "O'tmas burchak",
+   "Yoyiq burchak"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-23-s5",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Manfiy sonlar ustida amallar",
+  "question": "Hisoblang: -15 + (-27) = ?",
+  "options": [
+   "42",
+   "12",
+   "-42",
+   "-12"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-24-s5",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Foizlar",
+  "question": "200 sonining 25 foizi (choragi) nechaga teng?",
+  "options": [
+   "25",
+   "75",
+   "100",
+   "50"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-25-s5",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Geometriya. Uchburchak ichki burchaklari",
+  "question": "Ixtiyoriy uchburchakning ichki burchaklari yig'indisi necha gradusga teng?",
+  "options": [
+   "360°",
+   "180°",
+   "90°",
+   "270°"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-26-s5",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Algebra. Birhadlar",
+  "question": "Birhadning koeffitsiyentini toping: -7x²y³",
+  "options": [
+   "7",
+   "5",
+   "-7",
+   "-1"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-27-s5",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Geometriya. Vertikal burchaklar",
+  "question": "Vertikal burchaklar haqidagi qaysi tasdiq to'g'ri?",
+  "options": [
+   "Vertikal burchaklar doimo o'tkir bo'ladi",
+   "Vertikal burchaklar yig'indisi doimo 180° ga teng",
+   "Biri ikkinchisidan doimo 90° ga katta",
+   "Vertikal burchaklar o'zaro teng"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-28-s5",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Algebra. Qisqa ko'paytirish formulalari",
+  "question": "(a - b)² ifodaning yoyilmasi to'g'ri ko'rsatilgan qatorni toping:",
+  "options": [
+   "a² - 2ab + b²",
+   "a² - b²",
+   "a² - ab + b²",
+   "a² + 2ab + b²"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-29-s5",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Geometriya. Pifagor teoremasi",
+  "question": "To'g'ri burchakli uchburchakning katetlari 6 sm va 8 sm bo'lsa, uning gipotenuzasi uzunligini toping:",
+  "options": [
+   "14 sm",
+   "12 sm",
+   "10 sm",
+   "9 sm"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-30-s5",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Proporsiya",
+  "question": "Proporsiyaning noma'lum hadini toping: x / 12 = 5 / 4",
+  "options": [
+   "16",
+   "20",
+   "10",
+   "15"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-31-s5",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Algebra. Kvadrat tenglama diskriminanti",
+  "question": "ax² + bx + c = 0 kvadrat tenglama diskriminanti D < 0 bo'lsa, tenglama nechta haqiqiy ildizga ega?",
+  "options": [
+   "Haqiqiy ildizga ega emas",
+   "Cheksiz ko'p ildizga ega",
+   "Bitta karrali ildizga ega",
+   "Ikkita turli haqiqiy ildizga ega"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-32-s5",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Algebra. Viyet teoremasi",
+  "question": "x² - 9x + 20 = 0 keltirilgan kvadrat tenglamaning ildizlari yig'indisi va ko'paytmasi nimaga teng?",
+  "options": [
+   "x₁ + x₂ = -9, x₁ * x₂ = 20",
+   "x₁ + x₂ = 9, x₁ * x₂ = 20",
+   "x₁ + x₂ = -20, x₁ * x₂ = -9",
+   "x₁ + x₂ = 20, x₁ * x₂ = 9"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-33-s5",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Geometriya. Trapetsiya o'rta chizig'i",
+  "question": "Asoslari 7 sm va 13 sm bo'lgan trapetsiyaning o'rta chizig'i uzunligini toping:",
+  "options": [
+   "9 sm",
+   "12 sm",
+   "11 sm",
+   "10 sm"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-34-s5",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Algebra. Arifmetik progressiya",
+  "question": "Birinchi hadi a₁ = 3, ayirmasi d = 4 bo'lgan arifmetik progressiyaning 10-hadini toping:",
+  "options": [
+   "39",
+   "43",
+   "36",
+   "40"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-35-s5",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Geometriya. Aylanaga o'tkazilgan urinma",
+  "question": "Aylana radiusi va urinish nuqtasiga o'tkazilgan urinma orasidagi burchak necha gradus?",
+  "options": [
+   "60°",
+   "90° (to'g'ri burchak)",
+   "45°",
+   "180°"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-37-s5",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Trigonometriya. Asosiy ayniyat",
+  "question": "Agar sin α = 3/5 va α burchak I chorakka tegishli bo'lsa, cos α ning qiymatini toping:",
+  "options": [
+   "4/5",
+   "5/4",
+   "3/4",
+   "-4/5"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-38-s5",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Algebra. Ko'rsatkichli tenglama",
+  "question": "Tenglamani yeching: 4^(x+1) = 64",
+  "options": [
+   "x = 3",
+   "x = 2",
+   "x = 4",
+   "x = 1"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-39-s5",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Matematik analiz. Hosila",
+  "question": "f(x) = 3x³ - 5x² + 4x - 7 funksiyaning hosilasi f'(x) ni toping:",
+  "options": [
+   "9x² - 10x - 7",
+   "6x² - 5x + 4",
+   "9x² - 10x + 4",
+   "3x² - 10x + 4"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-40-s5",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Stereometriya. Silindr hajmi",
+  "question": "Asosining radiusi R = 3 sm, balandligi H = 5 sm bo'lgan silindrning hajmini toping (V = πR²H):",
+  "options": [
+   "15π sm³",
+   "90π sm³",
+   "30π sm³",
+   "45π sm³"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-41-s6",
+  "subject": "Matematika",
+  "grade": 5,
+  "topic": "Matematika. Töğri törtburçak yuzi",
+  "question": "Eni a = 7 sm, böyi b = 9 sm bölgan töğri törtburçakning yuzini toping:",
+  "options": [
+   "63 sm²",
+   "56 sm²",
+   "81 sm²",
+   "32 sm²"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-42-s6",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Sonning moduli",
+  "question": "|-17| ning qiymatini toping:",
+  "options": [
+   "1",
+   "17",
+   "-17",
+   "0"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-43-s6",
+  "subject": "Matematika",
+  "grade": 6,
+  "topic": "Matematika. Koordinata töğri çiziği",
+  "question": "Koordinata töğri çiziğida sanoq boşi nuqtasining koordinatasi neçaga teng?",
+  "options": [
+   "10",
+   "-1",
+   "0",
+   "1"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-44-s6",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Geometriya. Teng yonli uçburçak",
+  "question": "Teng yonli uçburçakning asosi burçaklari haqidagi qaysi tasdiq töğri?",
+  "options": [
+   "Uçala burçagi 60° ga teng böladi",
+   "Asosidagi burçaklar yiğindisi 90° ga teng",
+   "Asosidagi burçaklari doimo töğri burçak böladi",
+   "Asosidagi burçaklari özaro teng"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-45-s6",
+  "subject": "Matematika",
+  "grade": 7,
+  "topic": "Algebra. Birhadlar köpaytmasi",
+  "question": "Köpaytiring: (3x²y) * (4xy³)",
+  "options": [
+   "12x²y³",
+   "12x³y⁴",
+   "7x³y⁴",
+   "12x⁴y³"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-46-s6",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Geometriya. Parallelogramm xossasi",
+  "question": "Parallelogrammning qarama-qarşi tomonlari va burçaklari haqidagi töğri xossa qaysi?",
+  "options": [
+   "Diagonallari teng va kesişiş nuqtasida töğri burçak hosil qiladi",
+   "Qöşni tomonlari teng va qarama-qarşi burçaklari yiğindisi 180°",
+   "Qarama-qarşi tomonlari teng va qarama-qarşi burçaklari ham teng",
+   "Barça burçaklari töğri va diagonallari burçak bissektrisalari"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-47-s6",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Algebra. Kvadrat ildiz",
+  "question": "Hisoblang: √144 = ?",
+  "options": [
+   "14",
+   "11",
+   "16",
+   "12"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-48-s6",
+  "subject": "Matematika",
+  "grade": 8,
+  "topic": "Geometriya. Romb yuzi",
+  "question": "Diagonallari d₁ = 8 sm va d₂ = 10 sm bölgan rombning yuzini toping:",
+  "options": [
+   "40 sm²",
+   "20 sm²",
+   "36 sm²",
+   "80 sm²"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-49-s6",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Algebra. Tengsizliklar tizimi",
+  "question": "Tengsizliklar tizimini yeçing: { 2x + 4 > 0; x - 5 < 0 }",
+  "options": [
+   "-5 < x < 2",
+   "x < -2; x > 5",
+   "-2 < x < 5",
+   "-2 < x ≤ 5"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-50-s6",
+  "subject": "Matematika",
+  "grade": 9,
+  "topic": "Geometriya. Uçburçak yuzi (Geron formulasi)",
+  "question": "Tomonlari 5 sm, 6 sm va 7 sm bölgan uçburçakning yarim perimetri (p) neçaga teng?",
+  "options": [
+   "18 sm",
+   "8 sm",
+   "12 sm",
+   "9 sm"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-51-s6",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Logarifmlar. Asosiy xossasi",
+  "question": "Hisoblang: log₂ 32 = ?",
+  "options": [
+   "5",
+   "4",
+   "16",
+   "6"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-52-s6",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Trigonometriya. Qöşiş formulalari",
+  "question": "sin(α + β) ifodaning yoyilmasi qaysi?",
+  "options": [
+   "cos α cos β - sin α sin β",
+   "sin α cos β + cos α sin β",
+   "cos α cos β + sin α sin β",
+   "sin α cos β - cos α sin β"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-53-s6",
+  "subject": "Matematika",
+  "grade": 10,
+  "topic": "Stereometriya. Töğri törtburçakli parallelepiped",
+  "question": "Ölçamlari 3 sm, 4 sm va 5 sm bölgan töğri törtburçakli parallelepipedning hajmini toping:",
+  "options": [
+   "47 sm³",
+   "120 sm³",
+   "94 sm³",
+   "60 sm³"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-54-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Kombinatorika. Örinlaştirişlar",
+  "question": "4 ta elementdan 2 tadan örinlaştirişlar soni A₄² neçaga teng?",
+  "options": [
+   "12",
+   "8",
+   "24",
+   "6"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-55-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Ehtimollar nazariyasi",
+  "question": "Öyin soqqasi bir marta taşlanganda juft son (2, 4, 6) tuşişi ehtimolligi qança?",
+  "options": [
+   "1/3",
+   "1/2",
+   "1/6",
+   "2/3"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-56-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Matematik analiz. Aniq integral",
+  "question": "Integrallang: ∫₀² (3x²) dx = ?",
+  "options": [
+   "12",
+   "6",
+   "8",
+   "4"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-57-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Matematik analiz. Funksiyaning kritik nuqtasi",
+  "question": "f(x) = x³ - 3x funksiyaning hosilasi nolga teng böladigan ekstremum nuqtalarini toping:",
+  "options": [
+   "x = ±1",
+   "x = 0",
+   "x = ±3",
+   "x = ±√3"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-58-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Stereometriya. Konus hajmi",
+  "question": "Asosining radiusi R = 6 sm, balandligi H = 8 sm bölgan konusning yasovçisi (L) va hajmi (V) qançaga teng?",
+  "options": [
+   "L = 12 sm; V = 192π sm³",
+   "L = 10 sm; V = 96π sm³",
+   "L = 10 sm; V = 48π sm³",
+   "L = 14 sm; V = 288π sm³"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-59-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Algebra. Logarifmik tenglama",
+  "question": "Tenglamani yeçing: log₃(x² - 7) = 2",
+  "options": [
+   "x = 4",
+   "x = ±3",
+   "x = ±4",
+   "x = 16"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-mat-60-s6",
+  "subject": "Matematika",
+  "grade": 11,
+  "topic": "Vektorlar. Vektorlarning skalyar köpaytmasi",
+  "question": "a(3; 4) va b(4; -3) vektorlarining skalyar köpaytmasini va ular orasidagi burçakni aniqlang:",
+  "options": [
+   "Skalyar köpaytma 24 ga teng, burçak 0° (yönalişdoş)",
+   "Skalyar köpaytma 25 ga teng, burçak 45° (ötkir burçak)",
+   "Skalyar köpaytma -1 ga teng, burçak 180° (qarama-qarşi)",
+   "Skalyar köpaytma 0 ga teng, burçak 90° (perpendikulyar)"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-1-s4",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Ona tili. Fonetika",
+  "question": "O'zbek adabiy tilida nechta unli va nechta undosh fonema mavjud?",
+  "options": [
+   "6 ta unli, 24 ta undosh",
+   "10 ta unli, 23 ta undosh",
+   "6 ta unli, 23 ta undosh",
+   "8 ta unli, 24 ta undosh"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-2-s4",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Adabiyot. Alisher Navoiy",
+  "question": "Alisher Navoiyning turkiy tilda yaratilgan buyuk besh dostondan iborat asari qanday ataladi?",
+  "options": [
+   "Mahbubul-qulub",
+   "Xamsa",
+   "Lisonut-tayr",
+   "Xazoyinul-maoniy"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-3-s4",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Ona tili. Morfologiya. Ot",
+  "question": "Egalik qo'shimchalari qanday ma'noni ifodalaydi?",
+  "options": [
+   "Buyumlar miqdorini",
+   "Predmetning belgisini",
+   "Narsa-buyumning shaxsga qarashliligini",
+   "Harakatning bajarilish o'rnini"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-4-s4",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Adabiyot. Bobur",
+  "question": "Zahiriddin Muhammad Boburning o'z hayoti, safarlari va tarixiy voqealar bayon etilgan mashhur asari qaysi?",
+  "options": [
+   "Aruz risolasi",
+   "Xatti Boburiy",
+   "Mubayyin",
+   "Boburnoma"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-5-s4",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Ona tili. Fe'l nisbatlari",
+  "question": "'Ko'chatlar ekildi' gapidagi fe'l qaysi nisbatda qo'llangan?",
+  "options": [
+   "Ortirma nisbat",
+   "Majhul nisbat",
+   "O'zlik nisbat",
+   "Aniq nisbat"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-6-s4",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Adabiyot. Mumtoz adabiyot",
+  "question": "G'azal janrida baytlarning birinchi misrasi va keyingi barcha juft misralar qofiyalanish tartibi qanday?",
+  "options": [
+   "a-b-v-a",
+   "a-b, a-b, v-g...",
+   "a-a, b-a, v-a, g-a...",
+   "a-a, b-b, v-v..."
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-7-s4",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Ona tili. Sintaksis. So'z birikmasi",
+  "question": "Boshqaruvli so'z birikmasi to'g'ri ko'rsatilgan qatorni toping:",
+  "options": [
+   "Katta bino",
+   "Beshinchi sinf",
+   "Tez yugurmoq",
+   "Kitobni o'qimoq"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-8-s4",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Adabiyot. Abdulla Qodiriy",
+  "question": "O'zbek adabiyotidagi birinchi tarixiy roman qaysi va uning muallifi kim?",
+  "options": [
+   "'O'tkan kunlar' — Abdulla Qodiriy",
+   "'Yulduzli tunlar' — Pirimqul Qodirov",
+   "'Kecha va kunduz' — Cho'lpon",
+   "'Navoiy' — Oybek"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-9-s4",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Ona tili. Qo'shma gaplar",
+  "question": "Bog'lovchisiz qo'shma gaplarda tinish belgilari qanday qoidaga binoan qo'yiladi?",
+  "options": [
+   "Hech qanday belgi qo'yilmaydi",
+   "Faqat vergul qo'yiladi",
+   "Mazmuniy munosabatga ko'ra (vergul, nuqtali vergul, ikki nuqta, tire)",
+   "Faqat tire qo'yiladi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-10-s4",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Adabiyot. Cho'lpon",
+  "question": "'Go'zal', 'Binafsha', 'Ko'ngil' kabi mashhur she'rlar va 'Kecha va kunduz' romani muallifi kim?",
+  "options": [
+   "G'afur G'ulom",
+   "Usmon Nosir",
+   "Fitrat",
+   "Abdulhamid Cho'lpon"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-11-s4",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Ona tili. Nutq uslublari",
+  "question": "Rasmiy-idoraviy uslubning asosiy belgisi nimada namoyon bo'ladi?",
+  "options": [
+   "Qoliplashgan iboralar, aniqlik va his-tuyg'ulardan xolilik",
+   "Ritmli va qofiyali nutq",
+   "Dialekt va shevalar qo'llanishi",
+   "Ko'chma ma'noli so'zlar va qochiriqlar"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-12-s4",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Adabiyot. Erkin Vohidov",
+  "question": "'O'zbegim' qasidasi va 'Ruhlar isyoni' dostoni qaysi O'zbekiston Qahramoni qalamiga mansub?",
+  "options": [
+   "Halima Xudoyberdiyeva",
+   "Erkin Vohidov",
+   "Abdulla Oripov",
+   "Muhammad Yusuf"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-13-s4",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Ona tili. Frazeologizm",
+  "question": "Quyidagi iboralardan qaysi biri 'xursand bo'lmoq, quvonmoq' ma'nosini bildiradi?",
+  "options": [
+   "Boshyalang qolmoq",
+   "Qo'li kalta bo'lmoq",
+   "Yuragi orqasiga tortmoq",
+   "Og'zi qulog'iga yetmoq"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-14-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Ona tili. Matn tilshunosligi",
+  "question": "Matnning asosiy strukturaviy va mazmuniy xususiyatlari qaysilar?",
+  "options": [
+   "Mazmuniy yaxlitlik, bog'liqlik va tugallanganlik",
+   "Lug'aviy tushunarsizlik",
+   "Faqat birgina gapdan iborat bo'lish",
+   "Faqat ilmiy atamalar bo'lishi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-15-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Abdulla Oripov",
+  "question": "O'zbekiston Respublikasi Davlat Madhiyasi matni muallifi, buyuk shoir kim?",
+  "options": [
+   "Zulfiya",
+   "Abdulla Oripov",
+   "Erkin Vohidov",
+   "Oybek"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-16-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Ona tili. Imlo qoidalari",
+  "question": "Qaysi so'z imlo qoidalariga ko'ra to'g'ri yozilgan?",
+  "options": [
+   "Taqazo",
+   "Takazo",
+   "Taqozo",
+   "Taqoza"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-17-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Jahon adabiyoti",
+  "question": "Gomerning qadimgi Yunoniston tarixi va afsonalarini aks ettiruvchi mashhur dostonlari qaysilar?",
+  "options": [
+   "'Iliada' va 'Odisseya'",
+   "'Ilohiy komediya'",
+   "'Faust'",
+   "'Shohnoma'"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-18-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Ona tili. Paronimlar",
+  "question": "Talaffuzi va yozilishi yaqin, ammo ma'nosi butunlay farq qiluvchi so'zlar qanday ataladi?",
+  "options": [
+   "Antonimlar",
+   "Paronimlar",
+   "Omonimlar",
+   "Sinonimlar"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-19-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Chingiz Aytmatov",
+  "question": "'Asrga tatigulik kun' va 'Oq kema' asarlari qaysi atoqli adibga tegishli?",
+  "options": [
+   "Sobir O'nar",
+   "O'tkir Hoshimov",
+   "Chingiz Aytmatov",
+   "Shukur Xolmirzayev"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-20-s4",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Ona tili. Yangi alifbo islohoti",
+  "question": "Amaldagi o'zbek lotin alifbosida nechta harf va nechta tutuq belgisi mavjud?",
+  "options": [
+   "26 ta harf va 2 ta tutuq belgisi",
+   "31 ta harf va 1 ta tutuq belgisi",
+   "28 ta harf va 2 ta tutuq belgisi",
+   "29 ta harf va 1 ta tutuq belgisi (')"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-21-s5",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Leksikologiya",
+  "question": "Yozilişi har xil, ammo maʼnosi bir-biriga yaqin yoki bir xil bölgan sözlar nima deb ataladi?",
+  "options": [
+   "Sinonimlar (maʼnodoşlar)",
+   "Antonimlar (zid maʼnolilar)",
+   "Paronimlar",
+   "Omonimlar (şakldoşlar)"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-22-s5",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Morfologiya. Otning kelişiklari",
+  "question": "Özbek tilida neçta kelişik mavjud va ularning qaysi biri qöşimçaga ega emas?",
+  "options": [
+   "5 ta; qaratqiç kelişigi",
+   "6 ta; boş kelişik",
+   "7 ta; tuşum kelişigi",
+   "4 ta; örin-payt kelişigi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-23-s5",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Morfologiya. Olmoşlar",
+  "question": "«Men, sen, u, biz, siz, ular» olmoşlari maʼno jihatdan qaysi guruhga mansub?",
+  "options": [
+   "Özlik olmoşlari",
+   "Körsatiş olmoşlari",
+   "Kişilik olmoşlari",
+   "Söroq olmoşlari"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-24-s5",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Adabiyot. Xalq oğzaki ijodi (Dostonlar)",
+  "question": "Özbek xalq qahramonlik eposining gultoji bölgan eng maşhur xalq dostoni qaysi?",
+  "options": [
+   "«Ravşan» dostoni",
+   "«Kuntuğmiş» dostoni",
+   "«Rustamxon» dostoni",
+   "«Alpomiş» dostoni"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-25-s5",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Morfologiya. Feʼl zamonlari",
+  "question": "Hozirgi paytda davom etayotgan harakatni bildiruvçi feʼl şakli qaysi qatorda töğri berilgan?",
+  "options": [
+   "Yozmoqçi, öqimoqçi",
+   "Yozmoqda, öqiyapti",
+   "Yozadi, öqiydi",
+   "Yozdi, öqidi"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-26-s5",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Adabiyot. Alişer Navoiy hayoti va ijodi",
+  "question": "Alişer Navoiy qaysi asari orqali turkiy tilning boyligi va qudratini fors tili bilan qiyoslab isbotlab bergan?",
+  "options": [
+   "«Lison ut-tayr»",
+   "«Xamsa»",
+   "«Muhokamat ul-luğatayn»",
+   "«Majolis un-nafois»"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-27-s5",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Morfologiya",
+  "question": "«Qay tarzda?», «Qaçon?», «Qayerda?» söroqlariga javob bölib, harakat yoki holatning belgisini bildiruvçi mustaqil söz turkumi qaysi?",
+  "options": [
+   "Olmoş",
+   "Sifat",
+   "Son",
+   "Raviş"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-28-s5",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Sintaksis. Söz birikmasi",
+  "question": "Söz birikmasidagi sözlar özaro qanday sintaktik aloqa yöllari bilan birikadi?",
+  "options": [
+   "Boşqaruv, moslaşuv, bitişuv",
+   "Uyuşiş, ajraliş, qöşiliş",
+   "Ergaşiş, boğlaniş, ziddiyat",
+   "Tobe, hokim, mustaqil"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-29-s5",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Sintaksis",
+  "question": "Gapda alohida ohang bilan aytilib, özi boğlangan bölak maʼnosini aniqlaştiruvçi bölaklar nima deyiladi?",
+  "options": [
+   "Undalmalar",
+   "Uyuşiq bölaklar",
+   "Ajratilgan bölaklar",
+   "Kiritma bölaklar"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-30-s5",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Adabiyot. Zahiriddin Muhammad Bobur",
+  "question": "Zahiriddin Muhammad Boburning dunyo tarixşunosligida tengsiz deb eʼtirof etilgan memuar asari qaysi?",
+  "options": [
+   "«Aruz risolasi»",
+   "«Xatti Boburiy»",
+   "«Mubayyin»",
+   "«Boburnoma»"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-31-s5",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Sintaksis. Undalma va tiniş belgilari",
+  "question": "Gap örtasida kelgan undalma qanday tiniş belgilari bilan ajratiladi?",
+  "options": [
+   "Har ikki tomonidan vergul bilan",
+   "Oldidan vergul, ketidan undov belgisi bilan",
+   "Faqat qavsga olinadi",
+   "Oldidan ikki nuqta, ketidan tire bilan"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-32-s5",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Sintaksis. Qöşma gap turlari",
+  "question": "Tarkibidagi sodda gaplar faqat ohang va maʼno jihatdan boğlanib, boğlovçi vositalar qatnaşmagan qöşma gap nima deyiladi?",
+  "options": [
+   "Boğlangan qöşma gap",
+   "Boğlovçisiz qöşma gap",
+   "Ergaşgan qöşma gap",
+   "Murakkab qöşma gap"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-33-s5",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Adabiyot",
+  "question": "Özbek adabiyotidagi birinçi tarixiy roman qaysi va u kimning qalamiga mansub?",
+  "options": [
+   "«Yulduzli tunlar» — Pirimqul Qodirov",
+   "«Navoiy» — Oybek",
+   "«Qutluğ qon» — Oybek",
+   "«Ötkan kunlar» — Abdulla Qodiriy"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-34-s5",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Sintaksis. Ergaşgan qöşma gap",
+  "question": "«Kimki mehnat qilsa, u albatta rohatini köradi.» Uşbu gap ergaşgan qöşma gapning qaysi turiga kiradi?",
+  "options": [
+   "Ega ergaş gapli qöşma gap",
+   "Hol ergaş gapli qöşma gap",
+   "Töldiruvçi ergaş gapli qöşma gap",
+   "Kesim ergaş gapli qöşma gap"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-35-s5",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Adabiyot",
+  "question": "«Gözal», «Binafşa», «Köngil» kabi otaşin şeʼrlar va «Keça va kunduz» romani muallifi bölgan uluğ jadid adibi kim?",
+  "options": [
+   "Mahmudxöja Behbudiy",
+   "Çölpon",
+   "Fitrat",
+   "Hamza Hakimzoda Niyoziy"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-36-s5",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Uslubşunoslik",
+  "question": "Ommaviy axborot vositalarida (gazeta, jurnal, televideniye) jamiyatning dolzarb masalalarini yoritişda qaysi nutq uslubi yetakçi hisoblanadi?",
+  "options": [
+   "Ilmiy uslub",
+   "Rasmiy-idoraviy uslub",
+   "Publitsistik uslub",
+   "Sözlaşuv uslubi"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-37-s5",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Adabiyot. Şeʼriy sanʼatlar",
+  "question": "Şeʼrda maʼno jihatdan bir-biriga qarama-qarşi bölgan sözlarning keltirilişi qaysi badiiy sanʼat deb ataladi?",
+  "options": [
+   "Tazod sanʼati",
+   "Talmeh sanʼati",
+   "Taşbeh sanʼati",
+   "Tajnis sanʼati"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-38-s5",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Sintaksis",
+  "question": "Uç yoki undan ortiq sodda gaplardan taşkil topgan, turli xil boğlaniş vositalarini özida birlaştirgan sintaktik butunlik nima deyiladi?",
+  "options": [
+   "Söz-gap",
+   "Murakkab qöşma gap",
+   "Yoyiq sodda gap",
+   "Ajratilgan bölakli gap"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-39-s5",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Aruz vazni asoslari",
+  "question": "Aruz vazni nimalarning tartibli takrorlanişiga asoslanadi?",
+  "options": [
+   "Qofiyadoş sözlarning boş harflariga",
+   "Urğuli va urğusiz böğinlarning almaşinuviga",
+   "Qisqa va çöziq hijolarning qonuniy almaşinuviga",
+   "Faqat hijolarning son-sanoğining tengligiga"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-40-s5",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Mustaqillik davri şeʼriyati",
+  "question": "«Özbegim» qasidasi hamda «Nido» dostoni muallifi bölgan Özbekiston Qahramoni kim?",
+  "options": [
+   "Muhammad Yusuf",
+   "Abdulla Oripov",
+   "Rauf Parfi",
+   "Erkin Vohidov"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-41-s6",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Fonetika. Böğin köçiriş",
+  "question": "Qaysi qatordagi sözlarni yangi satrga böğinlab köçiriş qoidaga köra mumkin emas?",
+  "options": [
+   "ona, ari",
+   "daftar, kitob",
+   "maktab, qalam",
+   "bahor, daraxt"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-42-s6",
+  "subject": "Ona tili",
+  "grade": 5,
+  "topic": "Leksikologiya",
+  "question": "Aytilişi va yozilişi bir xil, ammo butunlay boşqa-boşqa maʼnolarni anglatuvçi sözlar qanday ataladi?",
+  "options": [
+   "Antonimlar (zid maʼnoli sözlar)",
+   "Omonimlar (şakldoş sözlar)",
+   "Sinonimlar (maʼnodoş sözlar)",
+   "Paronimlar (talaffuzdoş sözlar)"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-43-s6",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Morfologiya. Ot",
+  "question": "Özbek tilida otlarning köplik maʼnosi qaysi qöşimça yordamida ifodalanadi?",
+  "options": [
+   "-zor",
+   "-dor",
+   "-lar",
+   "-ça"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-44-s6",
+  "subject": "Ona tili",
+  "grade": 6,
+  "topic": "Adabiyot. Ertaklar",
+  "question": "Qahramonlari sehr-jodu, devlar, parilar, uçar gilam kabi ajoyibotlar bilan boğliq xalq ertaklari qaysi guruhga kiradi?",
+  "options": [
+   "Hayvonlar haqidagi ertaklar",
+   "Maişiy-hayotiy ertaklar",
+   "Tarixiy rivoyatlar",
+   "Sehrli-fantastik ertaklar"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-45-s6",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Morfologiya. Yordamçi sözlar",
+  "question": "Gap bölaklarini yoki qöşma gap tarkibidagi sodda gaplarni özaro boğlaşga xizmat qiluvçi yordamçi söz nima?",
+  "options": [
+   "Kömakçi",
+   "Boğlovçi",
+   "Yuklama",
+   "Modal söz"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-46-s6",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Adabiyot. XX asr özbek adabiyoti",
+  "question": "Ikkinçi jahon uruşi yillarida yozilgan «Sen yetim emassan» şeʼri va «Şum bola» qissasi muallifi kim?",
+  "options": [
+   "Oybek",
+   "Hamid Olimjon",
+   "Ğafur Ğulom",
+   "Abdulla Qahhor"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-47-s6",
+  "subject": "Ona tili",
+  "grade": 7,
+  "topic": "Morfologiya. Yordamçi sözlar",
+  "question": "«Axir», «faqat», «-mi», «-çi», «-da» söz va qöşimçalari qaysi yordamçi sözlar guruhiga kiradi?",
+  "options": [
+   "Undovlar",
+   "Boğlovçilar",
+   "Kömakçilar",
+   "Yuklamalar"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-48-s6",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Sintaksis. Ega va kesimning moslaşuvi",
+  "question": "Ega III şaxs köplikda (odamlar, bolalar) bölganda kesim qanday şakllanadi?",
+  "options": [
+   "Kesim ham köplik şaklida (-lar bilan) kela oladi",
+   "Kesim buyruq maylida, birlik şaklida qöllanadi",
+   "Kesim I şaxs birlik şaklida qöllanib keladi",
+   "Kesimga heç qaçon köplik qöşimçasi qöşilmaydi"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-49-s6",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Adabiyot. Hikoya janri",
+  "question": "«Anor», «Bemor», «Öğri», «Dahşat» kabi özbek nasrining durdona psixologik hikoyalari muallifi kim?",
+  "options": [
+   "Ötkir Hoşimov",
+   "Said Ahmad",
+   "Abdulla Qahhor",
+   "Şukur Xolmirzayev"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-50-s6",
+  "subject": "Ona tili",
+  "grade": 8,
+  "topic": "Sintaksis",
+  "question": "Sözlovçining öz fikriga bölgan munosabatini (işonç, gumon, quvonç, afsus) bildiruvçi sözlar qanday ataladi?",
+  "options": [
+   "Undalmalar",
+   "Kiritmalar",
+   "Ajratilgan bölaklar",
+   "Kiriş sözlar"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-51-s6",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Sintaksis. Boğlangan qöşma gap",
+  "question": "Qaysi gapda zidlov boğlovçisi yordamida boğlangan qöşma gap berilgan?",
+  "options": [
+   "Havo ança sovib qoldi, ammo qor hali yoqqani yöq.",
+   "U şunday dedi, göyo hamma narsani bilar edi.",
+   "Bahor keldi va daraxtlar gulladi.",
+   "Yomğir yoğdi, şuning uçun yerlar loy böldi."
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-52-s6",
+  "subject": "Ona tili",
+  "grade": 9,
+  "topic": "Adabiyot. Tarixiy roman",
+  "question": "Buyuk mutafakkir Alişer Navoiyning hayoti va davlat arbobligi yoritilgan birinçi roman qaysi?",
+  "options": [
+   "«Yulduzli tunlar» — Pirimqul Qodirov",
+   "«Navoiy» — Oybek",
+   "«Uluğbek xazinasi» — Odil Yoqubov",
+   "«Avlodlar dovoni» — Pirimqul Qodirov"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-53-s6",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Adabiyot. Qissa janri",
+  "question": "Ona mehri va iztiroblari butun teranligi bilan tasvirlangan «Dunyoning işlari» qissasi muallifi kim?",
+  "options": [
+   "Tohir Malik",
+   "Xudoyberdi Töxtaboyev",
+   "Erkin Vohidov",
+   "Ötkir Hoşimov"
+  ],
+  "correct": 3,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-54-s6",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Leksikologiya. Iboralar",
+  "question": "«Yuragi qöliga tuşmoq» iborasining maʼnosi qaysi qatorda töğri izohlangan?",
+  "options": [
+   "Juda qattiq qörqib ketmoq",
+   "Qattiq ğazablanib ketmoq",
+   "Juda xursand bölib ketmoq",
+   "Qattiq çarçab qolmoq"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-55-s6",
+  "subject": "Ona tili",
+  "grade": 10,
+  "topic": "Sintaksis. Köçirma va özlaştirma gap",
+  "question": "Anvar: «Men ertaga kutubxonaga boraman», — dedi. Uşbu gap özlaştirma gapga aylantirilganda qanday böladi?",
+  "options": [
+   "Anvar ertaga kutubxonaga boriş-bormasligini söradi.",
+   "Anvar ertaga özining kutubxonaga borişini aytdi.",
+   "Anvar aytdiki, men ertaga kutubxonaga boraman.",
+   "Anvar men ertaga kutubxonaga boraman dedi."
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-56-s6",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Leksikologiya. Leksik qatlamlar",
+  "question": "Eski özbek tilida qöllanilgan, bugungi kunda örnini zamonaviy sözlar egallagan sözlar (masalan: bitik — xat, ulus — xalq) nima deyiladi?",
+  "options": [
+   "Jargonlar (guruh sözlari)",
+   "Neologizmlar (yangi sözlar)",
+   "Arxaizmlar (eskirgan sözlar)",
+   "Varvarizmlar (özlaşmagan sözlar)"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-57-s6",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Mumtoz şeʼriyat",
+  "question": "Ğazalning birinçi bayti (ikkala misrasi qofiyalangan bayt) va şoir taxallusi kiritilgan oxirgi bayti mos ravişda qanday ataladi?",
+  "options": [
+   "Matlaʼ va maqtaʼ",
+   "Husni matlaʼ va bayt ul-ğazal",
+   "Radif va qofiya",
+   "Taşbeh va talmeh"
+  ],
+  "correct": 0,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-58-s6",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Sintaksis. Köp ergaş gapli qöşma gap",
+  "question": "Boş gapga bir neça bir xil turdagi ergaş gaplarning bir xil savol bilan tobe bölib boğlanişi qanday ataladi?",
+  "options": [
+   "Parallel ergaşiş",
+   "Uyuşiq ergaşiş",
+   "Ketma-ket ergaşiş",
+   "Aralaş ergaşiş"
+  ],
+  "correct": 1,
+  "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "p-ot-59-s6",
+  "subject": "Ona tili",
+  "grade": 11,
+  "topic": "Adabiyot. Mustaqillik davri şeʼriyati",
+  "question": "Özbekiston Respublikasi Davlat madhiyasining matni muallifi va «Jannatga yöl» dramatik dostoni ijodkori kim?",
+  "options": [
+   "Erkin Vohidov",
+   "Muhammad Yusuf",
+   "Abdulla Oripov",
+   "Usmon Azim"
+  ],
+  "correct": 2,
+  "source": "pedagog.umamatov.uz savollar bazasi"
  }
 ]
