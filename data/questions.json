@@ -1665,906 +1665,6 @@
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
  {
-  "id": "p-inf-1-s4",
-  "subject": "Informatika",
-  "grade": 5,
-  "topic": "Informatika. Axborot tushunchasi",
-  "question": "Kompyuter xotirasida axborotning eng kichik o'lchov birligi nima?",
-  "options": [
-   "Bit",
-   "Gigabayt",
-   "Bayt",
-   "Kilobayt"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-2-s4",
-  "subject": "Informatika",
-  "grade": 5,
-  "topic": "Informatika. Bayt hajmi",
-  "question": "1 Bayt necha bitga teng?",
-  "options": [
-   "16 bit",
-   "8 bit",
-   "1024 bit",
-   "10 bit"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-3-s4",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Informatika. Qurilmalar",
-  "question": "Kompyuterning barcha hisoblash va mantiqiy amallarini bajaruvchi asosiy 'miyasi' qaysi qurilma?",
-  "options": [
-   "Qattiq disk (HDD)",
-   "Monitor",
-   "Protsessor (CPU)",
-   "Klaviatura"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-4-s4",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Informatika. Fayl turlari",
-  "question": ".mp3 kengaytmali fayl qanday turdagi axborotni o'zida saqlaydi?",
-  "options": [
-   "Grafik tasvir",
-   "Matnli hujjat",
-   "Videofayl",
-   "Ovozli (audio) axborot"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-5-s4",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. Matn muharrirlari",
-  "question": "Matn muharririda belgilangan matndan nusxa olish (Copy) klaviatura kombinatsiyasi qaysi?",
-  "options": [
-   "Ctrl + V",
-   "Ctrl + C",
-   "Ctrl + Z",
-   "Ctrl + X"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-6-s4",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. Algoritm turlari",
-  "question": "Qadamlari ketma-ket, birin-ketin bajariladigan algoritm turi nima deyiladi?",
-  "options": [
-   "Takrorlanuvchi (siklik) algoritm",
-   "Tarmoqlanuvchi algoritm",
-   "Chiziqli algoritm",
-   "Murakkab algoritm"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-7-s4",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Elektron jadvallar (Excel)",
-  "question": "Elektron jadvalda formula qaysi belgi bilan boshlanadi?",
-  "options": [
-   "Qo'shish belgisi (+)",
-   "Panjara belgisi (#)",
-   "Dollar belgisi (＄)",
-   "Tenglik belgisi (=)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-8-s4",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Dasturlash (Python)",
-  "question": "Python dasturlash tilida ekranga xabar chiqarish uchun qaysi funksiya qo'llaniladi?",
-  "options": [
-   "print()",
-   "echo()",
-   "output()",
-   "input()"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-9-s4",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Python sikllari",
-  "question": "Pythonda for i in range(1, 6): sikli nechta marta takrorlanadi?",
-  "options": [
-   "4 marta",
-   "Cheksiz",
-   "5 marta (1 dan 5 gacha)",
-   "6 marta"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-10-s4",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Shart operatori",
-  "question": "Pythonda bir nechta muqobil shartlarni tekshirish uchun qaysi kalit so'z ishlatiladi?",
-  "options": [
-   "else if",
-   "elseif",
-   "then",
-   "elif"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-11-s4",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. Veb-dasturlash (HTML)",
-  "question": "HTML tilida giperhavola (link) yaratish uchun qaysi teg ishlatiladi?",
-  "options": [
-   "<a>",
-   "<url>",
-   "<link>",
-   "<href>"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-12-s4",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. CSS stillari",
-  "question": "CSS nima uchun xizmat qiladi?",
-  "options": [
-   "Matnlarni tarjima qilish uchun",
-   "Veb-sahifaning tashqi ko'rinishi va dizaynini bezash uchun",
-   "Serverni boshqarish uchun",
-   "Ma'lumotlar bazasini saqlash uchun"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-13-s4",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. Kompyuter tarmoqlari",
-  "question": "Internetda har bir qurilmaga beriladigan noyob raqamli manzil nima deyiladi?",
-  "options": [
-   "MAC-kod",
-   "URL",
-   "DNS",
-   "IP-manzil"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-14-s4",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. Ma'lumotlar bazasi",
-  "question": "Relyatsion ma'lumotlar bazasidagi asosiy tuzilma nima?",
-  "options": [
-   "Satr va ustunlardan iborat jadvallar",
-   "Faqat matnli fayllar",
-   "Papkalarning daraxti",
-   "Tarmoq graflari"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-15-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Kiberxavfsizlik",
-  "question": "Foydalanuvchining login va parollarini aldov yo'li bilan o'g'irlash xujumi qanday ataladi?",
-  "options": [
-   "DDoS",
-   "Fishing (Phishing)",
-   "Troyalik virus",
-   "Spam"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-16-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Sun'iy intellekt",
-  "question": "Mashinaviy o'rganish (Machine Learning) nimaga asoslanadi?",
-  "options": [
-   "Kompyuter tezligini oshirishga",
-   "Faqat tayyor qoidalarni qo'lda yozishga",
-   "Katta hajmdagi ma'lumotlarni tahlil qilib, qonuniyatlarni mustaqil o'rganishga",
-   "Elektr toki quvvatini tejashga"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-17-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Kriptografiya",
-  "question": "Axborotni begonalardan himoyalash maqsadida uni shifrlash va deshifrlash fani qaysi?",
-  "options": [
-   "Kriptografiya",
-   "Grafika",
-   "Topologiya",
-   "Stenografiya"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-18-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Bulutli texnologiyalar",
-  "question": "Fayllarni internetdagi serverlarda saqlash va istalgan qurilmadan kirish imkonini beruvchi texnologiya nima deyiladi?",
-  "options": [
-   "Lokal tarmoq",
-   "Bulutli texnologiya (Cloud storage)",
-   "Bluetooth",
-   "Fleshka"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-19-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Algoritmlar murakkabligi",
-  "question": "Saralash algoritmlaridan qaysi biri eng samarali hisoblanadi (o'rtacha murakkabligi O(n log n))?",
-  "options": [
-   "Oddiy tekshirish",
-   "Tanlash orqali saralash",
-   "Tezkor saralash (Quick Sort)",
-   "Pufaksimon saralash (Bubble Sort)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-20-s4",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Raqamli gigiyena",
-  "question": "Kuchli va ishonchli parol tuzishning eng asosiy talabi qaysi?",
-  "options": [
-   "Do'stining telefon raqamini kiritish",
-   "Faqat o'z tug'ilgan yili va ismini yozish",
-   "Faqat ketma-ket 12345678 raqamlarini yozish",
-   "Kamida 8-12 ta belgi: katta-kichik harf, raqam va maxsus belgilardan iborat bo'lishi"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-21-s5",
-  "subject": "Informatika",
-  "grade": 5,
-  "topic": "Informatika. Fayl va papkalar",
-  "question": "Fayl nomining kengaytmasi (masalan, .docx, .jpg) nimani bildiradi?",
-  "options": [
-   "Faylning qaysi dasturda yaratilgani va uning turini",
-   "Faylning egasi kim ekanligini",
-   "Faylning qattiq diskdagi manzilini",
-   "Faylning qaysi sanada yaratilganini"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-22-s5",
-  "subject": "Informatika",
-  "grade": 5,
-  "topic": "Informatika. Klaviaturadagi tezkor tugmalar",
-  "question": "Matn yoki fayldan nusxa olish (Copy) uchun qaysi klavishlar birikmasi qo'llaniladi?",
-  "options": [
-   "Ctrl + V",
-   "Ctrl + C",
-   "Ctrl + X",
-   "Ctrl + Z"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-23-s5",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Informatika. Algoritm tushunchasi",
-  "question": "Qo'yilgan maqsadga erishish uchun bajarilishi lozim bo'lgan aniq va tartibli ko'rsatmalar ketma-ketligi nima deyiladi?",
-  "options": [
-   "Operatsion tizim",
-   "Brauzer",
-   "Algoritm",
-   "Dasturlash tili"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-24-s5",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Informatika. Blok-sxema elementlari",
-  "question": "Blok-sxemada 'Shartni tekshirish' (tarmoqlanish) amali qaysi geometrik shakl bilan tasvirlanadi?",
-  "options": [
-   "Oval (ellips) bilan",
-   "To'g'ri to'rtburchak bilan",
-   "Parallelogramm bilan",
-   "Romb shakli bilan"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-25-s5",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. Matn muharriri (MS Word)",
-  "question": "MS Word dasturida sahifa parametrlarini (chekinishlar, orientatsiya) sozlash qaysi menyuda joylashgan?",
-  "options": [
-   "Review (Taqriz)",
-   "Layout (Maket / Разметка страницы)",
-   "Home (Bosh sahifa)",
-   "Insert (Qo'shish)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-26-s5",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. Elektron jadval (MS Excel)",
-  "question": "MS Excel dasturida katakchaga formula kiritish qaysi belgi bilan boshlanishi shart?",
-  "options": [
-   "Qo'shish belgisi (+)",
-   "Panjara belgisi (#)",
-   "Tenglik belgisi (=)",
-   "Dollar belgisi (＄)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-27-s5",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. Kompyuter viruslari",
-  "question": "Kompyuterdagi fayllarga zarar yetkazuvchi va o'zboshimchalik bilan ko'payuvchi zararli dasturlar nima deb ataladi?",
-  "options": [
-   "Utilitlar",
-   "Kodeklar",
-   "Drayverlar",
-   "Kompyuter viruslari"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-28-s5",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Python dasturlash tili asoslari",
-  "question": "Python tilida ekranga matn yoki o'zgaruvchi qiymatini chiqarish uchun qaysi funksiya ishlatiladi?",
-  "options": [
-   "print()",
-   "output()",
-   "input()",
-   "echo()"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-29-s5",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Python ma'lumot turlari",
-  "question": "Python tilida butun sonlar va haqiqiy (o'nli kasr) sonlar qaysi turlarga tegishli?",
-  "options": [
-   "char va double",
-   "str va bool",
-   "int va float",
-   "list va tuple"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-30-s5",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Kompyuter tarmoqlari",
-  "question": "Bir bino yoki xona doirasida kompyuterlarni o'zaro bog'lovchi tarmoq qanday ataladi?",
-  "options": [
-   "WAN (Global tarmoq)",
-   "MAN (Mintaqaviy tarmoq)",
-   "PAN (Shaxsiy tarmoq)",
-   "LAN (Lokal tarmoq)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-31-s5",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Web texnologiyalari (HTML)",
-  "question": "HTML tilida eng katta darajadagi sarlavha qaysi teg bilan yoziladi?",
-  "options": [
-   "<h1>",
-   "<title>",
-   "<head>",
-   "<h6>"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-32-s5",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Excel formulalari",
-  "question": "Excel jadvalida A1 dan A5 gacha bo'lgan katakchalardagi sonlar o'rta arifmetigini hisoblovchi to'g'ri formula qaysi?",
-  "options": [
-   "«=SUM(A1:A5)»",
-   "«=AVERAGE(A1:A5)»",
-   "«=COUNT(A1:A5)»",
-   "«=MAX(A1:A5)»"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-33-s5",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Python shart operatori",
-  "question": "Python dasturida quyidagi kod berilgan. 1-qator: a = 12; 2-qator: if a % 2 == 0:; 3-qator: print('Juft'); 4-qator: else:; 5-qator: print('Toq'). Natija nima chiqadi?",
-  "options": [
-   "Toq",
-   "Xatolik (SyntaxError)",
-   "Hech narsa chiqmaydi",
-   "Juft"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-34-s5",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Vektorli va rastrli grafika",
-  "question": "Rastrli tasvirlarning asosiy elementi nima va uning kattalashtirilgandagi kamchiligi nima?",
-  "options": [
-   "Piksel; kattalashtirilganda tasvir sifati xiralashadi",
-   "To'lqin; faqat oq-qora rangda ko'rinadi",
-   "Vektor chiziq; kattalashtirilganda fayl hajmi kamayadi",
-   "Matematik formula; tasvir aniqligi oshadi"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-35-s5",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Axborot xavfsizligi",
-  "question": "Foydalanuvchilarni aldab, soxta saytlar orqali ularning login va parollarini o'g'irlash usuli nima deyiladi?",
-  "options": [
-   "Spam",
-   "Fishing (Phishing)",
-   "Firewall",
-   "Kriptografiya"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-36-s5",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. Python takrorlanish (tsikl)",
-  "question": "Quyidagi Python kodining natijasi nima bo'ladi? 1-qator: s = 0; 2-qator: for i in range(1, 5):; 3-qator: s += i; 4-qator: print(s)",
-  "options": [
-   "15",
-   "6",
-   "10",
-   "4"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-37-s5",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Informatika. Ikki o'lchovli massivlar va ro'yxat metodlari",
-  "question": "Python tilida ro'yxat oxiriga yangi element qo'shish uchun qaysi metod ishlatiladi?",
-  "options": [
-   "append()",
-   "insert()",
-   "add()",
-   "push()"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-38-s5",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Ma'lumotlar bazasi (SQL)",
-  "question": "SQL tilida jadvaldan ma'lum shart bo'yicha ma'lumotlarni saralab tanlab olish uchun qaysi asosiy operatorlar qo'llaniladi?",
-  "options": [
-   "INSERT INTO ... VALUES ...",
-   "SELECT ... FROM ... WHERE ...",
-   "UPDATE ... SET ...",
-   "DELETE FROM ... WHERE ..."
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-39-s5",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Tarmoq protokollari",
-  "question": "Internetda veb-sahifalarni xavfsiz (shifrlangan) uzatishni ta'minlaydigan protokol qaysi?",
-  "options": [
-   "HTTP",
-   "SMTP",
-   "HTTPS",
-   "FTP"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-40-s5",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Informatika. Sun'iy intellekt va neyron to'rlar",
-  "question": "Mashinaviy o'rganishda o'qituvchisiz o'rganish (Unsupervised Learning) qanday vazifalarni hal qilishda qo'llaniladi?",
-  "options": [
-   "Matnlarni qo'lda tarjima qilish",
-   "Dastur kodidagi sintaktik xatolarni topish",
-   "Kompyuter drayverlarini avtomatik yangilash",
-   "Klasterlash va ma'lumotlardagi yashirin qonuniyatlarni topish"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-41-s6",
-  "subject": "Informatika",
-  "grade": 5,
-  "topic": "Informatika. Kompyuter qurilmalari",
-  "question": "Quyidagilardan qaysi biri axborotni kiritiş qurilmalari hisoblanadi?",
-  "options": [
-   "Klaviatura va siçqonça",
-   "Printer va plotter",
-   "Monitor va proyektor",
-   "Karnay (dinamik) va quloqçin"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-42-s6",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Axborot turlari",
-  "question": "Inson sezgi aʼzolari orqali qabul qilinadigan axborotning eng katta qismini (taxminan 80–90%) qaysi aʼzo orqali oladi?",
-  "options": [
-   "Eşitiş aʼzosi (quloq) orqali",
-   "Köriş aʼzosi (köz) orqali",
-   "Teri (teginiş) orqali",
-   "Taʼm biliş aʼzosi (til) orqali"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-43-s6",
-  "subject": "Informatika",
-  "grade": 6,
-  "topic": "Dasturiy taʼminot turlari",
-  "question": "Kompyuter apparat vositalari va foydalanuvçi örtasidagi muloqotni boşqaruvçi asosiy tizimli dastur nima?",
-  "options": [
-   "Brauzer (Google Chrome, Firefox)",
-   "Matn muharriri (Microsoft Word, Notepad)",
-   "Operatsion tizim (Windows, Linux)",
-   "Antivirus dasturi (Kaspersky)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-44-s6",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Informatika. MS PowerPoint",
-  "question": "MS PowerPoint dasturida tayyorlangan taqdimotni (slayd-şouni) boşidan namoyiş qiliş uçun qaysi klaviş bosiladi?",
-  "options": [
-   "Enter",
-   "F12",
-   "F1",
-   "F5"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-45-s6",
-  "subject": "Informatika",
-  "grade": 7,
-  "topic": "Internet. Brauzerlar",
-  "question": "Internetdagi veb-saytlarni köriş uçun möljallangan dasturlar qanday ataladi?",
-  "options": [
-   "Drayver (qurilmani boşqaruvçi dastur)",
-   "Brauzer (Chrome, Firefox, Edge)",
-   "Dasturlaş muhiti (IDLE, PyCharm)",
-   "Arxivator (WinRAR, 7-Zip)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-46-s6",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Qidiruv tizimlari",
-  "question": "Internetda axborot qidiriş xizmatini körsatuvçi eng ommabop global qidiruv tizimi qaysi?",
-  "options": [
-   "Wikipedia",
-   "Gmail",
-   "Google",
-   "YouTube"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-47-s6",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Informatika. Elektron poçta (Email)",
-  "question": "Elektron poçta manzilida foydalanuvçi nomi va poçta serveri domenini ajratib turuvçi maxsus belgi qaysi?",
-  "options": [
-   "$ (dollar belgisi)",
-   "& (ampersand belgisi)",
-   "# (panjara yoki xeş belgisi)",
-   "@ («at», kuçukça belgisi)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-48-s6",
-  "subject": "Informatika",
-  "grade": 8,
-  "topic": "Dasturlaş. Python satrlar (String)",
-  "question": "Python dasturida s = 'Informatika' bölsa, len(s) funksiyasi qanday natija qaytaradi?",
-  "options": [
-   "11",
-   "10",
-   "12",
-   "'I'"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-49-s6",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Dasturlaş. Python röyxat indekslari",
-  "question": "Python tilida mevalar = ['olma', 'anor', 'nok', 'shaftoli'] berilgan. mevalar[1] qaysi elementni bildiradi?",
-  "options": [
-   "'shaftoli'",
-   "'nok'",
-   "'anor'",
-   "'olma'"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-50-s6",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Veb-dasturlaş. CSS tuşunçasi",
-  "question": "HTML hujjatidagi elementlarning taşqi körinişi, rangi, şrifti va joylaşuvini bezaş uçun qaysi texnologiya xizmat qiladi?",
-  "options": [
-   "BIOS (bazaviy kiritiş-çiqariş tizimi)",
-   "SQL (strukturalangan sörövlar tili)",
-   "HTTP (gipermatn uzatiş protokoli)",
-   "CSS (kaskadli uslublar jadvali)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-51-s6",
-  "subject": "Informatika",
-  "grade": 9,
-  "topic": "Informatika. Sanoq tizimlari",
-  "question": "Önlik sanoq tizimidagi 13 soni ikkilik sanoq tizimida qanday yoziladi?",
-  "options": [
-   "1101",
-   "1011",
-   "1001",
-   "1110"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-52-s6",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Dasturlaş. Python funksiyalari (def)",
-  "question": "Python tilida foydalanuvçi funksiyasini eʼlon qiliş qaysi kalit söz bilan boşlanadi?",
-  "options": [
-   "void",
-   "def",
-   "fun",
-   "function"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-53-s6",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Tarmoq texnologiyalari. IP-manzil",
-  "question": "IPv4 protokolida IP-manzil neçta baytdan (yoki bitdan) iborat?",
-  "options": [
-   "2 bayt (16 bit)",
-   "16 bayt (128 bit)",
-   "8 bayt (64 bit)",
-   "4 bayt (32 bit)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-54-s6",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Maʼlumotlar bazasi. Jadval kalitlari",
-  "question": "Maʼlumotlar bazasi jadvalida har bir yozuvni (satrni) bir qiymatli, takrorlanmas tarzda identifikatsiya qiluvçi maydon nima deyiladi?",
-  "options": [
-   "Birlamçi kalit (Primary Key)",
-   "Saralaş filtri (Filter)",
-   "Taşqi kalit (Foreign Key)",
-   "Oddiy (unikal bölmagan) indeks"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-55-s6",
-  "subject": "Informatika",
-  "grade": 10,
-  "topic": "Kriptografiya. Asimmetrik şifrlaş",
-  "question": "Asimmetrik şifrlaş tizimida qanday kalitlar juftligidan foydalaniladi?",
-  "options": [
-   "Bitta umumiy maxfiy kalit (Secret key) va uning nusxasi",
-   "Oçiq kalit (Public key) va maxfiy kalit (Private key)",
-   "Foydalanuvçi logini (Login) va unga mos parol (Password)",
-   "Faqat raqamli sertifikat va unga tegişli seriya raqami"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-56-s6",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Dasturlaş. Python rekursiv funksiyasi",
-  "question": "Quyidagi rekursiv Python funksiyasining f(4) çaqiruvidagi natijasini toping. 1-qator: def f(n):; 2-qator: if n <= 1: return 1; 3-qator: return n * f(n - 1)",
-  "options": [
-   "12",
-   "16",
-   "24",
-   "4"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-57-s6",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Algoritmlar murakkabligi",
-  "question": "Tezkor saralaş (Quick Sort) va birlaştirib saralaş (Merge Sort) algoritmlarining örtaça vaqt murakkabligi qanday baholanadi?",
-  "options": [
-   "O(n log n)",
-   "O(log n)",
-   "O(n² log n)",
-   "O(n²)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-58-s6",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Tarmoq texnologiyalari. OSI modeli",
-  "question": "Xalqaro OSI tarmoq modelida maʼlumotlarni yönaltiriş (marşrutlaş va IP-adreslaş) qaysi poğonada amalga oşiriladi?",
-  "options": [
-   "Fizik poğona (Physical layer, 1-daraja)",
-   "Tarmoq poğonasi (Network layer, 3-daraja)",
-   "Amaliy poğona (Application layer, 7-daraja)",
-   "Transport poğonasi (Transport layer, 4-daraja)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-59-s6",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Dasturlaş. Obyektga yönaltirilgan dasturlaş (OOP)",
-  "question": "Mavjud klassning xususiyat va metodlarini yangi klassga özlaştiriş imkonini beruvçi OOP tamoyili nima deyiladi?",
-  "options": [
-   "Inkapsulyatsiya (Encapsulation)",
-   "Abstraksiya (Abstraction)",
-   "Vorislik, meros (Inheritance)",
-   "Polimorfizm (Polymorphism)"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-inf-60-s6",
-  "subject": "Informatika",
-  "grade": 11,
-  "topic": "Zamonaviy axborot texnologiyalari",
-  "question": "Maʼlumotlar markazlaşmagan holda, kriptografik boğlangan bloklar zanjiridan iborat taqsimlangan reyestrda saqlanadigan texnologiya nima?",
-  "options": [
-   "Virtual xotira (Virtual memory)",
-   "VPN server",
-   "Peer-to-peer torrent tarmoği",
-   "Blokçeyn (Blockchain)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-kim-1-s4",
   "subject": "Kimyo",
   "grade": 7,
@@ -9523,5 +8623,2135 @@
   ],
   "correct": 1,
   "source": "11-sinf matematika dasturi asosida"
+ },
+ {
+  "id": "i5-01",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Xavfsizlik",
+  "question": "Kompyuter xonasida nima qiliş mumkin emas?",
+  "options": [
+   "Öqituvçi ruxsati bilan işlaş",
+   "Toza qöl bilan klaviaturada yoziş",
+   "Işni tugatib, dasturni yopiş",
+   "Höl qöl bilan qurilmalarga tegiş"
+  ],
+  "correct": 3,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-02",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Kompyuter tuzilişi",
+  "question": "Qaysi qurilma axborotni kiritiş uçun xizmat qiladi?",
+  "options": [
+   "Monitor",
+   "Printer",
+   "Klaviatura",
+   "Kolonka"
+  ],
+  "correct": 2,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-03",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Kompyuter tuzilişi",
+  "question": "Qaysi qurilma axborotni çiqariş uçun xizmat qiladi?",
+  "options": [
+   "Siçqonça",
+   "Printer",
+   "Skaner",
+   "Mikrofon"
+  ],
+  "correct": 1,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-04",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Kompyuter tuzilişi",
+  "question": "Kompyuterning «miyasi» deb qaysi qurilma ataladi?",
+  "options": [
+   "Protsessor",
+   "Monitor",
+   "Klaviatura",
+   "Printer"
+  ],
+  "correct": 0,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-05",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Axborot",
+  "question": "Inson axborotni eng köp qaysi sezgi organi orqali qabul qiladi?",
+  "options": [
+   "Quloq",
+   "Köz",
+   "Burun",
+   "Til"
+  ],
+  "correct": 1,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-06",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Axborotni kodlaş",
+  "question": "1 bayt neça bitga teng?",
+  "options": [
+   "2",
+   "8",
+   "10",
+   "1 024"
+  ],
+  "correct": 1,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-07",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Dasturlar",
+  "question": "Qaysi biri operatsion tizim?",
+  "options": [
+   "Paint",
+   "Windows",
+   "Word",
+   "Scratch"
+  ],
+  "correct": 1,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-08",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Grafik muharrir",
+  "question": "Rasm çizişga möljallangan dastur qaysi?",
+  "options": [
+   "Calculator",
+   "Bloknot",
+   "Brauzer",
+   "Paint"
+  ],
+  "correct": 3,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-09",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Grafik muharrir",
+  "question": "Paint dasturida çizilgan narsani öçiriş uçun qaysi asbob işlatiladi?",
+  "options": [
+   "Qalam",
+   "Boyoq çelagi",
+   "Öçirğiç",
+   "Lupa"
+  ],
+  "correct": 2,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-10",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Matn protsessori",
+  "question": "Matnli hujjat yaratiş uçun qaysi dastur qulay?",
+  "options": [
+   "Word",
+   "Paint",
+   "Kalkulyator",
+   "Pleyer"
+  ],
+  "correct": 0,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-11",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Klaviatura",
+  "question": "Nusxa oliş uçun qaysi klavişlar bosiladi?",
+  "options": [
+   "Ctrl + V",
+   "Ctrl + X",
+   "Ctrl + Z",
+   "Ctrl + C"
+  ],
+  "correct": 3,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-12",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Scratch",
+  "question": "Scratch muhitida harakatni bajaradigan qahramon nima deb ataladi?",
+  "options": [
+   "Blok",
+   "Sahna",
+   "Sprayt",
+   "Skript"
+  ],
+  "correct": 2,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-13",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Scratch",
+  "question": "Scratch dasturida buyruqlar qanday yiğiladi?",
+  "options": [
+   "Faqat matn yozib",
+   "Bloklarni bir-biriga ulab",
+   "Rasm çizib",
+   "Ovoz yozib"
+  ],
+  "correct": 1,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-14",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Algoritm",
+  "question": "Algoritm nima?",
+  "options": [
+   "Maqsadga eltuvçi aniq amallar ketma-ketligi",
+   "Kompyuter qurilmasi",
+   "Rasm turi",
+   "İnternet manzili"
+  ],
+  "correct": 0,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-15",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "Algoritm",
+  "question": "Köp marta takrorlanadigan amallar qanday nomlanadi?",
+  "options": [
+   "Tarmoqlaniş",
+   "Kiritiş",
+   "Sikl (takrorlaniş)",
+   "Saqlaş"
+  ],
+  "correct": 2,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-16",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "TIMSS uslubi: fayl turlari",
+  "question": "Jadvalga qarang. Qaysi fayl — rasm?",
+  "options": [
+   "insho.docx",
+   "qöşiq.mp3",
+   "rasm1.png",
+   "Hammasi"
+  ],
+  "correct": 2,
+  "source": "5-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i5-1.png"
+  ]
+ },
+ {
+  "id": "i5-17",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Aziz insho yozdi va ertaga davom ettirmoqçi. Avval nima qiliş kerak?",
+  "options": [
+   "Faylni saqlaş",
+   "Monitorni öçiriş",
+   "Klaviaturani uziş",
+   "Faylni öçiriş"
+  ],
+  "correct": 0,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-18",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "Bir papkada 12 ta rasm bor, har biri 2 MB. Ular jami qança joy egallaydi?",
+  "options": [
+   "24 MB",
+   "14 MB",
+   "6 MB",
+   "24 KB"
+  ],
+  "correct": 0,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-19",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Notanış odam internetda uy manzilingizni söradi. Nima qilasiz?",
+  "options": [
+   "Darhol yozaman",
+   "Telefon raqamimni ham beraman",
+   "Surat yuboraman",
+   "Bermayman va kattalarga aytaman"
+  ],
+  "correct": 3,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i5-20",
+  "subject": "Informatika",
+  "grade": 5,
+  "topic": "PISA uslubi: algoritm",
+  "question": "Robot «oldinga 2 qadam, öngga buril» buyruqlarini 4 marta bajarsa, qanday şakl yasaydi?",
+  "options": [
+   "Uçburçak",
+   "Aylana",
+   "Töğri çiziq",
+   "Kvadrat"
+  ],
+  "correct": 3,
+  "source": "5-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-01",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Word",
+  "question": "Word dasturida yangi hujjat yaratiş uçun qaysi klavişlar bosiladi?",
+  "options": [
+   "Ctrl + P",
+   "Ctrl + N",
+   "Ctrl + S",
+   "Ctrl + O"
+  ],
+  "correct": 1,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-02",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Word",
+  "question": "Hujjatni çop etiş uçun qaysi klavişlar bosiladi?",
+  "options": [
+   "Ctrl + N",
+   "Ctrl + P",
+   "Ctrl + C",
+   "Ctrl + B"
+  ],
+  "correct": 1,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-03",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Word",
+  "question": "Word hujjatining kengaytmasi qaysi?",
+  "options": [
+   ".xlsx",
+   ".pptx",
+   ".docx",
+   ".mp4"
+  ],
+  "correct": 2,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-04",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Formatlaş",
+  "question": "Matnni qalin qiliş tugmasi qaysi?",
+  "options": [
+   "I (Ctrl + I)",
+   "U (Ctrl + U)",
+   "A (Ctrl + A)",
+   "B (Ctrl + B)"
+  ],
+  "correct": 3,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-05",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Formatlaş",
+  "question": "Matnni sahifa ortasiga tekislaş qanday ataladi?",
+  "options": [
+   "Çapga tekislaş",
+   "Öngga tekislaş",
+   "Eniga tekislaş",
+   "Markazga tekislaş"
+  ],
+  "correct": 3,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-06",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Word",
+  "question": "Butun matnni belgilaş uçun qaysi klavişlar bosiladi?",
+  "options": [
+   "Ctrl + V",
+   "Ctrl + A",
+   "Ctrl + Z",
+   "Ctrl + F"
+  ],
+  "correct": 1,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-07",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Word",
+  "question": "Oxirgi amalni bekor qiliş uçun nima bosiladi?",
+  "options": [
+   "Ctrl + S",
+   "Ctrl + Z",
+   "Ctrl + X",
+   "Ctrl + A"
+  ],
+  "correct": 1,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-08",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Klaviatura",
+  "question": "Kursordan oldingi belgini qaysi klaviş öçiradi?",
+  "options": [
+   "Delete",
+   "Enter",
+   "Backspace",
+   "Shift"
+  ],
+  "correct": 2,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-09",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Klaviatura",
+  "question": "Yangi abzats boşlaş uçun qaysi klaviş bosiladi?",
+  "options": [
+   "Tab",
+   "Enter",
+   "Esc",
+   "Caps Lock"
+  ],
+  "correct": 1,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-10",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Jadval",
+  "question": "Word jadvalida ustun va qator kesişgan joy nima deb ataladi?",
+  "options": [
+   "Katak",
+   "Abzats",
+   "Sarlavha",
+   "Kolontitul"
+  ],
+  "correct": 0,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-11",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Rasm joylaştiriş",
+  "question": "Hujjatga rasm qöşiş uçun qaysi menyu ochiladi?",
+  "options": [
+   "Qöyiş (Insert)",
+   "Fayl",
+   "Körinişlar",
+   "Taqriz"
+  ],
+  "correct": 0,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-12",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Sahifa",
+  "question": "Sahifa raqami qaysi menyu orqali qöyiladi?",
+  "options": [
+   "Qöyiş (Insert)",
+   "Bosh sahifa",
+   "Körinişlar",
+   "Taqriz"
+  ],
+  "correct": 0,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-13",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Sahifa parametrlari",
+  "question": "Sahifaning tik joylaşuvi qanday ataladi?",
+  "options": [
+   "Kitob (portrait)",
+   "Albom (landscape)",
+   "Ikki ustunli",
+   "Kolontitul"
+  ],
+  "correct": 0,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-14",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Sahifa parametrlari",
+  "question": "Sahifaning yotiq joylaşuvi qaçon qulay?",
+  "options": [
+   "Qisqa xat yozilganda",
+   "Ariza yozilganda",
+   "Hech qaçon",
+   "Keng jadval çop etilganda"
+  ],
+  "correct": 3,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-15",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "Formulalar",
+  "question": "Matematik ifodalarni yozişda Wordning qaysi vositasi işlatiladi?",
+  "options": [
+   "Imlo tekşiruvi",
+   "Qidiriş",
+   "Kolontitul",
+   "Formula (tenglama)"
+  ],
+  "correct": 3,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-16",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "PISA uslubi: vosita tanlaş",
+  "question": "Malika 30 kişilik röyxat tuzmoqçi. Qaysi usul eng qulay?",
+  "options": [
+   "Har birini rasm qilib çiziş",
+   "Har ismni alohida faylga yoziş",
+   "Raqamlangan röyxat yoki jadval",
+   "Ismlarni bir qatorga yoziş"
+  ],
+  "correct": 2,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-17",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Devoriy gazeta sarlavhasi uzoqdan körinişi kerak. Nimani özgartirasiz?",
+  "options": [
+   "Şrift ölçamini kattalaştirasiz",
+   "Fayl nomini özgartirasiz",
+   "Sahifa raqamini qöyasiz",
+   "Hujjatni yopasiz"
+  ],
+  "correct": 0,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-18",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "2 sahifali matnni 25 öquvçiga har biriga bittadan çop etiş uçun neça betli qoğoz (bir tomonlama) kerak?",
+  "options": [
+   "25",
+   "27",
+   "50",
+   "75"
+  ],
+  "correct": 2,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-19",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "PISA uslubi: xavfsiz işlaş",
+  "question": "Hujjat yozilayotganda çiroq öçib qolişi mumkin. Işni yöqotmaslik uçun nima qiliş kerak?",
+  "options": [
+   "Faqat oxirida saqlaş",
+   "Şriftni kiçraytiriş",
+   "Tez-tez saqlab turiş",
+   "Rasm qöşiş"
+  ],
+  "correct": 2,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i6-20",
+  "subject": "Informatika",
+  "grade": 6,
+  "topic": "PISA uslubi: mualliflik",
+  "question": "Kitobdan internet orqali olingan matnni referatga qöyganda nima qiliş şart?",
+  "options": [
+   "Muallif nomini öçiriş",
+   "Özim yozdim deyiş",
+   "Şriftni özgartiriş",
+   "Manbani körsatiş"
+  ],
+  "correct": 3,
+  "source": "6-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-01",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Axborot",
+  "question": "Axborot ustida bajariladigan asosiy amallar qaysi qatorda?",
+  "options": [
+   "Çiziş, boyaş, kesiş",
+   "Toplaş, saqlaş, qayta işlaş, uzatiş",
+   "Yoqiş, öçiriş, tozalaş",
+   "Sotiş, sotib oliş"
+  ],
+  "correct": 1,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-02",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Sanoq sistemalari",
+  "question": "Ikkilik sanoq sistemasida qaysi raqamlar işlatiladi?",
+  "options": [
+   "1 va 2",
+   "0 va 1",
+   "0 dan 9 gaça",
+   "0 dan 7 gaça"
+  ],
+  "correct": 1,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-03",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Sanoq sistemalari",
+  "question": "Ikkilik 101 soni önlik sistemada neçaga teng?",
+  "options": [
+   "101",
+   "3",
+   "5",
+   "6"
+  ],
+  "correct": 2,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-04",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Sanoq sistemalari",
+  "question": "Önlik 9 soni ikkilikda qanday yoziladi?",
+  "options": [
+   "1010",
+   "1001",
+   "111",
+   "1100"
+  ],
+  "correct": 1,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-05",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Sanoq sistemalari",
+  "question": "1101 (ikkilik) önlikda neçaga teng?",
+  "options": [
+   "11",
+   "14",
+   "13",
+   "1 101"
+  ],
+  "correct": 2,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-06",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Ikkilik amallar",
+  "question": "11 (ikkilik) + 1 (ikkilik) neçaga teng (ikkilikda)?",
+  "options": [
+   "100",
+   "12",
+   "10",
+   "111"
+  ],
+  "correct": 0,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-07",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Axborot ölçovi",
+  "question": "1 kilobayt neça bayt?",
+  "options": [
+   "1 024",
+   "1 000 000",
+   "8",
+   "512"
+  ],
+  "correct": 0,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-08",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Kodlaş",
+  "question": "ASCII nima?",
+  "options": [
+   "Antivirus dasturi",
+   "Brauzer",
+   "Belgilarni kodlaş jadvali",
+   "Qurilma nomi"
+  ],
+  "correct": 2,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-09",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Dasturiy ta’minot",
+  "question": "Kompyuterni işga tuşirib, boşqaradigan dasturlar qaysi turga kiradi?",
+  "options": [
+   "Amaliy dasturlar",
+   "Öyinlar",
+   "Tizimli dasturlar",
+   "Viruslar"
+  ],
+  "correct": 2,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-10",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Antivirus",
+  "question": "Antivirus dasturi nima uçun kerak?",
+  "options": [
+   "Zararli dasturlarni aniqlab yöq qiliş uçun",
+   "Rasm çiziş uçun",
+   "Internet tezligini oşiriş uçun",
+   "Matn yoziş uçun"
+  ],
+  "correct": 0,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-11",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Internet",
+  "question": "Internet sahifalarini köriş dasturi qanday ataladi?",
+  "options": [
+   "Arxivator",
+   "Drayver",
+   "Translyator",
+   "Brauzer"
+  ],
+  "correct": 3,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-12",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Internet",
+  "question": "Elektron poçta manzilida albatta qaysi belgi böladi?",
+  "options": [
+   "#",
+   "&",
+   "%",
+   "@"
+  ],
+  "correct": 3,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-13",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Xavfsizlik",
+  "question": "Qaysi parol eng işonçli?",
+  "options": [
+   "M7k!qz29#Lp",
+   "123456",
+   "parol",
+   "2014"
+  ],
+  "correct": 0,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-14",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Dasturlar",
+  "question": "Fayllar hajmini kiçraytiriş uçun qanday dastur işlatiladi?",
+  "options": [
+   "Brauzer",
+   "Pleyer",
+   "Antivirus",
+   "Arxivator"
+  ],
+  "correct": 3,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-15",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "Algoritm",
+  "question": "Blok-sxemada romb şakli nimani bildiradi?",
+  "options": [
+   "Boşlaş",
+   "Şartni tekşiriş",
+   "Kiritiş",
+   "Hisoblaş"
+  ],
+  "correct": 1,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-16",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "TIMSS uslubi: algoritm",
+  "question": "Blok-sxemaga qarang. Natijada S neçaga teng böladi?",
+  "options": [
+   "10",
+   "24",
+   "20",
+   "48"
+  ],
+  "correct": 2,
+  "source": "7-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i7-1.png"
+  ]
+ },
+ {
+  "id": "i7-17",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "PISA uslubi: firibgarlik",
+  "question": "Telefonga «Siz yutuq yutdingiz, havolani bosing» degan xabar keldi. Töğri harakat qaysi?",
+  "options": [
+   "Karta raqamini kiritiş",
+   "Havolani bosmay, xabarni öçiriş",
+   "Döstlarga tarqatiş",
+   "Parolni yuboriş"
+  ],
+  "correct": 1,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-18",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "4 GB fleşkaga har biri 512 MB bölgan neçta film siğadi?",
+  "options": [
+   "4",
+   "2",
+   "128",
+   "8"
+  ],
+  "correct": 3,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-19",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "PISA uslubi: kodlaş",
+  "question": "Sinfda 30 öquvçi bor. Har biriga alohida kod beriş uçun kamida neça bit kerak?",
+  "options": [
+   "4",
+   "30",
+   "3",
+   "5"
+  ],
+  "correct": 3,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i7-20",
+  "subject": "Informatika",
+  "grade": 7,
+  "topic": "PISA uslubi: media savodxonlik",
+  "question": "Axborotning işonçliligini qanday tekşiriş töğri?",
+  "options": [
+   "Bir neça rasmiy manbadan solişitiriş",
+   "Sarlavhaga qarab işoniş",
+   "Eng köp ulaşilganiga işoniş",
+   "Tekşirmaslik"
+  ],
+  "correct": 0,
+  "source": "7-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-01",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "SMM",
+  "question": "SMM nimaning qisqartmasi?",
+  "options": [
+   "Social Media Marketing",
+   "System Memory Manager",
+   "Simple Mail Message",
+   "Site Map Menu"
+  ],
+  "correct": 0,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-02",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Ijtimoiy tarmoqlar",
+  "question": "Qaysi biri ijtimoiy tarmoq emas?",
+  "options": [
+   "Microsoft Word",
+   "Instagram",
+   "Facebook",
+   "Telegram"
+  ],
+  "correct": 0,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-03",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Telegram",
+  "question": "Telegramda bir tomonlama xabar tarqatiş uçun nima yaratiladi?",
+  "options": [
+   "Guruh",
+   "Maxfiy çat",
+   "Papka",
+   "Kanal"
+  ],
+  "correct": 3,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-04",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "YouTube",
+  "question": "YouTube asosan qanday kontent uçun möljallangan?",
+  "options": [
+   "Video",
+   "Elektron jadval",
+   "Arxiv",
+   "Antivirus"
+  ],
+  "correct": 0,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-05",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "LMS",
+  "question": "LMS nima?",
+  "options": [
+   "Video muharrir",
+   "Operatsion tizim",
+   "Poçta xizmati",
+   "Öqitişni boşqariş tizimi"
+  ],
+  "correct": 3,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-06",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Moodle",
+  "question": "Moodle nima uçun işlatiladi?",
+  "options": [
+   "Rasm tahrirlaş",
+   "Viruslarni yöqotiş",
+   "Masofaviy öquv kurslarini tashkil etiş",
+   "Musiqa yoziş"
+  ],
+  "correct": 2,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-07",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "WordPress",
+  "question": "WordPress nima?",
+  "options": [
+   "Matn muharriri",
+   "Grafik karta",
+   "Brauzer",
+   "Sayt yaratiş va boşqariş platformasi"
+  ],
+  "correct": 3,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-08",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Veb-sayt",
+  "question": "Veb-sahifa asosan qaysi til yordamida belgilanadi?",
+  "options": [
+   "ASCII",
+   "HTML",
+   "BIOS",
+   "USB"
+  ],
+  "correct": 1,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-09",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Veb-sayt",
+  "question": "HTML da eng katta sarlavha tegi qaysi?",
+  "options": [
+   "<h6>",
+   "<h1>",
+   "<p>",
+   "<title>"
+  ],
+  "correct": 1,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-10",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Veb-sayt",
+  "question": "HTML da abzats tegi qaysi?",
+  "options": [
+   "<br>",
+   "<a>",
+   "<img>",
+   "<p>"
+  ],
+  "correct": 3,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-11",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Veb-sayt",
+  "question": "Havola (link) yaratadigan teg qaysi?",
+  "options": [
+   "<img>",
+   "<ul>",
+   "<b>",
+   "<a>"
+  ],
+  "correct": 3,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-12",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Veb-dizayn",
+  "question": "CSS nima uçun işlatiladi?",
+  "options": [
+   "Ma’lumotni şifrlaş",
+   "Faylni siqiş",
+   "Sahifa körinişini bezaş",
+   "Elektron xat yuboriş"
+  ],
+  "correct": 2,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-13",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Internet",
+  "question": "Sayt manzili qanday ataladi?",
+  "options": [
+   "CPU",
+   "RAM",
+   "URL",
+   "PDF"
+  ],
+  "correct": 2,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-14",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "SMM",
+  "question": "SMMning afzalligi qaysi?",
+  "options": [
+   "İnternetsiz işlaydi",
+   "Köp auditoriyaga tez yetib boradi",
+   "Umuman vaqt talab qilmaydi",
+   "Hech qanday xavfi yöq"
+  ],
+  "correct": 1,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-15",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "Xavfsizlik",
+  "question": "Qaysi biri şaxsiy ma’lumot hisoblanadi?",
+  "options": [
+   "Pasport ma’lumotlari",
+   "Ob-havo",
+   "Alifbo",
+   "Köpaytiriş jadvali"
+  ],
+  "correct": 0,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-16",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "PISA uslubi: ma’lumot tahlili",
+  "question": "Jadvalga qarang. Qaysi postda yoqtirişlarning körişlarga nisbati eng yuqori?",
+  "options": [
+   "1-post",
+   "2-post",
+   "3-post",
+   "Hammasida teng"
+  ],
+  "correct": 1,
+  "source": "8-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i8-1.png"
+  ]
+ },
+ {
+  "id": "i8-17",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "TIMSS uslubi: jadval",
+  "question": "Jadvalga qarang. Uç postning jami körişlari neçta?",
+  "options": [
+   "1 300",
+   "1 550",
+   "1 150",
+   "77"
+  ],
+  "correct": 1,
+  "source": "8-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i8-1.png"
+  ]
+ },
+ {
+  "id": "i8-18",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "PISA uslubi: vaziyat",
+  "question": "Kimdir sizning nomingizdan soxta sahifa oçdi. Birinçi navbatda nima qiliş kerak?",
+  "options": [
+   "Unga parolingizni yuboriş",
+   "Javoban haqorat yoziş",
+   "Tarmoqqa şikoyat qilib, yaqinlarni ogohlantiriş",
+   "E’tibor bermaslik"
+  ],
+  "correct": 2,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-19",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "PISA uslubi: vosita tanlaş",
+  "question": "Maktab e’lonini barça ota-onalarga tez yetkaziş uçun eng qulay vosita qaysi?",
+  "options": [
+   "Bitta daftar",
+   "Bloknot fayli",
+   "Rasmiy Telegram kanali",
+   "Öçiq monitor"
+  ],
+  "correct": 2,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i8-20",
+  "subject": "Informatika",
+  "grade": 8,
+  "topic": "PISA uslubi: mualliflik",
+  "question": "Internetdan topilgan suratni saytga qöyişdan oldin nimani tekşiriş kerak?",
+  "options": [
+   "Undan foydalaniş huquqi bor-yöqligini",
+   "Faqat rangini",
+   "Faqat ölçamini",
+   "Fayl nomini"
+  ],
+  "correct": 0,
+  "source": "8-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-01",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Mantiq asoslari",
+  "question": "Mantiqiy amallar qaysi qatorda berilgan?",
+  "options": [
+   "VA, YOKI, EMAS",
+   "Qöşiş, ayiriş",
+   "Kiritiş, çiqariş",
+   "Nusxa, qöyiş"
+  ],
+  "correct": 0,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-02",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Mantiq asoslari",
+  "question": "«VA» amali qaçon rost böladi?",
+  "options": [
+   "Bittasi rost bölsa",
+   "Ikkalasi yolğon bölsa",
+   "Ikkala mulohaza rost bölganda",
+   "Har doim"
+  ],
+  "correct": 2,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-03",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Mantiq asoslari",
+  "question": "«YOKI» amali qaçon yolğon böladi?",
+  "options": [
+   "Bittasi yolğon bölsa",
+   "Ikkalasi rost bölsa",
+   "Hech qaçon",
+   "Ikkala mulohaza yolğon bölganda"
+  ],
+  "correct": 3,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-04",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Mantiq asoslari",
+  "question": "Rost mulohazaning inkori qanday böladi?",
+  "options": [
+   "Rost",
+   "Yolğon",
+   "Noaniq",
+   "0 va 1"
+  ],
+  "correct": 1,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-05",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Python",
+  "question": "Python tilida ekranga çiqariş operatori qaysi?",
+  "options": [
+   "input()",
+   "len()",
+   "print()",
+   "range()"
+  ],
+  "correct": 2,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-06",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Python",
+  "question": "Python tilida klaviaturadan ma’lumot qaysi funksiya bilan olinadi?",
+  "options": [
+   "print()",
+   "int()",
+   "str()",
+   "input()"
+  ],
+  "correct": 3,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-07",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Python",
+  "question": "print(7 // 2) natijasi nima?",
+  "options": [
+   "3",
+   "3,5",
+   "1",
+   "4"
+  ],
+  "correct": 0,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-08",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Python",
+  "question": "print(7 % 3) natijasi nima?",
+  "options": [
+   "2",
+   "1",
+   "2,33",
+   "4"
+  ],
+  "correct": 1,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-09",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Python",
+  "question": "print(2 ** 4) natijasi nima?",
+  "options": [
+   "8",
+   "16",
+   "6",
+   "24"
+  ],
+  "correct": 1,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-10",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Özgaruvçilar",
+  "question": "x = 5; x = x + 3; print(x) natijasi nima?",
+  "options": [
+   "5",
+   "3",
+   "53",
+   "8"
+  ],
+  "correct": 3,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-11",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Satrlar",
+  "question": "print(\"2\" + \"3\") natijasi nima?",
+  "options": [
+   "5",
+   "6",
+   "23",
+   "Xato"
+  ],
+  "correct": 2,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-12",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Tarmoqlaniş",
+  "question": "Qaysi biri şart operatori?",
+  "options": [
+   "for",
+   "print",
+   "def",
+   "if"
+  ],
+  "correct": 3,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-13",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Takrorlaniş",
+  "question": "for i in range(4): sikli neça marta bajariladi?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "1"
+  ],
+  "correct": 0,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-14",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Break operatori",
+  "question": "Siklni muddatidan oldin töxtatadigan operator qaysi?",
+  "options": [
+   "continue",
+   "break",
+   "else",
+   "pass"
+  ],
+  "correct": 1,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-15",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "Algoritm",
+  "question": "Algoritmni geometrik şakllar bilan tasvirlaş usuli qaysi?",
+  "options": [
+   "Blok-sxema",
+   "Jadval",
+   "Matn",
+   "Formula"
+  ],
+  "correct": 0,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-16",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "TIMSS uslubi: rostlik jadvali",
+  "question": "Jadvaldagi «A va B» ustuni yuqoridan pastga qanday töldiriladi?",
+  "options": [
+   "0, 1, 1, 1",
+   "1, 1, 1, 0",
+   "0, 0, 0, 1",
+   "1, 0, 0, 0"
+  ],
+  "correct": 2,
+  "source": "9-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i9-1.png"
+  ]
+ },
+ {
+  "id": "i9-17",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "TIMSS uslubi: algoritm",
+  "question": "Blok-sxemaga qarang. Ekranga qaysi son çiqadi?",
+  "options": [
+   "7",
+   "12",
+   "14",
+   "5"
+  ],
+  "correct": 2,
+  "source": "9-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i9-2.png"
+  ]
+ },
+ {
+  "id": "i9-18",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "PISA uslubi: dasturni tahlil qiliş",
+  "question": "s = 0; for i in range(1, 5): s = s + i. Sikldan söng s neçaga teng?",
+  "options": [
+   "15",
+   "10",
+   "4",
+   "5"
+  ],
+  "correct": 1,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-19",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "PISA uslubi: mantiqiy qaror",
+  "question": "Kinoteatrga 12 yoşdan katta YOKI kattalar bilan kelganlar kiritiladi. 10 yoşli bola onasi bilan keldi. Nima böladi?",
+  "options": [
+   "Kiritiladi",
+   "Kiritilmaydi",
+   "Faqat yolğiz kiradi",
+   "Aniqlab bölmaydi"
+  ],
+  "correct": 0,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i9-20",
+  "subject": "Informatika",
+  "grade": 9,
+  "topic": "PISA uslubi: masala yeçiş",
+  "question": "100 ta sondan eng kattasini topiş dasturida nima albatta kerak böladi?",
+  "options": [
+   "Faqat bitta print",
+   "Faqat rasm",
+   "Internet ulanişi",
+   "Sikl va solişitiriş şarti"
+  ],
+  "correct": 3,
+  "source": "9-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-01",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Tarmoqlar",
+  "question": "Kompyuterlarning bir binodagi tarmoği qanday ataladi?",
+  "options": [
+   "Global tarmoq (WAN)",
+   "Lokal tarmoq (LAN)",
+   "Internet-provayder",
+   "Bulut"
+  ],
+  "correct": 1,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-02",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Tarmoqlar",
+  "question": "Har bir qurilmaning tarmoqdagi raqamli manzili nima?",
+  "options": [
+   "IP-manzil",
+   "URL-kod",
+   "PIN",
+   "BIOS"
+  ],
+  "correct": 0,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-03",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Tarmoqlar",
+  "question": "DNS nima vazifani bajaradi?",
+  "options": [
+   "Viruslarni öçiradi",
+   "Faylni siqadi",
+   "Rasm çizadi",
+   "Domen nomini IP-manzilga aylantiradi"
+  ],
+  "correct": 3,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-04",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Internet",
+  "question": "HTTPS dagi «S» harfi nimani bildiradi?",
+  "options": [
+   "Tezkor",
+   "Statik",
+   "Himoyalangan (şifrlangan) ulaniş",
+   "Sinov"
+  ],
+  "correct": 2,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-05",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Elektron jadval",
+  "question": "Excelda formula qaysi belgi bilan boşlanadi?",
+  "options": [
+   "#",
+   "=",
+   "$",
+   "&"
+  ],
+  "correct": 1,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-06",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Elektron jadval",
+  "question": "Excelda A1 dan A5 gaça yiğindi formulasi qaysi?",
+  "options": [
+   "=SUM(A1:A5)",
+   "=SUM(A1;A5;5)",
+   "=A1:A5",
+   "=MAX(A1:A5)"
+  ],
+  "correct": 0,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-07",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Elektron jadval",
+  "question": "Örtaça qiymatni hisoblaydigan funksiya qaysi?",
+  "options": [
+   "COUNT",
+   "MIN",
+   "IF",
+   "AVERAGE"
+  ],
+  "correct": 3,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-08",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Elektron jadval",
+  "question": "$A$1 körinişidagi manzil qanday ataladi?",
+  "options": [
+   "Nisbiy manzil",
+   "Aralaş manzil",
+   "Tarmoq manzili",
+   "Absolyut manzil"
+  ],
+  "correct": 3,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-09",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Ma’lumotlar bazasi",
+  "question": "Ma’lumotlar bazasini boşqariş dasturi qaysi?",
+  "options": [
+   "Paint",
+   "Pleyer",
+   "Arxivator",
+   "Access"
+  ],
+  "correct": 3,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-10",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Ma’lumotlar bazasi",
+  "question": "Jadvaldagi har bir yozuvni yagona aniqlaydigan maydon nima?",
+  "options": [
+   "Birlamçi kalit",
+   "Sarlavha",
+   "Filtr",
+   "Hisobot"
+  ],
+  "correct": 0,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-11",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Ma’lumotlar bazasi",
+  "question": "Bazadan şart böyiça ma’lumot tanlab oliş nima deb ataladi?",
+  "options": [
+   "Formatlaş",
+   "Arxivlaş",
+   "Sörov",
+   "Kodlaş"
+  ],
+  "correct": 2,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-12",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Axborot xavfsizligi",
+  "question": "Ikki bosqiçli tasdiqlaş nima beradi?",
+  "options": [
+   "Internetni tezlaştiradi",
+   "Akkaunt himoyasini kuçaytiradi",
+   "Xotirani kengaytiradi",
+   "Parolni bekor qiladi"
+  ],
+  "correct": 1,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-13",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Axborot xavfsizligi",
+  "question": "Soxta sayt orqali parolni öğirlaş qanday ataladi?",
+  "options": [
+   "Defragmentatsiya",
+   "Keşlaş",
+   "Fişing",
+   "Arxivlaş"
+  ],
+  "correct": 2,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-14",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Axborot xavfsizligi",
+  "question": "Ma’lumot yöqolişining oldini oliş uçun nima qiliş kerak?",
+  "options": [
+   "Parolni köpçilikka aytiş",
+   "Antivirusni öçiriş",
+   "Zaxira nusxa yaratiş",
+   "Faylni nomsiz saqlaş"
+  ],
+  "correct": 2,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-15",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "Sanoq sistemalari",
+  "question": "16 lik sanoq sistemasidagi F önlikda neçaga teng?",
+  "options": [
+   "16",
+   "14",
+   "15",
+   "6"
+  ],
+  "correct": 2,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-16",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "TIMSS uslubi: elektron jadval",
+  "question": "Jadvalga qarang. C2 katakka =SUM(B2:B4) yozilsa, natija neça böladi?",
+  "options": [
+   "80",
+   "90",
+   "160",
+   "240"
+  ],
+  "correct": 3,
+  "source": "10-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i10-1.png"
+  ]
+ },
+ {
+  "id": "i10-17",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "PISA uslubi: elektron jadval",
+  "question": "Jadvalga qarang. =AVERAGE(B2:B4) natijasi neçaga teng?",
+  "options": [
+   "70",
+   "80",
+   "90",
+   "240"
+  ],
+  "correct": 1,
+  "source": "10-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i10-1.png"
+  ]
+ },
+ {
+  "id": "i10-18",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "PISA uslubi: hisoblaş",
+  "question": "Internet tezligi 8 Mbit/s. 60 MB faylni yuklab oliş uçun taxminan neça sekund kerak?",
+  "options": [
+   "60",
+   "8",
+   "480",
+   "7,5"
+  ],
+  "correct": 0,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-19",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "PISA uslubi: vosita tanlaş",
+  "question": "Sinf rahbari öquvçilar baholarini saralab, diagramma çizmoqçi. Qaysi dastur eng qulay?",
+  "options": [
+   "Excel",
+   "Paint",
+   "Bloknot",
+   "Brauzer tarixi"
+  ],
+  "correct": 0,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i10-20",
+  "subject": "Informatika",
+  "grade": 10,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Umumiy Wi-Fi tarmoğida nima qiliş xavfli?",
+  "options": [
+   "Ob-havoni köriş",
+   "Bank parolini kiritiş",
+   "Xaritaga qaraş",
+   "Soatni tekşiriş"
+  ],
+  "correct": 1,
+  "source": "10-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-01",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Sun’iy intellekt",
+  "question": "Sun’iy intellekt nima?",
+  "options": [
+   "Inson aqliga xos vazifalarni bajaradigan tizimlar",
+   "Faqat kalkulyator",
+   "Kompyuter korpusi",
+   "Internet kabeli"
+  ],
+  "correct": 0,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-02",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Sun’iy intellekt",
+  "question": "Maşinali öqitiş (machine learning) nimaga asoslanadi?",
+  "options": [
+   "Qöl bilan çizişga",
+   "Faqat tasodifga",
+   "Printerga",
+   "Ma’lumotlardan qonuniyat örganişga"
+  ],
+  "correct": 3,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-03",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Sun’iy intellekt",
+  "question": "Sun’iy intellekt bergan javobni nima qiliş kerak?",
+  "options": [
+   "Darhol haqiqat deb oliş",
+   "Hammaga tarqatiş",
+   "Işonçli manbadan tekşiriş",
+   "Hech qaçon öqimaslik"
+  ],
+  "correct": 2,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-04",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Bulut texnologiyalari",
+  "question": "Bulutli xizmatning afzalligi nima?",
+  "options": [
+   "İnternet kerak emas",
+   "Parol kerak emas",
+   "Fayl öçib ketmaydi, deb kafolatlanadi",
+   "Faylga istalgan qurilmadan kiriş mumkin"
+  ],
+  "correct": 3,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-05",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Veb-texnologiyalar",
+  "question": "Veb-sahifaning tuzilmasini qaysi til belgilaydi?",
+  "options": [
+   "SQL",
+   "FTP",
+   "SMTP",
+   "HTML"
+  ],
+  "correct": 3,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-06",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Veb-texnologiyalar",
+  "question": "Veb-sahifada interaktivlik uçun brauzerda işlaydigan til qaysi?",
+  "options": [
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "PDF"
+  ],
+  "correct": 0,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-07",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Ma’lumotlar bazasi",
+  "question": "Ma’lumotlar bazasiga sörov yoziş tili qaysi?",
+  "options": [
+   "CSS",
+   "SQL",
+   "HTML",
+   "XML"
+  ],
+  "correct": 1,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-08",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Axborot xavfsizligi",
+  "question": "Şifrlaş nima uçun kerak?",
+  "options": [
+   "Ma’lumotni begonalardan himoyalaş uçun",
+   "Faylni kattalaştiriş uçun",
+   "Ekranni yoritiş uçun",
+   "Qoğozni tejaş uçun"
+  ],
+  "correct": 0,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-09",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Elektron hukumat",
+  "question": "Elektron raqamli imzo nima uçun xizmat qiladi?",
+  "options": [
+   "Hujjatni bezaş",
+   "Internetni tezlaştiriş",
+   "Hujjat muallifi va butunligini tasdiqlaş",
+   "Virus yaratiş"
+  ],
+  "correct": 2,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-10",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Elektron hukumat",
+  "question": "Özbekistonda davlat xizmatlarining yagona interaktiv portali qaysi?",
+  "options": [
+   "google.com",
+   "youtube.com",
+   "my.gov.uz",
+   "wikipedia.org"
+  ],
+  "correct": 2,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-11",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "IoT",
+  "question": "Buyumlar interneti (IoT) misoli qaysi?",
+  "options": [
+   "Qoğoz daftar",
+   "Telefon orqali boşqariladigan aqlli çiroq",
+   "Oddiy qalam",
+   "Bosma kitob"
+  ],
+  "correct": 1,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-12",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Zamonaviy texnologiyalar",
+  "question": "3D printer nima qiladi?",
+  "options": [
+   "Hajmli buyum yasaydi",
+   "Faqat matn çop etadi",
+   "Ovoz yozadi",
+   "Internet tarqatadi"
+  ],
+  "correct": 0,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-13",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Dasturlaş",
+  "question": "Python: a = [3, 8, 1]; print(max(a)) natijasi nima?",
+  "options": [
+   "3",
+   "1",
+   "8",
+   "12"
+  ],
+  "correct": 2,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-14",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Dasturlaş",
+  "question": "Python: len(\"maktab\") natijasi nima?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "1"
+  ],
+  "correct": 1,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-15",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "Axborot ölçovi",
+  "question": "2⁸ xil qiymatni kodlaydigan birlik qaysi?",
+  "options": [
+   "1 bit",
+   "1 bayt",
+   "1 kilobayt",
+   "4 bit"
+  ],
+  "correct": 1,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-16",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "TIMSS uslubi: sörov",
+  "question": "Jadvalga qarang. «Sinf = 11 VA Ball > 70» şartiga kim mos keladi?",
+  "options": [
+   "Malika va Sardor",
+   "Aziz va Nilufar",
+   "Sardor",
+   "Malika"
+  ],
+  "correct": 3,
+  "source": "11-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i11-1.png"
+  ]
+ },
+ {
+  "id": "i11-17",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "PISA uslubi: ma’lumot tahlili",
+  "question": "Jadvalga qarang. Ball böyiça kamayiş tartibida saralanganda ikkinçi örinda kim turadi?",
+  "options": [
+   "Nilufar",
+   "Malika",
+   "Aziz",
+   "Sardor"
+  ],
+  "correct": 0,
+  "source": "11-sinf informatika dasturi asosida",
+  "images": [
+   "assets/q/i11-1.png"
+  ]
+ },
+ {
+  "id": "i11-18",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "PISA uslubi: raqamli etika",
+  "question": "Döstingizning şaxsiy suratini uning roziligisiz tarmoqqa joylaş qanday baholanadi?",
+  "options": [
+   "Oddiy hazil",
+   "Foydali iş",
+   "Majburiy vazifa",
+   "Şaxsiy hayot daxlsizligini buziş"
+  ],
+  "correct": 3,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-19",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "PISA uslubi: raqamli etika",
+  "question": "Referatni töliq sun’iy intellektga yozdirib, «özim yozdim» deb topşiriş nimaga kiradi?",
+  "options": [
+   "Ijodiy izlanişga",
+   "Akademik halollikni buzişga",
+   "Dasturlaşga",
+   "Ma’lumotni himoyalaşga"
+  ],
+  "correct": 1,
+  "source": "11-sinf informatika dasturi asosida"
+ },
+ {
+  "id": "i11-20",
+  "subject": "Informatika",
+  "grade": 11,
+  "topic": "PISA uslubi: onlayn xavfsizlik",
+  "question": "Onlayn dökondagi narx boşqa saytlardan juda arzon va oldindan tölov söralyapti. Eng oqilona yöl?",
+  "options": [
+   "Darhol tölaş",
+   "Karta parolini yuboriş",
+   "Sotuvçi işonçliligini tekşirmaguncha tölamaslik",
+   "SMS kodni aytiş"
+  ],
+  "correct": 2,
+  "source": "11-sinf informatika dasturi asosida"
  }
 ]
