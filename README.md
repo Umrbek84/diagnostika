@@ -18,3 +18,7 @@
    - **Nomi (Host):** `diagnostika`
    - **Qiymati (Target):** `<github-username>.github.io`
 5. GitHub Pages sozlamasida **Custom domain** maydoniga `diagnostika.umamatov.uz` yozib saqlang va **Enforce HTTPS** ni yoqing.
+
+## Fayllar
+- `index.html` — öquvçi testi (`data/questions.json`: subject, grade, topic, question, options, correct)
+- `tahlil.html` — maktab/sinf/fan kesimida tahlil

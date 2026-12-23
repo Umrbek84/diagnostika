@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnostika tahlili — Qöşköpir tumani taʼlim bölimi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="tahlil.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">QT</div>
+        <div>
+          <p class="brand-sub">Qöşköpir tumani taʼlim bölimi • 324-sonli buyruq ijrosi</p>
+          <h1>4–11-sinf öquvçilari diagnostika tahlili</h1>
+        </div>
+      </div>
+      <div class="topbar-actions no-print">
+        <a class="btn btn-ghost" href="index.html">← Test sahifasi</a>
+        <button id="btnDemo" class="btn btn-ghost" title="Namuna maʼlumotlar bilan sinab köriş">
+          Namuna maʼlumot
+        </button>
+        <button id="btnTemplate" class="btn btn-ghost" title="Excel şablonini yuklab oliş">
+          Şablon (.xlsx)
+        </button>
+        <label class="btn btn-outline file-label" title="Excel yoki CSV fayldan yuklaş">
+          Exceldan yuklaş
+          <input id="fileInput" type="file" accept=".xlsx,.xls,.csv" hidden />
+        </label>
+        <button id="btnOpenAdd" class="btn btn-primary">+ Natija kiritiş</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Buyruq eslatmasi -->
+    <section class="banner">
+      <div class="banner-item">
+        <span class="dot dot-blue"></span>
+        <span><strong>Boşlanğiç diagnostika:</strong> 2027-yil 25-yanvargaça</span>
+      </div>
+      <div class="banner-item">
+        <span class="dot dot-amber"></span>
+        <span><strong>Qöşimça maşğulotlar:</strong> fevral–may (UrDPI bilan)</span>
+      </div>
+      <div class="banner-item">
+        <span class="dot dot-green"></span>
+        <span><strong>Yakuniy diagnostika:</strong> 2027-yil 20-maygaça</span>
+      </div>
+      <div class="banner-item">
+        <span class="dot dot-purple"></span>
+        <span><strong>Asosiy maktablar:</strong> 27-maktab, 51-maktab</span>
+      </div>
+    </section>
+
+    <!-- Filtrlar -->
+    <section class="card filters-card no-print">
+      <div class="filters-grid">
+        <div class="field">
+          <label for="filterSchool">Maktab</label>
+          <select id="filterSchool">
+            <option value="ALL">Barça maktablar</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filterStage">Diagnostika bosqiçi</label>
+          <select id="filterStage">
+            <option value="compare">Taqqoslaş (Boşlanğiç ↔ Yakuniy)</option>
+            <option value="boshlangich">Boşlanğiç diagnostika</option>
+            <option value="yakuniy">Yakuniy diagnostika</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filterGrade">Sinf</label>
+          <select id="filterGrade">
+            <option value="ALL">Barça sinflar (4–11)</option>
+            <option value="4">4-sinf</option>
+            <option value="5">5-sinf</option>
+            <option value="6">6-sinf</option>
+            <option value="7">7-sinf</option>
+            <option value="8">8-sinf</option>
+            <option value="9">9-sinf</option>
+            <option value="10">10-sinf</option>
+            <option value="11">11-sinf</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filterSubject">Fan</label>
+          <select id="filterSubject">
+            <option value="ALL">Barça fanlar</option>
+          </select>
+        </div>
+      </div>
+      <div class="filters-footer">
+        <span id="recordCount" class="muted">0 ta yozuv mavjud</span>
+        <div class="export-actions">
+          <button id="btnExportExcel" class="btn btn-success btn-sm">Excelga eksport</button>
+          <button id="btnPrint" class="btn btn-outline btn-sm">Çop etiş (A4)</button>
+          <button id="btnClear" class="btn btn-danger-ghost btn-sm">Tozalaş</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chop etish sarlavhasi -->
+    <div class="print-only print-header">
+      <h2>Qöşköpir tumani taʼlim bölimi — 4–11-sinf öquvçilari diagnostika tahlili</h2>
+      <p id="printMeta"></p>
+    </div>
+
+    <!-- KPI kartalar -->
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <p class="kpi-label">Qatnaşgan öquvçilar</p>
+        <h2 id="kpiStudents" class="kpi-value">0</h2>
+        <p id="kpiStudentsSub" class="kpi-sub">Jami qamrov</p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Örtaça ball (100 ballik)</p>
+        <h2 id="kpiAvgScore" class="kpi-value">0,0</h2>
+        <p id="kpiAvgScoreSub" class="kpi-sub">Barça fanlar böyiça</p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Özlaştiriş (56+ ball)</p>
+        <h2 id="kpiPassRate" class="kpi-value">0,0%</h2>
+        <p id="kpiPassRateSub" class="kpi-sub">Minimal talab bajarilişi</p>
+      </article>
+      <article class="kpi-card">
+        <p class="kpi-label">Sifat körsatkiçi (71+ ball)</p>
+        <h2 id="kpiQualityRate" class="kpi-value">0,0%</h2>
+        <p id="kpiQualityRateSub" class="kpi-sub">Yaxşi va aʼlo natija uluşi</p>
+      </article>
+    </section>
+
+    <!-- Grafiklar -->
+    <section class="charts-grid">
+      <article class="card">
+        <div class="card-head">
+          <h3>Maktablar kesimida örtaça natija</h3>
+          <span class="tag">Maktab tahlili</span>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="schoolChart"></canvas>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-head">
+          <h3>Sinflar kesimida dinamika (4–11-sinf)</h3>
+          <span class="tag">Sinf tahlili</span>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="gradeChart"></canvas>
+        </div>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h3>Fanlar kesimida örtaça ball va ösiş</h3>
+        <span class="tag">Fan tahlili</span>
+      </div>
+      <div class="chart-wrap chart-wrap-wide">
+        <canvas id="subjectChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Jadvallar -->
+    <section class="card">
+      <div class="card-head">
+        <h3>1. Maktablar kesimida yiğma jadval</h3>
+        <span class="tag">Boşlanğiç ↔ Yakuniy</span>
+      </div>
+      <div class="table-wrap">
+        <table id="schoolTable">
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Maktab</th>
+              <th>Öquvçi soni</th>
+              <th>Boşlanğiç örtaça</th>
+              <th>Yakuniy örtaça</th>
+              <th>Farq (ösiş)</th>
+              <th>Özlaştiriş (56+)</th>
+              <th>Sifat (71+)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h3>2. Sinflar kesimida tahlil jadvali</h3>
+        <span class="tag">4–11-sinflar</span>
+      </div>
+      <div class="table-wrap">
+        <table id="gradeTable">
+          <thead>
+            <tr>
+              <th>Sinf</th>
+              <th>Öquvçi soni</th>
+              <th>Boşlanğiç örtaça</th>
+              <th>Yakuniy örtaça</th>
+              <th>Farq (ösiş)</th>
+              <th>Özlaştiriş (56+)</th>
+              <th>Sifat (71+)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h3>3. Fanlar kesimida tahlil jadvali</h3>
+        <span class="tag">Asosiy fanlar</span>
+      </div>
+      <div class="table-wrap">
+        <table id="subjectTable">
+          <thead>
+            <tr>
+              <th>Fan nomi</th>
+              <th>Öquvçi soni</th>
+              <th>Boşlanğiç örtaça</th>
+              <th>Yakuniy örtaça</th>
+              <th>Farq (ösiş)</th>
+              <th>Özlaştiriş (56+)</th>
+              <th>Sifat (71+)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <span>Qöşköpir tumani taʼlim bölimi • diagnostika.umamatov.uz</span>
+      <span>Maʼlumotlar brauzerda mahalliy saqlanadi</span>
+    </div>
+  </footer>
+
+  <!-- Natija qo'shish modali -->
+  <div id="addModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modalTitle">Diagnostika natijasini kiritiş</h3>
+        <button id="btnCloseModal" class="icon-btn" aria-label="Yopiş">&times;</button>
+      </div>
+      <form id="addForm" class="modal-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="inpSchool">Maktab</label>
+            <input id="inpSchool" list="schoolSuggestions" placeholder="Masalan: 51-maktab" required />
+            <datalist id="schoolSuggestions">
+              <option value="27-maktab"></option>
+              <option value="51-maktab"></option>
+            </datalist>
+          </div>
+          <div class="field">
+            <label for="inpStage">Bosqiç</label>
+            <select id="inpStage" required>
+              <option value="boshlangich">Boşlanğiç (25-yanvargaça)</option>
+              <option value="yakuniy">Yakuniy (20-maygaça)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="inpGrade">Sinf</label>
+            <select id="inpGrade" required>
+              <option value="4">4-sinf</option>
+              <option value="5">5-sinf</option>
+              <option value="6">6-sinf</option>
+              <option value="7">7-sinf</option>
+              <option value="8">8-sinf</option>
+              <option value="9">9-sinf</option>
+              <option value="10">10-sinf</option>
+              <option value="11">11-sinf</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="inpSubject">Fan</label>
+            <select id="inpSubject" required></select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="inpStudents">Qatnaşgan öquvçi soni</label>
+            <input id="inpStudents" type="number" min="1" max="500" value="25" required />
+          </div>
+          <div class="field">
+            <label for="inpAvg">Örtaça ball (0–100)</label>
+            <input id="inpAvg" type="number" min="0" max="100" step="0.1" value="62.5" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="inpPassCount">56+ ball olganlar soni</label>
+            <input id="inpPassCount" type="number" min="0" max="500" value="18" required />
+          </div>
+          <div class="field">
+            <label for="inpQualityCount">71+ ball olganlar soni</label>
+            <input id="inpQualityCount" type="number" min="0" max="500" value="8" required />
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="btnCancelModal" class="btn btn-ghost">Bekor qiliş</button>
+          <button type="submit" class="btn btn-primary">Saqlaş</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="tahlil.js"></script>
+</body>
+</html>
