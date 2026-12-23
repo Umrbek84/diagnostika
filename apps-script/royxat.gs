@@ -6,6 +6,12 @@ function doGet(e) {
   if (p.tur === 'holat') return out_({ ok: true, status: s.ochiq ? 'Ochiq' : 'Yopiq', notice: s.elon });
   if (!s.ochiq) return out_({ ok: false, yopiq: true, error: 'Test tizimi yopiq' });
 
+  var names = varaq_('Royxat').getDataRange().getDisplayValues()
+    .filter(function (r) { return r[0] === p.school && r[1] === p.klass; })
+    .map(function (r) { return r[2]; });
+  // ismlar röyxati PINʼsiz, faqat holat Ochiq bölganda beriladi
+  if (p.tur === 'royxat') return out_({ ok: true, names: names });
+
   var cache = CacheService.getScriptCache(), key = 'xato|' + p.school + '|' + p.klass;
   var fails = Number(cache.get(key) || 0);
   if (fails >= 40) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
@@ -14,10 +20,6 @@ function doGet(e) {
     cache.put(key, String(fails + 1), 600);
     return out_({ ok: false, error: 'PIN-kod notöğri' });
   }
-  var names = varaq_('Royxat').getDataRange().getDisplayValues()
-    .filter(function (r) { return r[0] === p.school && r[1] === p.klass; })
-    .map(function (r) { return r[2]; });
-  if (p.tur === 'royxat') return out_({ ok: true, names: names });
 
   if (p.tur === 'kirish') {
     if (names.indexOf(p.name) < 0) return out_({ ok: false, error: 'Siz röyxatda topilmadingiz' });

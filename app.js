@@ -270,7 +270,6 @@
       if (list.includes(prev)) $('gateSubject').value = prev;
       loadRoster();
     });
-    $('gatePin').addEventListener('input', loadRoster);
     $('gateSubject').addEventListener('change', onGateSubjectChange);
     $('entryForm').addEventListener('submit', onEntrySubmit);
     $('subjectSearch')?.addEventListener('input', renderSubjectsGrid);
@@ -615,18 +614,18 @@
 
   async function loadRoster() {
     if (!CFG.rosterUrl) return;
-    const school = $('gateSchool').value, klass = $('gateGrade').value, pin = $('gatePin').value.trim();
+    const school = $('gateSchool').value, klass = $('gateGrade').value;
     const sel = $('gateTeacher');
-    const key = `${school}|${klass}|${pin}`;
+    const key = `${school}|${klass}`;
     if (key === rosterKey) return;
     rosterKey = key;
     const hint = (t) => { sel.innerHTML = `<option value="">${esc(t)}</option>`; };
-    if (!school || !klass || pin.length < 4) return hint('Avval sinf va PIN-kodni kiriting');
+    if (!school || !klass) return hint('Avval maktab va sinfni tanlang');
     hint('Röyxat yuklanmoqda...');
     try {
-      const data = await api({ tur: 'royxat', school, klass, pin });
+      const data = await api({ tur: 'royxat', school, klass });
       if (key !== rosterKey) return;
-      if (!data.ok) { rosterKey = ''; return hint(data.error || 'PIN-kod notöğri'); }
+      if (!data.ok) { rosterKey = ''; return hint(data.error || 'Röyxat yuklanmadi'); }
       sel.innerHTML = '<option value="">Ism-familiyangizni tanlang...</option>' +
         data.names.map((n) => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
     } catch (e) {
@@ -641,14 +640,13 @@
     const pinField = $('gatePin').closest('.field');
     const nameField = $('gateTeacher').closest('.field');
     const subjectField = $('gateSubject').closest('.field');
-    subjectField.parentNode.insertBefore(pinField, subjectField);
     subjectField.parentNode.insertBefore(nameField, subjectField);
-    pinField.querySelector('label span').textContent = '3. PIN-kod';
-    nameField.querySelector('label span').textContent = '4. Ism-familiya';
-    subjectField.querySelector('label span').textContent = '5. Fan';
+    pinField.querySelector('label span').textContent = '5. PIN-kod';
+    nameField.querySelector('label span').textContent = '3. Ism-familiya';
+    subjectField.querySelector('label span').textContent = '4. Fan';
     $('gateTeacher').style.display = 'block';
     $('gateTeacherInput').style.display = 'none';
-    $('gateTeacher').innerHTML = '<option value="">Avval sinf va PIN-kodni kiriting</option>';
+    $('gateTeacher').innerHTML = '<option value="">Avval maktab va sinfni tanlang</option>';
     $('gateHintNote').textContent = 'PIN-kodni öqituvçidan oling.';
   }
 
