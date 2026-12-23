@@ -94,7 +94,9 @@
     const root = $('report');
     if (!DN.ready()) { root.innerHTML = ''; return; }
     const fs = $('fSchool'), fk = $('fClass'), ff = $('fSubject');
-    const roster = DN.roster(), all = lowest(DN.results());
+    const roster = DN.roster(), res = DN.results(), fb = $('fStage');
+    if (!fb.dataset.picked) fb.value = res.some((r) => DN.stage(r.ts) === 'yakuniy') ? 'yakuniy' : 'boshlangich';
+    const all = lowest(res.filter((r) => DN.stage(r.ts) === fb.value));
     const fill = (el, first, items) => { const v = el.value; el.innerHTML = `<option value="">${first}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join(''); el.value = items.includes(v) ? v : ''; };
     const schools = CFG.schools || [...new Set(roster.map((r) => r.school))];
     fill(fs, 'Barça maktablar', schools);
@@ -148,7 +150,8 @@
   DN.gate($('gate'));
   DN.onChange(() => { $('filters').hidden = !DN.ready(); render(); });
   $('filters').hidden = !DN.ready();
-  ['fSchool', 'fClass', 'fSubject'].forEach((id) => $(id).addEventListener('change', render));
+  $('fStage').addEventListener('change', () => { $('fStage').dataset.picked = '1'; });
+  ['fStage', 'fSchool', 'fClass', 'fSubject'].forEach((id) => $(id).addEventListener('change', render));
   $('btnPrint').addEventListener('click', () => { document.querySelectorAll('details').forEach((d) => (d.open = true)); window.print(); });
   const theme = () => { try { return localStorage.getItem('diag_theme_v1'); } catch (_) { return null; } };
   const apply = (t) => { if (t) document.documentElement.setAttribute('data-theme', t); };

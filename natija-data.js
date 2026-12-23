@@ -57,8 +57,9 @@
         ['Matematika', 'Ona tili', 'Xorijiy til'].forEach((fan, fi) => {
           const base = [0.62, 0.74, 0.5][fi] + (si ? 0.08 : 0) + (rnd() - 0.5) * 0.5 - (parseInt(klass, 10) % 3) * 0.05;
           const mavzular = ['1-mavzu', '2-mavzu', '3-mavzu', '4-mavzu'].map((t, k) => [`${fan}: namuna ${t}`, Math.round(5 * Math.min(1, Math.max(0, base + (k - 1.5) * 0.08 + (rnd() - 0.5) * 0.4))), 5]);
-          const togri = mavzular.reduce((s, m) => s + m[1], 0);
-          natijalar.push({ id: `d${natijalar.length}`, vaqt: '23.12.2026 10:00', maktab: school, sinf: klass, fan, ism: name, togri, jami: 20, foiz: togri * 5, javobsiz: 0, sarf: '12:00', chiqish: 0, mavzular });
+          const yoz = (vaqt, mz) => { const t = mz.reduce((s, m) => s + m[1], 0); natijalar.push({ id: `d${natijalar.length}`, vaqt, maktab: school, sinf: klass, fan, ism: name, togri: t, jami: 20, foiz: t * 5, javobsiz: 0, sarf: '12:00', chiqish: 0, mavzular: mz }); };
+          yoz('20.01.2027 10:00', mavzular);
+          yoz('15.05.2027 10:00', mavzular.map(([t, c, n]) => [t, Math.min(n, c + (rnd() < 0.55 ? 1 : 0)), n]));
         });
       }
     }));
@@ -103,8 +104,11 @@
   setInterval(() => { if (!document.hidden) refresh(); }, 30000);
   refresh();
 
+  // 2027-yil apreldan boşlab topşirilgan test yakuniy diagnostika hisoblanadi
+  const stage = (ts) => (ts >= new Date(2027, 3, 1).getTime() ? 'yakuniy' : 'boshlangich');
+
   window.DN = {
-    gate, refresh, loadDemo,
+    gate, refresh, loadDemo, stage,
     onChange: (f) => subs.push(f),
     ready: () => !!data,
     results: () => (data ? data.natijalar.map(toRecord).sort((a, b) => b.ts - a.ts) : []),
