@@ -55,6 +55,7 @@
     const hash = location.hash.slice(1);
     if (!state.exam.active && (hash === 'monitoring' || hash === 'davomat')) switchView(hash);
     await syncRemoteSheets();
+    syncHolat();
     renderAll();
   });
 
@@ -419,11 +420,12 @@
     ex.active = false;
     localStorage.removeItem(KEYS.session);
     applyExamBlurMask(false);
-    setTeacherBlocked(ex.school, ex.subject, ex.teacher, true);
+    if (!CFG.rosterUrl) setTeacherBlocked(ex.school, ex.subject, ex.teacher, true);
+    else $('unlockMasterPin').closest('div').parentElement.hidden = true;
     sendBlockToSheet(ex);
 
     if ($('blockedReasonText')) {
-      $('blockedReasonText').textContent = `${ex.teacher} (${ex.school}) — test maydonidan 4 marta çiqilgani sababli urinış 0 ball bilan bloklandi.`;
+      $('blockedReasonText').textContent = `${ex.teacher} (${ex.school}) — test maydonidan 4 marta çiqilgani sababli urinış 0 ball bilan bloklandi.${CFG.rosterUrl ? ' Qayta ruxsatni masʼul xodim beradi.' : ''}`;
     }
     switchView('blocked');
   }
@@ -532,7 +534,7 @@
     $('statusPill').classList.toggle('closed', !isOpen);
     $('statusText').textContent = isOpen ? 'OCHIQ' : 'YOPIQ';
     if (!isOpen) {
-      showGateAlert('Test tizimi hozirda yopiq. Faqat masʼul xodim kodi orqali kiriş mumkin.');
+      showGateAlert(CFG.rosterUrl ? 'Test tizimi hozirda yopiq.' : 'Test tizimi hozirda yopiq. Faqat masʼul xodim kodi orqali kiriş mumkin.');
     } else {
       showGateAlert('');
     }
@@ -579,7 +581,29 @@
     setupRosterFields();
   }
 
-  // Sinf röyxati: ism-familiyalar faqat sinf kodi töğri bölsa serverdan keladi
+  // Holat, PIN, röyxat va bloklar Google Sheetda (Apps Script orqali)
+  async function api(params) {
+    const q = new URLSearchParams(params);
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 15000);
+    try {
+      return await (await fetch(`${CFG.rosterUrl}?${q}`, { signal: ctl.signal, cache: 'no-store' })).json();
+    } finally {
+      clearTimeout(t);
+    }
+  }
+
+  async function syncHolat() {
+    if (!CFG.rosterUrl) return;
+    try {
+      const j = await api({ tur: 'holat' });
+      if (!j.ok) return;
+      state.remote.status = j.status;
+      state.remote.notice = j.notice;
+      renderAll();
+    } catch (_) {}
+  }
+
   let rosterKey = '';
   function fillClasses() {
     const list = (CFG.classes || {})[$('gateSchool').value] || [];
@@ -591,19 +615,18 @@
 
   async function loadRoster() {
     if (!CFG.rosterUrl) return;
-    const school = $('gateSchool').value, klass = $('gateGrade').value, code = $('gatePin').value.trim();
+    const school = $('gateSchool').value, klass = $('gateGrade').value, pin = $('gatePin').value.trim();
     const sel = $('gateTeacher');
-    const key = `${school}|${klass}|${code}`;
+    const key = `${school}|${klass}|${pin}`;
     if (key === rosterKey) return;
     rosterKey = key;
-    const hint = (t) => { sel.innerHTML = `<option value="">${t}</option>`; };
-    if (!school || !klass || code.length !== 6) return hint('Avval sinf va 6 raqamli sinf kodini kiriting');
+    const hint = (t) => { sel.innerHTML = `<option value="">${esc(t)}</option>`; };
+    if (!school || !klass || pin.length < 4) return hint('Avval sinf va PIN-kodni kiriting');
     hint('Röyxat yuklanmoqda...');
     try {
-      const q = new URLSearchParams({ school, klass, code });
-      const data = await (await fetch(`${CFG.rosterUrl}?${q}`)).json();
+      const data = await api({ tur: 'royxat', school, klass, pin });
       if (key !== rosterKey) return;
-      if (!data.ok) return hint(data.error || 'Sinf kodi notöğri');
+      if (!data.ok) { rosterKey = ''; return hint(data.error || 'PIN-kod notöğri'); }
       sel.innerHTML = '<option value="">Ism-familiyangizni tanlang...</option>' +
         data.names.map((n) => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
     } catch (e) {
@@ -617,13 +640,16 @@
     if (!CFG.rosterUrl) return;
     const pinField = $('gatePin').closest('.field');
     const nameField = $('gateTeacher').closest('.field');
-    nameField.parentNode.insertBefore(pinField, nameField);
-    pinField.querySelector('label').innerHTML = '<span>4. Sinf kodi</span><span style="font-weight:500;color:var(--muted);">6 raqamli</span>';
-    nameField.querySelector('label').innerHTML = '<span>5. Öquvçi</span>';
+    const subjectField = $('gateSubject').closest('.field');
+    subjectField.parentNode.insertBefore(pinField, subjectField);
+    subjectField.parentNode.insertBefore(nameField, subjectField);
+    pinField.querySelector('label span').textContent = '3. PIN-kod';
+    nameField.querySelector('label span').textContent = '4. Ism-familiya';
+    subjectField.querySelector('label span').textContent = '5. Fan';
     $('gateTeacher').style.display = 'block';
     $('gateTeacherInput').style.display = 'none';
-    $('gateTeacher').innerHTML = '<option value="">Avval sinf va 6 raqamli sinf kodini kiriting</option>';
-    $('gateHintNote').textContent = 'Sinf kodini sinf rahbari yoki öqituvçidan oling.';
+    $('gateTeacher').innerHTML = '<option value="">Avval sinf va PIN-kodni kiriting</option>';
+    $('gateHintNote').textContent = 'PIN-kodni öqituvçidan oling.';
   }
 
   function onGateSchoolChange() {
@@ -726,27 +752,19 @@
     if (!teacher) return showGateAlert('Iltimos, F.I.Sh. ni kiriting yoki tanlang.');
     if (!pin) return showGateAlert('Iltimos, PIN-kodni kiriting.');
 
-    const isOpen = String(state.remote.status).toLowerCase() !== 'yopiq';
-    const isMaster = pin === String(state.remote.masterPin);
-
-    if (!isOpen && !isMaster) {
-      return showGateAlert('Test tizimi hozirda yopiq. Maʼlumot uçun masʼul xodim bilan boğlaning.');
+    let isMaster = false;
+    if (CFG.rosterUrl) {
+      // Holat, PIN va blokni server tekşiradi; aloqa bölmasa test boşlanmaydi
+      let j;
+      $('btnStartDiagnostic').disabled = true;
+      try { j = await api({ tur: 'kirish', school, klass, subject, name: teacher, pin }); }
+      catch (_) { return showGateAlert('Server bilan aloqa yöq. Internetni tekşirib, qayta urining.'); }
+      finally { $('btnStartDiagnostic').disabled = false; }
+      if (!j.ok) return showGateAlert(j.error);
+    } else {
+      if (String(state.remote.status).toLowerCase() === 'yopiq') return showGateAlert('Test tizimi hozirda yopiq.');
+      isMaster = pin === String(state.remote.masterPin);
     }
-
-    if (!isMaster) {
-      // Blok holati jadvalda ham saqlanadi: admin ruxsat bersa blok yechiladi, boşqa qurilmada ham blok qoladi
-      const holat = await fetchBlockState(school, subject, teacher);
-      if (holat === 'Ochiq') setTeacherBlocked(school, subject, teacher, false);
-      else if (holat === 'Yopiq') setTeacherBlocked(school, subject, teacher, true);
-    }
-
-    if (isTeacherBlocked(school, subject, teacher) && !isMaster) {
-      state.exam.school = school;
-      state.exam.subject = subject;
-      state.exam.teacher = teacher;
-      return switchView('blocked');
-    }
-    if (isMaster) setTeacherBlocked(school, subject, teacher, false);
 
     // Haftasiga 1 martalik himoya (Master PIN bundan mustasno)
     if (!isMaster) {
@@ -762,7 +780,7 @@
     }
 
     if (CFG.rosterUrl) {
-      // sinf kodi röyxat yuklanişida serverda tekşirilgan
+      // yuqorida serverda tekşirilgan
     } else if (state.teachers.length) {
       const rec = state.teachers.find((t) => t.school === school && t.subject === subject && t.name === teacher);
       if (!rec && !isMaster) return showGateAlert('Siz uşbu diagnostika röyxatida topilmadingiz.');
@@ -1064,14 +1082,14 @@
 
   // Bloklangan öquvçini jadvalga (BLOKLANGANLAR) yozish — admin botda ruxsat beradi
   async function sendBlockToSheet(ex) {
-    const url = CFG.sheets && CFG.sheets.submitScriptUrl;
+    const url = CFG.rosterUrl;
     if (!url) return;
     try {
       await fetch(url, {
         method: 'POST',
         mode: 'no-cors',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ tur: 'blok', school: ex.school, subject: ex.subject, name: ex.teacher, switches: ex.switches || 4 })
+        body: JSON.stringify({ tur: 'blok', klass: ex.klass, school: ex.school, subject: ex.subject, name: ex.teacher, switches: ex.switches || 4 })
       });
     } catch (_) {}
   }
@@ -1092,7 +1110,7 @@
   }
 
   async function sendResultToSheet(record) {
-    const url = CFG.sheets && CFG.sheets.submitScriptUrl;
+    const url = CFG.rosterUrl;
     if (!url) return;
     try {
       await fetch(url, {
@@ -1103,6 +1121,7 @@
           id: record.id,
           date: record.date,
           school: record.school,
+          klass: record.klass,
           subject: record.subject,
           name: record.name,
           correct: record.correct,
