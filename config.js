@@ -1,6 +1,6 @@
 /** diagnostika.umamatov.uz sozlamalari */
 window.ATTEST_CONFIG = {
-  questionsPerTest: 40,
+  questionsPerTest: 20,
   maxTabSwitches: 3,
   defaultPin: "2027",
   masterPin: "7351",

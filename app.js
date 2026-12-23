@@ -263,7 +263,7 @@
     $('gateSchool').addEventListener('change', onGateSchoolChange);
     $('gateGrade').addEventListener('change', () => {
       const prev = $('gateSubject').value;
-      const list = $('gateGrade').value === '4' ? ['Matematika', 'Ona tili'] : getSubjects();
+      const list = $('gateGrade').value === '4' ? ['Matematika', 'Ona tili'] : getSubjects().filter((s) => s !== 'Ona tili');
       $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>' +
         list.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
       if (list.includes(prev)) $('gateSubject').value = prev;
@@ -616,7 +616,7 @@
           </div>
           <div class="subject-meta">
             <span>📌 ${topicsCount} ta mavzu</span>
-            <span>⏱ 60 daqiqa</span>
+            <span>⏱ 40 daqiqa</span>
           </div>
           <div class="subject-actions">
             <button type="button" class="btn btn-primary btn-sm btn-block" data-quick-sub="${esc(sub)}">
@@ -760,7 +760,7 @@
       answers: {},
       flagged: new Set(),
       index: 0,
-      secondsLeft: Math.max(10, list.length * 90), // 40 savol = 60 daqiqa
+      secondsLeft: Math.max(10, list.length * 120), // 20 savol = 40 daqiqa
       startTime: Date.now(),
       switches: 0,
       awayStart: 0,

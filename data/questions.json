@@ -2130,36 +2130,6 @@
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
  {
-  "id": "p-fiz-3-s4",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Fizika. Nyuton qonunlari",
-  "question": "Nyutonning ikkinchi qonuni formulasini aniqlang:",
-  "options": [
-   "a = m · F",
-   "F = m / a",
-   "F = m · a",
-   "F = G·(m₁m₂)/R²"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-4-s4",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Fizika. Arximed kuchi",
-  "question": "Suyuqlikka botirilgan jismga ta'sir etuvchi Arximed itarish kuchi qaysi formulaga binoan topiladi?",
-  "options": [
-   "F_A = p · S",
-   "F_A = m · g",
-   "F_A = ρ · V",
-   "F_A = ρ_s · g · V_b"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-fiz-5-s4",
   "subject": "Fizika",
   "grade": 8,
@@ -2430,66 +2400,6 @@
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
  {
-  "id": "p-fiz-23-s5",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika. Tezlik formulasi",
-  "question": "To'g'ri chiziqli tekis harakatda tezlikni (v) hisoblash formulasi qaysi?",
-  "options": [
-   "v = m / V",
-   "v = a * t² / 2",
-   "v = s / t",
-   "v = s * t"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-24-s5",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika. Kuch birligi",
-  "question": "Xalqaro birliklar sistemasida (SI) kuchning o'lchov birligi nima?",
-  "options": [
-   "Joul (J)",
-   "Vatt (W)",
-   "Paskal (Pa)",
-   "Nyuton (N)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-25-s5",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika. Bosim",
-  "question": "Sirtga tik yo'nalgan bosim kuchining sirt yuziga nisbati qanday kattalikni beradi?",
-  "options": [
-   "Zichlik",
-   "Bosim (p = F / S)",
-   "Quvvat",
-   "Ish"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-26-s5",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Gidrostatika. Arximed kuchi",
-  "question": "Suyuqlik yoki gazga botirilgan jismga yuqoriga tomon itaruvchi qanday kuch ta'sir qiladi?",
-  "options": [
-   "Ishqalanish kuchi",
-   "Elastiklik kuchi",
-   "Arximed kuchi (itaruvchi kuch)",
-   "Og'irlik kuchi"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-fiz-27-s5",
   "subject": "Fizika",
   "grade": 8,
@@ -2712,51 +2622,6 @@
    "Manometr"
   ],
   "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-42-s6",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika",
-  "question": "Taşqi kuçlar taʼsiri bölmaganda jismning özining tinç yoki töğri çiziqli tekis harakat holatini saqlaş xususiyati nima deyiladi?",
-  "options": [
-   "Deformatsiya",
-   "Inersiya",
-   "Işqalaniş",
-   "Gravitatsiya"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-43-s6",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika. Mexanik iş",
-  "question": "F kuç taʼsirida jism s masofaga köçganda bajarilgan mexanik iş qaysi formula bilan aniqlanadi?",
-  "options": [
-   "A = F / s",
-   "A = m * g",
-   "A = F * s",
-   "A = F * t"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-44-s6",
-  "subject": "Fizika",
-  "grade": 7,
-  "topic": "Mexanika. Quvvat birligi",
-  "question": "Birlik vaqt içida bajarilgan işni ifodalovçi quvvatning XBS dagi birligi nima?",
-  "options": [
-   "Paskal (Pa)",
-   "Joul (J)",
-   "Nyuton (N)",
-   "Vatt (W)"
-  ],
-  "correct": 3,
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
  {
@@ -6553,5 +6418,335 @@
   ],
   "correct": 2,
   "source": "pedagog.umamatov.uz savollar bazasi"
+ },
+ {
+  "id": "f7-01",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "1-§",
+  "question": "Jismning mexanik harakati deb nimaga aytiladi?",
+  "options": [
+   "Uning boşqa jismlarga nisbatan fazodagi vaziyatining vaqt ötişi bilan özgarişiga",
+   "Uning şakli va ölçamining vaqt ötişi bilan özgarişiga",
+   "Uning haroratining vaqt ötişi bilan özgarişiga",
+   "Uning massasining vaqt ötişi bilan özgarişiga"
+  ],
+  "correct": 0,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-02",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "1-§",
+  "question": "Rasmda platforma Yerga nisbatan, odam esa platformaga nisbatan harakatlanyapti. Odamning Yerga nisbatan tezligi qança?",
+  "options": [
+   "9 m/s",
+   "10 m/s",
+   "1 m/s",
+   "11 m/s"
+  ],
+  "correct": 3,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-1.png"
+  ]
+ },
+ {
+  "id": "f7-03",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "2-§",
+  "question": "Sanoq sistemasi nimalardan tarkib topadi?",
+  "options": [
+   "Sanoq jism, tezlik va tezlaniş",
+   "Sanoq jism, koordinatalar sistemasi va vaqt sanoği",
+   "Koordinatalar sistemasi, massa va kuç",
+   "Trayektoriya, yöl va köçiş"
+  ],
+  "correct": 1,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-04",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "3-§",
+  "question": "Qaysi holda jismni moddiy nuqta deb qaraş mumkin?",
+  "options": [
+   "Avtomobilning 10 km masofani bosib ötişi örganilayotganda",
+   "Öquvçining gimnastika maşqlari örganilayotganda",
+   "Kitobning stolga qaysi tomoni bilan qöyilgani körsatilayotganda",
+   "Samolyot eşigining oçiliş harakati örganilayotganda"
+  ],
+  "correct": 0,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-05",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "3-§",
+  "question": "Harakat trayektoriyasi nima?",
+  "options": [
+   "Boşlanğiç va oxirgi vaziyatni tutaştiruvçi yönalişli kesma",
+   "Vaqt birligida bosib ötilgan masofa",
+   "Jismning sanoq jismgaça bölgan eng qisqa masofasi",
+   "Moddiy nuqta harakati davomida bösib ötgan nuqtalarni birlaştiruvçi çiziq"
+  ],
+  "correct": 3,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-06",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "3-§",
+  "question": "Rasmda M punktdan N punktgaça bölgan yöl (uzluksiz çiziq) va töğri kesma (punktir) körsatilgan. Jism M dan N ga egri yöl bilan bordi. Uning köçişi qança?",
+  "options": [
+   "100 m",
+   "40 m",
+   "60 m",
+   "140 m"
+  ],
+  "correct": 1,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-2.png"
+  ]
+ },
+ {
+  "id": "f7-07",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "4-§",
+  "question": "Quyidagilardan qaysi biri vektor kattalik?",
+  "options": [
+   "Vaqt",
+   "Massa",
+   "Hajm",
+   "Köçiş"
+  ],
+  "correct": 3,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-08",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "5-§",
+  "question": "Aravaçalardan teng vaqtlar oraliğida tomçi tomib borgan. Qaysi aravaça tekis harakat qilgan?",
+  "options": [
+   "2-aravaça",
+   "1-aravaça",
+   "Ikkala aravaça ham",
+   "Hech qaysi aravaça"
+  ],
+  "correct": 1,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-3.png"
+  ]
+ },
+ {
+  "id": "f7-09",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "6-§",
+  "question": "Velosiped 15 minutda 4,5 km masofani tekis harakat qilib ötdi. Uning tezligi qança?",
+  "options": [
+   "5 m/s",
+   "0,3 m/s",
+   "18 m/s",
+   "30 m/s"
+  ],
+  "correct": 0,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-10",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "6-§",
+  "question": "Rasmdagi spidometr körsatayotgan tezlik m/s hisobida qança?",
+  "options": [
+   "9 m/s",
+   "25 m/s",
+   "90 m/s",
+   "324 m/s"
+  ],
+  "correct": 1,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-4.png"
+  ]
+ },
+ {
+  "id": "f7-11",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "7-§",
+  "question": "Grafikda jism bosgan yölning vaqtga boğliqligi berilgan. Jismning tezligi qança?",
+  "options": [
+   "4 m/s",
+   "20 m/s",
+   "5 m/s",
+   "80 m/s"
+  ],
+  "correct": 2,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-5.png"
+  ]
+ },
+ {
+  "id": "f7-12",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "8-§",
+  "question": "Grafikdan foydalanib, jismning 5 s davomidagi örtaça tezligini toping.",
+  "options": [
+   "5 m/s",
+   "10 m/s",
+   "20 m/s",
+   "4 m/s"
+  ],
+  "correct": 3,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-7.png"
+  ]
+ },
+ {
+  "id": "f7-13",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "7-§",
+  "question": "Grafikda ikki jismning harakati berilgan. Qaysi jismning tezligi katta va u qançaga teng?",
+  "options": [
+   "I jism, 10 m/s",
+   "I jism, 40 m/s",
+   "II jism, 4 m/s",
+   "II jism, 20 m/s"
+  ],
+  "correct": 0,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-6.png"
+  ]
+ },
+ {
+  "id": "f7-14",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "9-§",
+  "question": "Tezlanişning Xalqaro birliklar sistemasidagi birligi qaysi?",
+  "options": [
+   "m/s²",
+   "m/s",
+   "km/soat",
+   "m·s"
+  ],
+  "correct": 0,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-15",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "9-§",
+  "question": "Jismning tezligi 10 s ichida 20 m/s dan 5 m/s gaça kamaydi. Tezlanişi qança?",
+  "options": [
+   "1,5 m/s²",
+   "−2,5 m/s²",
+   "−1,5 m/s²",
+   "2 m/s²"
+  ],
+  "correct": 2,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-16",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "10-§",
+  "question": "Tezlik grafigidan foydalanib, jismning tezlanişini toping.",
+  "options": [
+   "12 m/s²",
+   "4 m/s²",
+   "3 m/s²",
+   "48 m/s²"
+  ],
+  "correct": 2,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-8.png"
+  ]
+ },
+ {
+  "id": "f7-17",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "10-§",
+  "question": "Tezlik grafigining qaysi qismida jism tekis harakat qilgan?",
+  "options": [
+   "OK qismida",
+   "LM qismida",
+   "KL qismida",
+   "OK va LM qismlarida"
+  ],
+  "correct": 2,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-9.png"
+  ]
+ },
+ {
+  "id": "f7-18",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "13-§",
+  "question": "Erkin tuşiş deb qanday harakatga aytiladi?",
+  "options": [
+   "Jismning havoda özgarmas tezlik bilan pastga harakati",
+   "Jismning qiya tekislik böylab pastga harakati",
+   "Jismning yuqoriga otilgandagi harakati",
+   "Jismning havosiz joyda faqat Yerning tortişi ta’sirida Yer tomon harakati"
+  ],
+  "correct": 3,
+  "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "f7-19",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "13-§",
+  "question": "Rasmda pölat şarça va quş pati tuşirilgan ikki nay körsatilgan. Qaysi nayning havosi sörib olingan?",
+  "options": [
+   "1-nayning",
+   "2-nayning",
+   "Ikkala nayning ham",
+   "Hech qaysi nayning"
+  ],
+  "correct": 1,
+  "source": "7-sinf Fizika darsligi",
+  "images": [
+   "assets/q/f7-10.png"
+  ]
+ },
+ {
+  "id": "f7-20",
+  "subject": "Fizika",
+  "grade": 7,
+  "topic": "13-§",
+  "question": "Tinç holatdan erkin tuşayotgan jismning 2 s dan keyingi tezligi taxminan qança? (g = 10 m/s²)",
+  "options": [
+   "5 m/s",
+   "10 m/s",
+   "20 m/s",
+   "40 m/s"
+  ],
+  "correct": 2,
+  "source": "7-sinf Fizika darsligi"
  }
 ]
