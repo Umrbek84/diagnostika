@@ -6,8 +6,7 @@
     theme: 'diag_theme_v1',
     session: 'diag_active_session_v1',
     results: 'diag_results_v1',
-    blocked: 'diag_blocked_v1',
-    visits: 'diag_visits_v1'
+    blocked: 'diag_blocked_v1'
   };
 
   const state = {
@@ -69,10 +68,16 @@
     });
   }
 
-  function initVisitorCounter() {
-    const n = (parseInt(localStorage.getItem(KEYS.visits) || '0', 10) || 0) + 1;
-    localStorage.setItem(KEYS.visits, String(n));
-    if ($('visitLocalCount')) $('visitLocalCount').textContent = String(n);
+  // Umumiy taşriflar soni (GoatCounter). Olib bölmasa, qator körsatilmaydi.
+  async function initVisitorCounter() {
+    try {
+      const r = await fetch('https://umamatov.goatcounter.com/counter/' + encodeURIComponent('/diagnostika-sayti') + '.json');
+      if (!r.ok) return;
+      const j = await r.json();
+      if (!j.count) return;
+      $('visitTotal').textContent = j.count;
+      $('visitBox').hidden = false;
+    } catch (_) {}
   }
 
   async function loadLocalData() {
