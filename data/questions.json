@@ -1,770 +1,5 @@
 [
  {
-  "id": "p-fiz-1-s4",
-  "subject": "Fizika",
-  "grade": 6,
-  "topic": "Fizika. Modda zichligi",
-  "question": "Moddaning zichligi (ρ) qaysi formula orqali hisoblanadi?",
-  "options": [
-   "ρ = m / V",
-   "ρ = m · V",
-   "ρ = V / m",
-   "ρ = F / S"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-2-s4",
-  "subject": "Fizika",
-  "grade": 6,
-  "topic": "Fizika. Tezlik",
-  "question": "Avtomobil 2 soatda 144 km yo'l bosdi. Uning tezligini m/s da ifodalang:",
-  "options": [
-   "72 m/s",
-   "20 m/s",
-   "15 m/s",
-   "25 m/s"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-5-s4",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Fizika. Issiqlik miqdori",
-  "question": "Jism qizdirilganda olgan issiqlik miqdori qaysi formula orqali topiladi?",
-  "options": [
-   "Q = I² · R · t",
-   "Q = c · m · (t₂ - t₁)",
-   "Q = λ · m",
-   "Q = q · m"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-6-s4",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Fizika. Om qonuni",
-  "question": "Zanjir qismi uchun Om qonuni to'g'ri berilgan variantni tanlang:",
-  "options": [
-   "R = I · U",
-   "U = I / R",
-   "I = U / R",
-   "I = U · R"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-7-s4",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Fizika. Elektr quvvati",
-  "question": "Elektr toki quvvatini hisoblash formulasi va SI dagi birligi qaysi?",
-  "options": [
-   "A = U · I · t (Volt)",
-   "P = U / I (Om)",
-   "P = I² / R (Joul)",
-   "P = U · I (Vatt)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-8-s4",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Fizika. Butunjahon tortishish qonuni",
-  "question": "Ikkita jism orasidagi tortishish kuchi ularning oraliq masofasiga qanday bog'liq?",
-  "options": [
-   "Masofa kvadratiga teskari mutanosib",
-   "Masofaning kubiga teskari",
-   "Masofaga bog'liq emas",
-   "Masofaga to'g'ri mutanosib"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-9-s4",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Fizika. Mexanik tebranishlar",
-  "question": "Matematik mayatnikning tebranish davri formulasi (Gyuygens formulasi) qaysi?",
-  "options": [
-   "T = 2π √(g / l)",
-   "T = 2π √(m / k)",
-   "T = 2π √(l / g)",
-   "T = 1 / ν"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-10-s4",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Fizika. Termodinamika",
-  "question": "Ideal gaz holatining Mendeleyev-Klapeyron tenglamasini toping:",
-  "options": [
-   "P · V = const",
-   "V / T = const",
-   "P / T = const",
-   "P · V = (m / M) · R · T"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-11-s4",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Fizika. Izojarayonlar",
-  "question": "Gaz temperaturasi o'zgarmas bo'lganda (T = const) boradigan jarayon nima deyiladi?",
-  "options": [
-   "Izotermik jarayon (Boyl-Mariott)",
-   "Izobarik jarayon (Gey-Lyussak)",
-   "Adiabatik jarayon",
-   "Izoxorik jarayon (Sharl)"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-12-s4",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Fizika. Elektrostatika. Kulon qonuni",
-  "question": "Vakuumda ikkita nuqtaviy zaryad orasidagi o'zaro ta'sir kuchi qaysi qonun bilan topiladi?",
-  "options": [
-   "F = q · v · B",
-   "F = k · (|q₁|·|q₂|) / r²",
-   "F = q · E",
-   "F = k · Δx"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-13-s4",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Fizika. Kondensator sig'imi",
-  "question": "Yassi kondensatorning elektr sig'imi qaysi formula orqali hisoblanadi?",
-  "options": [
-   "C = d / (ε · S)",
-   "W = C·U² / 2",
-   "C = q · U",
-   "C = (ε · ε₀ · S) / d"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-14-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Elektromagnit induksiya",
-  "question": "Elektromagnit induksiya hodisasini 1831-yilda kim kashf etgan?",
-  "options": [
-   "Maykl Faradey",
-   "Jeyms Maksvell",
-   "Nikola Tesla",
-   "Genrix Gers"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-15-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Yorug'lik tezligi",
-  "question": "Yorug'likning vakuumdagi tarqalish tezligi (c) taxminan qanchaga teng?",
-  "options": [
-   "150 000 km/s",
-   "300 000 km/s (3 × 10⁸ m/s)",
-   "340 m/s",
-   "3000 km/s"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-16-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Kvant fizikasi. Fotoeffekt",
-  "question": "Fotoeffekt hodisasining qonunlarini nazariy tushuntirib bergani uchun Albert Eynshteyn qaysi mukofotga sazovor bo'lgan?",
-  "options": [
-   "Kavli mukofoti",
-   "Lorens medali",
-   "Nobel mukofoti",
-   "Faradey medali"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-17-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Foton energiyasi",
-  "question": "Fotonning energiyasi qaysi formula orqali aniqlanadi (Plank formulasi)?",
-  "options": [
-   "E = h · ν",
-   "E = m · c²",
-   "E = p · c",
-   "E = h / λ"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-18-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Atom tuzilishi. Rezerford tajribasi",
-  "question": "Rezerfordning alfa-zarralarni yupqa oltin zarvaraqdan sochish tajribasi natijasida nima kashf etildi?",
-  "options": [
-   "Rentgen nurlari",
-   "Atom markazida musbat zaryadlangan kichik va zich yadro borligi",
-   "Elektronning borligi",
-   "Neytronning borligi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-19-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Fizika. Yadro fizikasi",
-  "question": "Atom yadrosi qanday zarralardan tashkil topgan?",
-  "options": [
-   "Faqat protonlardan",
-   "Kvarklar va fotonlardan",
-   "Protonlar va neytronlardan (nuklonlar)",
-   "Elektronlar va pozitronlardan"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-20-s4",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Astronomiya. Quyosh sistemasi",
-  "question": "Astronomik birlik (1 a.b.) nimaga teng?",
-  "options": [
-   "Quyoshning diametriga",
-   "Yorug'likning 1 yilda bosib o'tgan masofasiga",
-   "Oydan Yergacha bo'lgan masofaga",
-   "Yer markazidan Quyosh markazigacha bo'lgan o'rtacha masofaga (~150 mln km)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-21-s5",
-  "subject": "Fizika",
-  "grade": 6,
-  "topic": "Fizika. Moddaning agregat holatlari",
-  "question": "O'z shakli va hajmini aniq saqlaydigan moddaning agregat holati qaysi?",
-  "options": [
-   "Qattiq holat",
-   "Suyuq holat",
-   "Plazma holati",
-   "Gaz holati"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-22-s5",
-  "subject": "Fizika",
-  "grade": 6,
-  "topic": "Fizika. Diffuziya hodisasi",
-  "question": "Bir modda molekulalarining boshqa modda molekulalari oralig'iga o'z-o'zidan tarqalishi hodisasi nima deb ataladi?",
-  "options": [
-   "Radiatsiya",
-   "Diffuziya",
-   "Konveksiya",
-   "Kondensatsiya"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-27-s5",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Issiqlik fizikasi. Issiqlik uzatish turlari",
-  "question": "Suyuqlik yoki gaz oqimlari orqali issiqlikning ko'chirilishi hodisasi nima deb ataladi?",
-  "options": [
-   "Nurlanish",
-   "Sublimatsiya",
-   "Issiqlik o'tkazuvchanlik",
-   "Konveksiya"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-28-s5",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Mexanika. Nyutonning ikkinchi qonuni",
-  "question": "Massasi 4 kg bo'lgan jismga 20 N kuch ta'sir qilganda, u qanday tezlanish oladi?",
-  "options": [
-   "5 m/s²",
-   "0.2 m/s²",
-   "80 m/s²",
-   "16 m/s²"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-29-s5",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Mexanika. Kinetik energiya",
-  "question": "Massasi m = 2 kg bo'lgan jism v = 6 m/s tezlik bilan harakatlanmoqda. Uning kinetik energiyasini toping:",
-  "options": [
-   "72 J",
-   "12 J",
-   "36 J",
-   "18 J"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-30-s5",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Elektrodinamika. Zanjir qismi uchun Om qonuni",
-  "question": "O'tkazgich uchlaridagi kuchlanish U = 220 V, uning qarshiligi R = 44 Om bo'lsa, undan o'tayotgan tok kuchi qancha?",
-  "options": [
-   "10 A",
-   "9680 A",
-   "0.2 A",
-   "5 A"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-31-s5",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Elektrodinamika. Qarshiliklarni ulash",
-  "question": "Qarshiliklari 6 Om va 12 Om bo'lgan ikkita o'tkazgich parallel ulanganda ularning umumiy qarshiligi qancha bo'ladi?",
-  "options": [
-   "4 Om",
-   "18 Om",
-   "2 Om",
-   "8 Om"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-32-s5",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Elektrodinamika. Joul-Lens qonuni",
-  "question": "O'tkazgichdan tok o'tganda unda ajralib chiqadigan issiqlik miqdori qaysi formula bilan aniqlanadi?",
-  "options": [
-   "Q = λ * m",
-   "Q = I² * R * t",
-   "Q = q * m",
-   "Q = c * m * Δt"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-33-s5",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Tebranishlar va to'lqinlar. Matematik mayatnik",
-  "question": "Uzunligi l bo'lgan matematik mayatnikning tebranish davri qaysi formula bilan hisoblanadi?",
-  "options": [
-   "T = v / λ",
-   "T = 2π * √(m / k)",
-   "T = 1 / ν",
-   "T = 2π * √(l / g)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-34-s5",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Optika. Yorug'likning sinish qonuni",
-  "question": "Yorug'lik nuri bir muhitdan optik zichroq ikkinchi muhitga o'tganda uning tarqalish tezligi va sinish burchagi qanday o'zgaradi?",
-  "options": [
-   "Tezligi kamayadi va sinish burchagi tushish burchagidan kichik bo'ladi",
-   "Tezligi ortadi va burchak kattalashadi",
-   "Yorug'lik to'liq yutiladi",
-   "Tezligi o'zgarmaydi"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-35-s5",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Molekulyar fizika. Ideal gaz holat tenglamasi",
-  "question": "Mendeleyev-Klapeyron tenglamasi qaysi formulada to'g'ri ifodalangan?",
-  "options": [
-   "V / T = const",
-   "P * V = (m / M) * R * T",
-   "P = n * k * T",
-   "P₁ * V₁ = P₂ * V₂"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-36-s5",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Elektromagnetizm. Lorens kuchi",
-  "question": "Magnit maydonida v tezlik bilan harakatlanayotgan q zaryadli zarrachaga ta'sir qiluvchi Lorens kuchi qaysi formula bilan hisoblanadi?",
-  "options": [
-   "F_A = I * B * L * sin α",
-   "F = q * E",
-   "F_L = q * v * B * sin α",
-   "F = k * |q₁ * q₂| / r²"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-37-s5",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Elektrodinamika. Elektromagnit induksiya (Faradey qonuni)",
-  "question": "Konturda hosil bo'ladigan induksiya E.Yu.K. (elektr yurituvchi kuchi) nimaga teng?",
-  "options": [
-   "Konturni kesib o'tuvchi magnit oqimining o'zgarish tezligiga qarama-qarshi ishora bilan (E_i = -ΔФ / Δt)",
-   "Faqat magnit maydon induksiyasiga",
-   "Statik zaryadlar yig'indisiga",
-   "Zanjir qarshiligi va tok ko'paytmasiga"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-38-s5",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Kvant fizikasi. Fotoeffekt uchun Eynshteyn tenglamasi",
-  "question": "Yorug'lik kvanti (foton) energiyasi hν metall yuzasiga tushganda uning energiyasi nimalarga sarflanadi?",
-  "options": [
-   "Atomning ionlashuv energiyasiga",
-   "Elektronning metaldan chiqish ishi (A_chiqish) va uning maksimal kinetik energiyasiga (E_k)",
-   "Yadro reaktsiyasini yuzaga keltirishga",
-   "Faqat metallni qizdirishga"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-39-s5",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Atom va yadro fizikasi. Radioaktiv yemirilish qonuni",
-  "question": "Yarim yemirilish davri T bo'lgan radioaktiv moddaning t = 2T vaqt o'tgach qancha qismi yemirilmay qoladi?",
-  "options": [
-   "Boshlang'ich miqdorining 1/8 qismi",
-   "Hech qancha qolmaydi (0%)",
-   "Boshlang'ich miqdorining 1/4 qismi (25%)",
-   "Boshlang'ich miqdorining 1/2 qismi"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-40-s5",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Nisbiylik nazariyasi. Eynshteyn formulasi",
-  "question": "Tinchlikdagi massasi m₀ bo'lgan jismning to'la energiyasi qaysi fundamental formula bilan aniqlanadi?",
-  "options": [
-   "E = p² / (2m)",
-   "E = k * T",
-   "E = h * ν",
-   "E = m * c²"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-41-s6",
-  "subject": "Fizika",
-  "grade": 6,
-  "topic": "Fizika. Haroratni ölçaş",
-  "question": "Haroratni ölçaş uçun qaysi asbob işlatiladi?",
-  "options": [
-   "Termometr",
-   "Barometr",
-   "Dinamometr",
-   "Manometr"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-45-s6",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Issiqlik miqdori",
-  "question": "Massasi m bölgan jismni Δt haroratga qizdiriş uçun sarflanadigan issiqlik miqdori qaysi formula bilan hisoblanadi?",
-  "options": [
-   "Q = λ * m",
-   "Q = c * m * Δt",
-   "Q = I * U * t",
-   "Q = L * m"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-46-s6",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Elektr toki. Tok kuçi",
-  "question": "Ötkazgiç köndalang kesimidan t vaqtda ötgan q zaryad orqali tok kuçi qaysi formula bilan aniqlanadi?",
-  "options": [
-   "I = q * t",
-   "I = U * R",
-   "I = q / t",
-   "I = A / q"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-47-s6",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Magnitizm. Doimiy magnitlar",
-  "question": "Doimiy magnitning neçta qutbi bor va ular qanday nomlanadi?",
-  "options": [
-   "4 ta: ikkita Şimoliy (N) va ikkita Janubiy (S)",
-   "3 ta: Şimoliy (N), Janubiy (S) va Markaziy",
-   "1 ta: faqat musbat (+) qutb",
-   "2 ta: Şimoliy (N) va Janubiy (S)"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-48-s6",
-  "subject": "Fizika",
-  "grade": 8,
-  "topic": "Elektr zanjiri. Elektr quvvati",
-  "question": "Elektr asbobi 220 V kuçlaniş ostida işlab, 2 A tok isteʼmol qilmoqda. Uning quvvatini toping:",
-  "options": [
-   "440 W",
-   "222 W",
-   "110 W",
-   "880 W"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-49-s6",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Mexanika. Erkin tuşiş tezlanişi",
-  "question": "Balandlikdan erkin tuşayotgan jism t = 3 soniyada qança masofani bosib ötadi? (g ≈ 10 m/s², h = gt²/2)",
-  "options": [
-   "15 metr",
-   "90 metr",
-   "45 metr",
-   "30 metr"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-50-s6",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Mexanika. Impuls saqlaniş qonuni",
-  "question": "Massasi m = 1000 kg bölgan avtomobil v = 20 m/s tezlik bilan harakatlanmoqda. Uning harakat miqdori (impulsi p = m*v) qança?",
-  "options": [
-   "50 kg*m/s",
-   "200 000 kg*m/s",
-   "2 000 kg*m/s",
-   "20 000 kg*m/s"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-51-s6",
-  "subject": "Fizika",
-  "grade": 9,
-  "topic": "Tölqinlar. Tölqin uzunligi va tezligi",
-  "question": "Çastotasi ν = 500 Hz bölgan tovuş tölqinining havodagi tarqaliş tezligi v = 340 m/s bölsa, tölqin uzunligini (λ = v / ν) toping:",
-  "options": [
-   "0,68 metr",
-   "0,34 metr",
-   "170 metr",
-   "1,47 metr"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-52-s6",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Termodinamika. Termodinamikaning 1-qonuni",
-  "question": "Tizimga berilgan Q issiqlik miqdori nimaga sarflanadi?",
-  "options": [
-   "Jism massasini va hajmini oşirişga",
-   "Içki energiyani özgartirişga va işga",
-   "Faqat bosimni kamaytirişga",
-   "Töliq yöq bölib ketadi"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-53-s6",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Elektrostatika. Kulon qonuni",
-  "question": "Nuqtaviy zaryadlar orasidagi masofa 2 marta oşirilsa, ular orasidagi özaro taʼsir kuçi qanday özgaradi?",
-  "options": [
-   "2 marta kamayadi",
-   "Özgarmaydi",
-   "4 marta ortadi",
-   "4 marta kamayadi"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-54-s6",
-  "subject": "Fizika",
-  "grade": 10,
-  "topic": "Optika. Yupqa linza formulasi",
-  "question": "Fokus masofasi F = 0,2 metr bölgan yiğuvçi linzaning optik kuçi (D = 1 / F) neça dioptriyaga teng?",
-  "options": [
-   "5 dptr",
-   "-5 dptr",
-   "2 dptr",
-   "0,2 dptr"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-55-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Elektromagnit tebranişlar. Tomson formulasi",
-  "question": "Induktivligi L va siğimi C bölgan tebraniş konturining xususiy tebraniş davri qaysi formula bilan aniqlanadi?",
-  "options": [
-   "T = 1 / (L * C)",
-   "T = 2π * √(L * C)",
-   "T = 2π * (L / C)",
-   "T = 2π / √(L * C)"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-56-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Termodinamika. Karno sikli FIK",
-  "question": "Isitgiçining harorati T₁ = 400 K, sovutgiçining harorati T₂ = 300 K bölgan ideal issiqlik maşinasining maksimal foydali iş koeffitsiyenti (FIK) qançaga teng?",
-  "options": [
-   "33,3%",
-   "75%",
-   "25%",
-   "50%"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-57-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Tölqin optikasi. Difraksion panjara",
-  "question": "Davri d bölgan difraksion panjarada k-tartibli boş maksimum kuzatiliş şarti qaysi formulada töğri ifodalangan?",
-  "options": [
-   "d * sin φ = k * λ",
-   "d * cos φ = k * λ",
-   "d / sin φ = k * λ",
-   "d * λ = k * sin φ"
-  ],
-  "correct": 0,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-58-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Atom fizikasi. Bor postulatlari",
-  "question": "Nils Borning ikkinçi postulatiga köra, elektron bir statsionar orbitadan (E_m) boşqa orbitaga (E_n) ötganda nurlanadigan foton çastotasi nimaga teng?",
-  "options": [
-   "ν = h (E_m − E_n)",
-   "ν = (E_m − E_n) / h",
-   "ν = E_m · E_n / h",
-   "ν = (E_m + E_n) / h"
-  ],
-  "correct": 1,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-59-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Yadro fizikasi",
-  "question": "Atom yadrosini taşkil qiluvçi erkin nuklonlar massalari yiğindisi va yadro massasi orasidagi farq nima deyiladi?",
-  "options": [
-   "Kritik massa",
-   "Nisbiy massa",
-   "Massa defekti (Δm)",
-   "Atom massasi"
-  ],
-  "correct": 2,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
-  "id": "p-fiz-60-s6",
-  "subject": "Fizika",
-  "grade": 11,
-  "topic": "Astronomiya",
-  "question": "Sayyoralarning Quyoş atrofida aylaniş davrlari kvadratlarining ularning orbitasi katta yarim öqlari kublariga nisbati özaro tengligi Keplerning neçançi qonuni?",
-  "options": [
-   "Keplerning birinçi qonuni",
-   "Keplerning ikkinçi qonuni",
-   "Butun olam tortişiş qonuni",
-   "Keplerning uçinçi qonuni"
-  ],
-  "correct": 3,
-  "source": "pedagog.umamatov.uz savollar bazasi"
- },
- {
   "id": "p-kim-1-s4",
   "subject": "Kimyo",
   "grade": 7,
@@ -11983,5 +11218,1538 @@
   ],
   "correct": 2,
   "source": "11-sinf biologiya dasturi asosida"
+ },
+ {
+  "id": "f6-01",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Kiriş",
+  "question": "Fizika nimani örganadi?",
+  "options": [
+   "Tabiat hodisalari va ularning qonunlarini",
+   "Faqat tirik organizmlarni",
+   "Faqat tarixiy voqealarni",
+   "Faqat tillarni"
+  ],
+  "correct": 0,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-02",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Jism va modda",
+  "question": "Quyidagilardan qaysi biri fizik jism?",
+  "options": [
+   "Temir",
+   "Suv",
+   "Mis",
+   "Qoşiq"
+  ],
+  "correct": 3,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-03",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Fizik kattaliklar",
+  "question": "Xalqaro birliklar sistemasida uzunlik birligi qaysi?",
+  "options": [
+   "Kilogramm",
+   "Metr",
+   "Sekund",
+   "Litr"
+  ],
+  "correct": 1,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-04",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Ölçov asboblari",
+  "question": "Termometr bilan nima ölçanadi?",
+  "options": [
+   "Harorat",
+   "Massa",
+   "Tezlik",
+   "Kuç"
+  ],
+  "correct": 0,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-05",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Modda tuzilişi",
+  "question": "Modda qanday zarralardan tuzilgan?",
+  "options": [
+   "Faqat tomçilardan",
+   "Faqat kristallardan",
+   "Nurlardan",
+   "Molekula va atomlardan"
+  ],
+  "correct": 3,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-06",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Modda holatlari",
+  "question": "Molekulalar orasidagi masofa qaysi holatda eng katta?",
+  "options": [
+   "Qattiq",
+   "Gaz",
+   "Suyuq",
+   "Muz"
+  ],
+  "correct": 1,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-07",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Diffuziya",
+  "question": "Atirning hidi xonaga tarqalişi qaysi hodisa?",
+  "options": [
+   "Inersiya",
+   "Buğlanişning töxtaşi",
+   "İşqalaniş",
+   "Diffuziya"
+  ],
+  "correct": 3,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-08",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Tezlik",
+  "question": "Tekis harakatda tezlik qanday topiladi?",
+  "options": [
+   "Vaqtni yölga bölib",
+   "Yölni vaqtga bölib",
+   "Yölni vaqtga köpaytirib",
+   "Massani hajmga bölib"
+  ],
+  "correct": 1,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-09",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Masala",
+  "question": "Velosipedçi 3 soatda 45 km yurdi. Uning tezligi qança?",
+  "options": [
+   "15 km/soat",
+   "12 km/soat",
+   "48 km/soat",
+   "135 km/soat"
+  ],
+  "correct": 0,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-10",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Ziçlik",
+  "question": "Ziçlik qaysi formula bilan hisoblanadi?",
+  "options": [
+   "ρ = V / m",
+   "ρ = m / V",
+   "ρ = m · V",
+   "ρ = F / S"
+  ],
+  "correct": 1,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-11",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "PISA uslubi: kundalik hayot",
+  "question": "Avtobus keskin tormozlanganda yölovçilar oldinga intiladi. Sababi?",
+  "options": [
+   "Diffuziya",
+   "Ziçlik",
+   "Inersiya",
+   "Arximed kuçi"
+  ],
+  "correct": 2,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-12",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Kuç",
+  "question": "Jismlarni Yerga tortadigan kuç qanday ataladi?",
+  "options": [
+   "İşqalaniş kuçi",
+   "Elastiklik kuçi",
+   "Magnit kuçi",
+   "Oğirlik kuçi"
+  ],
+  "correct": 3,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-13",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Kuç",
+  "question": "Kuçning birligi qaysi?",
+  "options": [
+   "Nyuton",
+   "Joul",
+   "Vatt",
+   "Paskal"
+  ],
+  "correct": 0,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-14",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "PISA uslubi: işqalaniş",
+  "question": "Muzli yölga qum sepilişidan maqsad nima?",
+  "options": [
+   "İşqalanişni oşiriş",
+   "İşqalanişni kamaytiriş",
+   "Muzni oğirlaştiriş",
+   "Haroratni ölçaş"
+  ],
+  "correct": 0,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-15",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikda jismning yöli berilgan. 4 sekundda u qança yöl bosgan?",
+  "options": [
+   "10 m",
+   "30 m",
+   "20 m",
+   "4 m"
+  ],
+  "correct": 2,
+  "source": "6-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f6-1.png"
+  ]
+ },
+ {
+  "id": "f6-16",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikka köra jismning tezligi qança?",
+  "options": [
+   "2 m/s",
+   "10 m/s",
+   "5 m/s",
+   "30 m/s"
+  ],
+  "correct": 2,
+  "source": "6-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f6-1.png"
+  ]
+ },
+ {
+  "id": "f6-17",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "TIMSS uslubi: riçag",
+  "question": "Rasmdagi riçag muvozanatda bölişi uçun F kuçi qança bölişi kerak?",
+  "options": [
+   "60 N",
+   "120 N",
+   "30 N",
+   "90 N"
+  ],
+  "correct": 2,
+  "source": "6-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f6-2.png"
+  ]
+ },
+ {
+  "id": "f6-18",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Issiqlik hodisalari",
+  "question": "Metall qoşiq issiq çoyda qizib ketişining sababi nima?",
+  "options": [
+   "Yoruğlik qaytişi",
+   "Tovuş tarqalişi",
+   "Magnitlaniş",
+   "Issiqlik ötkazuvçanlik"
+  ],
+  "correct": 3,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-19",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "PISA uslubi: tovuş va yoruğlik",
+  "question": "Momaqaldiroqda nega avval çaqmoq körinib, keyin gumburlaş eşitiladi?",
+  "options": [
+   "Tovuş yoruğlikdan tez tarqaladi",
+   "Yoruğlik tovuşdan ança tez tarqaladi",
+   "Çaqmoq keyin paydo böladi",
+   "Quloq közdan uzoqda"
+  ],
+  "correct": 1,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f6-20",
+  "subject": "Fizika",
+  "grade": 6,
+  "topic": "Elektr hodisalari",
+  "question": "Qaysi material elektr tokini yaxşi ötkazadi?",
+  "options": [
+   "Rezina",
+   "Şişa",
+   "Mis",
+   "Quruq yoğoç"
+  ],
+  "correct": 2,
+  "source": "6-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-01",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektr zaryadi",
+  "question": "Elektr zaryadining birligi qaysi?",
+  "options": [
+   "Amper",
+   "Volt",
+   "Kulon",
+   "Om"
+  ],
+  "correct": 2,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-02",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektr zaryadi",
+  "question": "Bir xil işorali zaryadlar qanday taʼsirlaşadi?",
+  "options": [
+   "Tortişadi",
+   "Taʼsirlaşmaydi",
+   "Yöqolib ketadi",
+   "İtarişadi"
+  ],
+  "correct": 3,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-03",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Atom tuzilişi",
+  "question": "Elektronning zaryadi qanday işorali?",
+  "options": [
+   "Manfiy",
+   "Musbat",
+   "Neytral",
+   "Özgaruvçan"
+  ],
+  "correct": 0,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-04",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektr toki",
+  "question": "Metallarda elektr tokini nima taşiydi?",
+  "options": [
+   "Erkin elektronlar",
+   "Protonlar",
+   "Neytronlar",
+   "Molekulalar"
+  ],
+  "correct": 0,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-05",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Ölçov asboblari",
+  "question": "Tok kuçi qaysi asbob bilan ölçanadi?",
+  "options": [
+   "Voltmetr",
+   "Barometr",
+   "Ampermetr",
+   "Dinamometr"
+  ],
+  "correct": 2,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-06",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Ölçov asboblari",
+  "question": "Voltmetr zanjirga qanday ulanadi?",
+  "options": [
+   "Ketma-ket",
+   "Parallel",
+   "Faqat manbasiz",
+   "Ulanmaydi"
+  ],
+  "correct": 1,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-07",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Qarşilik",
+  "question": "Qarşilik birligi qaysi?",
+  "options": [
+   "Vatt",
+   "Kulon",
+   "Om",
+   "Tesla"
+  ],
+  "correct": 2,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-08",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Om qonuni",
+  "question": "Om qonuni formulasi qaysi?",
+  "options": [
+   "I = U · R",
+   "I = R / U",
+   "I = U / R",
+   "U = I / R"
+  ],
+  "correct": 2,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-09",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Masala",
+  "question": "10 Ω qarşilikli ötkazgiçga 20 V kuçlaniş berilsa, tok kuçi qança?",
+  "options": [
+   "0,5 A",
+   "2 A",
+   "200 A",
+   "30 A"
+  ],
+  "correct": 1,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-10",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Qarşilik",
+  "question": "Ötkazgiç uzunligi ikki marta oşsa, qarşiligi qanday özgaradi?",
+  "options": [
+   "2 marta kamayadi",
+   "4 marta kamayadi",
+   "Özgarmaydi",
+   "2 marta oşadi"
+  ],
+  "correct": 3,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-11",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Quvvat",
+  "question": "Elektr quvvati formulasi qaysi?",
+  "options": [
+   "P = U / I",
+   "P = I / U",
+   "P = R / U",
+   "P = U · I"
+  ],
+  "correct": 3,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-12",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "PISA uslubi: energiya sarfi",
+  "question": "100 Vt lik lampa 10 soat yonsa, qança energiya sarflaydi?",
+  "options": [
+   "10 kVt·soat",
+   "0,1 kVt·soat",
+   "1000 kVt·soat",
+   "1 kVt·soat"
+  ],
+  "correct": 3,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-13",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Xavfsizlik",
+  "question": "Saqlagiç (predoxranitel) nima uçun işlatiladi?",
+  "options": [
+   "Kuçlanişni oşiriş uçun",
+   "Tok haddan oşganda zanjirni uziş uçun",
+   "Lampani yorqin qiliş uçun",
+   "Tokni saqlab qöyiş uçun"
+  ],
+  "correct": 1,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-14",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Höl qöl bilan elektr asbobiga tegiş nega xavfli?",
+  "options": [
+   "Nam teri tokni yaxşi ötkazadi",
+   "Suv kuçlanişni yöq qiladi",
+   "Asbob sovib ketadi",
+   "Teri qarşiligi oşadi"
+  ],
+  "correct": 0,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-15",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "TIMSS uslubi: elektr zanjiri",
+  "question": "Rasmdagi zanjirning umumiy qarşiligi qança?",
+  "options": [
+   "4 Ω",
+   "12 Ω",
+   "32 Ω",
+   "2 Ω"
+  ],
+  "correct": 1,
+  "source": "8-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f8-1.png"
+  ]
+ },
+ {
+  "id": "f8-16",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "TIMSS uslubi: elektr zanjiri",
+  "question": "Rasmdagi zanjirda tok kuçi qança?",
+  "options": [
+   "2 A",
+   "6 A",
+   "3 A",
+   "12 A"
+  ],
+  "correct": 0,
+  "source": "8-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f8-1.png"
+  ]
+ },
+ {
+  "id": "f8-17",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Magnit",
+  "question": "Magnitning qaysi qismida tortiş kuçi eng kuçli?",
+  "options": [
+   "Örtasida",
+   "Qutblarida",
+   "Hamma joyida bir xil",
+   "Kuç yöq"
+  ],
+  "correct": 1,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-18",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "Elektromagnetizm",
+  "question": "Tokli ötkazgiç atrofida nima hosil böladi?",
+  "options": [
+   "Faqat tovuş",
+   "Vakuum",
+   "Magnit maydon",
+   "Yangi modda"
+  ],
+  "correct": 2,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-19",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "PISA uslubi: Yer magnetizmi",
+  "question": "Kompas mili nima uçun şimolni körsatadi?",
+  "options": [
+   "Yerning magnit maydoni bor",
+   "Quyoş tortadi",
+   "Şamol buradi",
+   "Mil juda yengil"
+  ],
+  "correct": 0,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f8-20",
+  "subject": "Fizika",
+  "grade": 8,
+  "topic": "PISA uslubi: kundalik hayot",
+  "question": "Uydagi elektr asboblari asosan qanday ulanadi?",
+  "options": [
+   "Ketma-ket",
+   "Bitta halqaga navbat bilan",
+   "Manbasiz",
+   "Parallel"
+  ],
+  "correct": 3,
+  "source": "8-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-01",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "MKT",
+  "question": "Moddaning molekulyar-kinetik nazariyasiga köra zarralar qanday holatda?",
+  "options": [
+   "Doim tinç",
+   "Faqat bir tomonga harakatda",
+   "Faqat qizdirilganda harakatda",
+   "Uzluksiz tartibsiz harakatda"
+  ],
+  "correct": 3,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-02",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "MKT",
+  "question": "Broun harakati nimani tasdiqlaydi?",
+  "options": [
+   "Yoruğlik tezligini",
+   "Zaryad saqlanişini",
+   "Yer aylanişini",
+   "Molekulalarning tartibsiz harakatini"
+  ],
+  "correct": 3,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-03",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Harorat",
+  "question": "Mutlaq nol harorat neça gradus Selsiyga teng?",
+  "options": [
+   "0 °C",
+   "−100 °C",
+   "273 °C",
+   "−273 °C"
+  ],
+  "correct": 3,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-04",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Harorat",
+  "question": "27 °C harorat Kelvin şkalasida neçaga teng?",
+  "options": [
+   "300 K",
+   "246 K",
+   "27 K",
+   "327 K"
+  ],
+  "correct": 0,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-05",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Gaz qonunlari",
+  "question": "İzotermik jarayonda qaysi kattalik özgarmaydi?",
+  "options": [
+   "Bosim",
+   "Harorat",
+   "Hajm",
+   "Ziçlik"
+  ],
+  "correct": 1,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-06",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Boyl–Mariott qonuni",
+  "question": "Harorat özgarmaganda gaz hajmi 2 marta kamaysa, bosimi qanday özgaradi?",
+  "options": [
+   "2 marta kamayadi",
+   "Özgarmaydi",
+   "2 marta oşadi",
+   "4 marta kamayadi"
+  ],
+  "correct": 2,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-07",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Bosim",
+  "question": "Bosim birligi qaysi?",
+  "options": [
+   "Joul",
+   "Paskal",
+   "Nyuton",
+   "Vatt"
+  ],
+  "correct": 1,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-08",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Termodinamika",
+  "question": "İçki energiyani özgartiriş usullari qaysilar?",
+  "options": [
+   "Faqat böyaş",
+   "İş bajariş va issiqlik uzatiş",
+   "Faqat tarozida tortiş",
+   "Faqat nomini özgartiriş"
+  ],
+  "correct": 1,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-09",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Issiqlik miqdori",
+  "question": "Issiqlik miqdori qaysi formula bilan topiladi (qizdirişda)?",
+  "options": [
+   "Q = cmΔt",
+   "Q = mgh",
+   "Q = UIR",
+   "Q = m / V"
+  ],
+  "correct": 0,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-10",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Masala",
+  "question": "Suvning solişturma issiqlik siğimi 4200 J/(kg·°C). 1 kg suvni 10 °C ga isitiş uçun qança issiqlik kerak?",
+  "options": [
+   "4 200 J",
+   "420 J",
+   "42 000 J",
+   "420 000 J"
+  ],
+  "correct": 2,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-11",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "PISA uslubi: buğlaniş",
+  "question": "Buğlaniş paytida suyuqlik nega soviydi?",
+  "options": [
+   "Eng tez molekulalar uçib çiqib ketadi",
+   "Molekulalar töxtab qoladi",
+   "Havo issiqlik beradi",
+   "Massa oşadi"
+  ],
+  "correct": 0,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-12",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "PISA uslubi: qaynaş",
+  "question": "Toğ çöqqisida suv 100 °C dan past haroratda qaynaydi. Sababi?",
+  "options": [
+   "Suv boşqaça",
+   "Quyoş uzoq",
+   "Atmosfera bosimi past",
+   "Idiş kiçik"
+  ],
+  "correct": 2,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-13",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikda suvning qiziş jarayoni berilgan. 2–6 daqiqa oraliğida nima yuz bermoqda?",
+  "options": [
+   "Suv muzlamoqda",
+   "Suv sovimoqda",
+   "Suv qaynamoqda",
+   "Muz erimoqda"
+  ],
+  "correct": 2,
+  "source": "9-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f9-1.png"
+  ]
+ },
+ {
+  "id": "f9-14",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikka köra dastlabki 2 daqiqada harorat qançaga oşgan?",
+  "options": [
+   "20 °C",
+   "80 °C",
+   "100 °C",
+   "120 °C"
+  ],
+  "correct": 1,
+  "source": "9-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f9-1.png"
+  ]
+ },
+ {
+  "id": "f9-15",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Issiqlik dvigatellari",
+  "question": "Issiqlik dvigatelining foydali iş koeffitsiyenti haqida qaysi fikr töğri?",
+  "options": [
+   "Doim 100 % ga teng",
+   "100 % dan katta böladi",
+   "Doim 100 % dan kiçik",
+   "Doim 0 ga teng"
+  ],
+  "correct": 2,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-16",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Masala",
+  "question": "Dvigatel 1000 J issiqlik olib, 300 J foydali iş bajardi. FİK qança?",
+  "options": [
+   "30 %",
+   "70 %",
+   "13 %",
+   "3 %"
+  ],
+  "correct": 0,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-17",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "PISA uslubi: issiqlik uzatilişi",
+  "question": "Termosning kumuş rangli devorlari nimaga xizmat qiladi?",
+  "options": [
+   "Suvni tozalaydi",
+   "Haroratni oşiradi",
+   "Faqat bezak uçun",
+   "Nurlaniş orqali issiqlik yöqotilişini kamaytiradi"
+  ],
+  "correct": 3,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-18",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Optika",
+  "question": "Yoruğlikning bir muhitdan ikkinçisiga ötganda yönaliş özgartirişi nima?",
+  "options": [
+   "Qaytişi",
+   "Sinişi",
+   "Yutilişi",
+   "Tarqalmasligi"
+  ],
+  "correct": 1,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-19",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "Optika",
+  "question": "Yassi közguga tuşgan nurning tuşiş burçagi 35° bölsa, qaytiş burçagi qança?",
+  "options": [
+   "55°",
+   "70°",
+   "145°",
+   "35°"
+  ],
+  "correct": 3,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f9-20",
+  "subject": "Fizika",
+  "grade": 9,
+  "topic": "PISA uslubi: issiqlikdan kengayiş",
+  "question": "Yozda elektr simlari salqilanib qolişining sababi nima?",
+  "options": [
+   "Issiqlikdan kengayiş",
+   "Massa oşişi",
+   "Tok yöqligi",
+   "Şamol yöqligi"
+  ],
+  "correct": 0,
+  "source": "9-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-01",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Kinematika",
+  "question": "Tezlanişning birligi qaysi?",
+  "options": [
+   "m/s",
+   "m",
+   "m/s²",
+   "N/kg²"
+  ],
+  "correct": 2,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-02",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Masala",
+  "question": "Jism tinç holatdan 2 m/s² tezlaniş bilan harakatlansa, 5 s dan keyin tezligi qança?",
+  "options": [
+   "10 m/s",
+   "7 m/s",
+   "2,5 m/s",
+   "25 m/s"
+  ],
+  "correct": 0,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-03",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Dinamika",
+  "question": "Nyutonning ikkinçi qonuni formulasi qaysi?",
+  "options": [
+   "F = m/a",
+   "F = mv",
+   "F = m + a",
+   "F = ma"
+  ],
+  "correct": 3,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-04",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Masala",
+  "question": "5 kg massali jismga 20 N kuç taʼsir etsa, tezlaniş qança?",
+  "options": [
+   "100 m/s²",
+   "0,25 m/s²",
+   "4 m/s²",
+   "15 m/s²"
+  ],
+  "correct": 2,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-05",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Saqlaniş qonunlari",
+  "question": "Harakat miqdori (impuls) formulasi qaysi?",
+  "options": [
+   "p = ma",
+   "p = mv",
+   "p = mgh",
+   "p = F/S"
+  ],
+  "correct": 1,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-06",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Masala",
+  "question": "2 kg jism 3 m/s tezlik bilan harakatlanmoqda. Kinetik energiyasi qança?",
+  "options": [
+   "6 J",
+   "18 J",
+   "3 J",
+   "9 J"
+  ],
+  "correct": 3,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-07",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Energiya saqlaniş",
+  "question": "Erkin tuşayotgan jismda qaysi energiya qaysinisiga aylanadi?",
+  "options": [
+   "Kinetik energiya potensialga",
+   "Potensial energiya kinetikka",
+   "İssiqlik yoruğlikka",
+   "Elektr mexanikaga"
+  ],
+  "correct": 1,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-08",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Gidrostatika",
+  "question": "Suvga botirilgan jismga taʼsir etuvçi itaruvçi kuç qanday ataladi?",
+  "options": [
+   "Arximed kuçi",
+   "Lorens kuçi",
+   "Kulon kuçi",
+   "Amper kuçi"
+  ],
+  "correct": 0,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-09",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Molekulyar fizika",
+  "question": "İdeal gaz holat tenglamasi qaysi?",
+  "options": [
+   "p = mv",
+   "V = IR",
+   "pT = V",
+   "pV = νRT"
+  ],
+  "correct": 3,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-10",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Termodinamika",
+  "question": "Termodinamikaning birinçi qonuni qaysi?",
+  "options": [
+   "Q = U · I",
+   "Q = m / ρ",
+   "Q = ΔU + A",
+   "Q = F · v"
+  ],
+  "correct": 2,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-11",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Termodinamika",
+  "question": "Adiabatik jarayonda nima yuz bermaydi?",
+  "options": [
+   "Haroratning özgarişi",
+   "Hajmning özgarişi",
+   "Bosimning özgarişi",
+   "Atrof bilan issiqlik almaşinuvi"
+  ],
+  "correct": 3,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-12",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Kulon qonuni",
+  "question": "İkki nuqtaviy zaryad orasidagi masofa 2 marta oşsa, taʼsir kuçi qanday özgaradi?",
+  "options": [
+   "2 marta kamayadi",
+   "4 marta kamayadi",
+   "4 marta oşadi",
+   "Özgarmaydi"
+  ],
+  "correct": 1,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-13",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Elektrostatika",
+  "question": "Kondensator nima uçun xizmat qiladi?",
+  "options": [
+   "Tokni ölçaş",
+   "Qarşilikni yöqotiş",
+   "Elektr zaryadini töplaş",
+   "Issiqlik hosil qiliş"
+  ],
+  "correct": 2,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-14",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Turli muhitlarda tok",
+  "question": "Toza yarimötkazgiçda harorat oşsa, qarşilik qanday özgaradi?",
+  "options": [
+   "Kamayadi",
+   "Oşadi",
+   "Özgarmaydi",
+   "Çeksiz böladi"
+  ],
+  "correct": 0,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-15",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "Turli muhitlarda tok",
+  "question": "Elektrolitlarda elektr tokini nima taşiydi?",
+  "options": [
+   "Faqat elektronlar",
+   "İonlar",
+   "Neytronlar",
+   "Fotonlar"
+  ],
+  "correct": 1,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-16",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikda jismning tezligi berilgan. 0–2 s oraliğida tezlaniş qança?",
+  "options": [
+   "8 m/s²",
+   "4 m/s²",
+   "2 m/s²",
+   "16 m/s²"
+  ],
+  "correct": 1,
+  "source": "10-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f10-1.png"
+  ]
+ },
+ {
+  "id": "f10-17",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "TIMSS uslubi: grafik yuzasi",
+  "question": "Grafikka köra jism 6 s davomida qança yöl bosgan?",
+  "options": [
+   "32 m",
+   "48 m",
+   "24 m",
+   "16 m"
+  ],
+  "correct": 0,
+  "source": "10-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f10-1.png"
+  ]
+ },
+ {
+  "id": "f10-18",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "PISA uslubi: yöl xavfsizligi",
+  "question": "Avtomobil tezligi 2 marta oşsa, tormozlaniş yöli (bir xil işqalanişda) qanday özgaradi?",
+  "options": [
+   "2 marta oşadi",
+   "Özgarmaydi",
+   "2 marta kamayadi",
+   "4 marta oşadi"
+  ],
+  "correct": 3,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-19",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "PISA uslubi: xavfsizlik",
+  "question": "Nima uçun xavfsizlik kamari halokatda hayotni saqlaydi?",
+  "options": [
+   "Avtomobil massasini kamaytiradi",
+   "Tezlikni oşiradi",
+   "Yölovçini inersiya bilan oldinga otilib ketişdan tutib qoladi",
+   "Oğirlik kuçini yöqotadi"
+  ],
+  "correct": 2,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f10-20",
+  "subject": "Fizika",
+  "grade": 10,
+  "topic": "PISA uslubi: bosim",
+  "question": "Keng tasmali traktor yumşoq tuproqqa botmaydi. Sababi?",
+  "options": [
+   "Yuza katta bölgani uçun bosim kiçik",
+   "Massa kiçik",
+   "Oğirlik kuçi yöq",
+   "Tezlik katta"
+  ],
+  "correct": 0,
+  "source": "10-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-01",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Magnit maydon",
+  "question": "Magnit induksiyasining birligi qaysi?",
+  "options": [
+   "Veber",
+   "Genri",
+   "Farad",
+   "Tesla"
+  ],
+  "correct": 3,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-02",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Magnit maydon",
+  "question": "Magnit maydonda harakatlanayotgan zaryadga taʼsir etuvçi kuç qanday ataladi?",
+  "options": [
+   "Arximed kuçi",
+   "Lorens kuçi",
+   "Elastiklik kuçi",
+   "İşqalaniş kuçi"
+  ],
+  "correct": 1,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-03",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Elektromagnit induksiya",
+  "question": "Elektromagnit induksiya hodisasini kim kaşf etgan?",
+  "options": [
+   "İ. Nyuton",
+   "M. Faradey",
+   "Ş. Kulon",
+   "A. Eynşteyn"
+  ],
+  "correct": 1,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-04",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Transformator",
+  "question": "Transformator qaysi hodisaga asoslanib işlaydi?",
+  "options": [
+   "Fotoeffekt",
+   "Radioaktivlik",
+   "Elektromagnit induksiya",
+   "Diffuziya"
+  ],
+  "correct": 2,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-05",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Masala",
+  "question": "Birlamçi çulğamda 100, ikkilamçida 500 öram bor. 220 V berilsa, ikkilamçi kuçlaniş qança (ideal)?",
+  "options": [
+   "44 V",
+   "1100 V",
+   "220 V",
+   "500 V"
+  ],
+  "correct": 1,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-06",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Tebranişlar",
+  "question": "Tebraniş davri 0,02 s bölsa, çastotasi qança?",
+  "options": [
+   "20 Hz",
+   "200 Hz",
+   "0,5 Hz",
+   "50 Hz"
+  ],
+  "correct": 3,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-07",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Elektromagnit tölqinlar",
+  "question": "Vakuumda elektromagnit tölqin tezligi qança?",
+  "options": [
+   "3·10⁸ m/s",
+   "340 m/s",
+   "3·10⁵ m/s",
+   "1500 m/s"
+  ],
+  "correct": 0,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-08",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Tölqin optikasi",
+  "question": "Yoruğlikning tölqin tabiatini körsatadigan hodisa qaysi?",
+  "options": [
+   "Interferensiya",
+   "Fotoeffekt",
+   "Radioaktiv yemiriliş",
+   "Elektroliz"
+  ],
+  "correct": 0,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-09",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: tabiat hodisasi",
+  "question": "Kamalak hosil bölişi qaysi hodisa bilan tuşuntiriladi?",
+  "options": [
+   "Elektr induksiyasi",
+   "Diffuziya",
+   "Rezonans",
+   "Yoruğlik dispersiyasi"
+  ],
+  "correct": 3,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-10",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Nisbiylik",
+  "question": "Nisbiylik nazariyasi muallifi kim?",
+  "options": [
+   "M. Plank",
+   "N. Bor",
+   "E. Rezerford",
+   "A. Eynşteyn"
+  ],
+  "correct": 3,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-11",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Kvant fizikasi",
+  "question": "Foton energiyasi qaysi formula bilan topiladi?",
+  "options": [
+   "E = mgh",
+   "E = hν",
+   "E = IUt",
+   "E = kx"
+  ],
+  "correct": 1,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-12",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Fotoeffekt",
+  "question": "Fotoeffektda metalldan nima uçib çiqadi?",
+  "options": [
+   "Protonlar",
+   "Neytronlar",
+   "Alfa-zarralar",
+   "Elektronlar"
+  ],
+  "correct": 3,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-13",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "Atom yadrosi",
+  "question": "Atom yadrosi nimalardan tuzilgan?",
+  "options": [
+   "Proton va neytronlardan",
+   "Elektron va protonlardan",
+   "Faqat elektronlardan",
+   "Fotonlardan"
+  ],
+  "correct": 0,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-14",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: radioaktivlik",
+  "question": "Yarim yemiriliş davri 5 kun. 80 g moddadan 15 kundan keyin qança qoladi?",
+  "options": [
+   "20 g",
+   "10 g",
+   "40 g",
+   "5 g"
+  ],
+  "correct": 1,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-15",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikda tebraniş berilgan. Amplituda qança?",
+  "options": [
+   "5 sm",
+   "10 sm",
+   "0,4 sm",
+   "0,8 sm"
+  ],
+  "correct": 0,
+  "source": "11-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f11-1.png"
+  ]
+ },
+ {
+  "id": "f11-16",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "TIMSS uslubi: grafik",
+  "question": "Grafikka köra tebraniş davri qança?",
+  "options": [
+   "0,2 s",
+   "0,8 s",
+   "0,4 s",
+   "5 s"
+  ],
+  "correct": 2,
+  "source": "11-sinf fizika dasturi asosida",
+  "images": [
+   "assets/q/f11-1.png"
+  ]
+ },
+ {
+  "id": "f11-17",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: rezonans",
+  "question": "Köprikdan askarlar qadamni moslamay ötişining sababi nima?",
+  "options": [
+   "İşqalanişni oşiriş",
+   "Tovuşni kamaytiriş",
+   "Rezonansning oldini oliş",
+   "Massani kamaytiriş"
+  ],
+  "correct": 2,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-18",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: energiya uzatiş",
+  "question": "Elektr energiyasi uzoqqa nega yuqori kuçlanişda uzatiladi?",
+  "options": [
+   "Simlarda issiqlik isrofi kamayadi",
+   "Simlar qarşiligi yöqoladi",
+   "Tok tezroq oqadi",
+   "Xavfsizroq bölgani uçun"
+  ],
+  "correct": 0,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-19",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: texnologiya",
+  "question": "Mobil telefon aloqasi nimadan foydalanadi?",
+  "options": [
+   "Rentgen nurlaridan",
+   "Tovuş tölqinlaridan",
+   "Radiotölqinlardan",
+   "Gamma nurlardan"
+  ],
+  "correct": 2,
+  "source": "11-sinf fizika dasturi asosida"
+ },
+ {
+  "id": "f11-20",
+  "subject": "Fizika",
+  "grade": 11,
+  "topic": "PISA uslubi: radiatsion xavfsizlik",
+  "question": "Rentgen xonasida qörğoşin ekranlar nima uçun qöyiladi?",
+  "options": [
+   "Xonani isitiş uçun",
+   "Yoruğlikni oşiriş uçun",
+   "Nurlanişdan himoyalaniş uçun",
+   "Tovuşni kuçaytiriş uçun"
+  ],
+  "correct": 2,
+  "source": "11-sinf fizika dasturi asosida"
  }
 ]
