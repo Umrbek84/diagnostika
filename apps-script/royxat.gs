@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 // diagnostika-royxat-api — sinf röyxatini faqat töğri sinf kodi bilan beradi.
 function doGet(e) {
   var p = (e && e.parameter) || {};
