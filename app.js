@@ -542,7 +542,8 @@
     } else {
       showGateAlert('');
     }
-    if (state.remote.notice) $('systemNoticeText').textContent = state.remote.notice;
+    $('systemNoticeText').textContent = state.remote.notice || '';
+    $('systemNoticeBox').hidden = !state.remote.notice;
 
     $('kpiSubjects').textContent = String(subjects.length);
     $('kpiQuestions').textContent = formatNum(state.questions.length);
