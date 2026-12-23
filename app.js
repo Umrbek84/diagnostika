@@ -263,11 +263,13 @@
     $('gateSchool').addEventListener('change', onGateSchoolChange);
     $('gateGrade').addEventListener('change', () => {
       const prev = $('gateSubject').value;
-      const list = $('gateGrade').value === '4' ? ['Matematika', 'Ona tili'] : getSubjects().filter((s) => s !== 'Ona tili');
+      const list = parseInt($('gateGrade').value, 10) === 4 ? ['Matematika', 'Ona tili'] : getSubjects().filter((s) => s !== 'Ona tili');
       $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>' +
         list.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
       if (list.includes(prev)) $('gateSubject').value = prev;
+      loadRoster();
     });
+    $('gatePin').addEventListener('input', loadRoster);
     $('gateSubject').addEventListener('change', onGateSubjectChange);
     $('entryForm').addEventListener('submit', onEntrySubmit);
     $('subjectSearch')?.addEventListener('input', renderSubjectsGrid);
@@ -574,9 +576,58 @@
     $('gateHintNote').textContent = hasTeachers
       ? `${state.teachers.length} nafar öquvçi röyxati ulangan. PIN-kod bilan kiring.`
       : `Namuna rejimi faol (PIN: ${state.remote.pin}). `;
+    setupRosterFields();
+  }
+
+  // Sinf röyxati: ism-familiyalar faqat sinf kodi töğri bölsa serverdan keladi
+  let rosterKey = '';
+  function fillClasses() {
+    const list = (CFG.classes || {})[$('gateSchool').value] || [];
+    $('gateGrade').innerHTML = '<option value="">Sinfni tanlang...</option>' +
+      list.map((c) => `<option value="${esc(c)}">${esc(c)} sinf</option>`).join('');
+    $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>';
+    loadRoster();
+  }
+
+  async function loadRoster() {
+    if (!CFG.rosterUrl) return;
+    const school = $('gateSchool').value, klass = $('gateGrade').value, code = $('gatePin').value.trim();
+    const sel = $('gateTeacher');
+    const key = `${school}|${klass}|${code}`;
+    if (key === rosterKey) return;
+    rosterKey = key;
+    const hint = (t) => { sel.innerHTML = `<option value="">${t}</option>`; };
+    if (!school || !klass || code.length !== 6) return hint('Avval sinf va 6 raqamli sinf kodini kiriting');
+    hint('Röyxat yuklanmoqda...');
+    try {
+      const q = new URLSearchParams({ school, klass, code });
+      const data = await (await fetch(`${CFG.rosterUrl}?${q}`)).json();
+      if (key !== rosterKey) return;
+      if (!data.ok) return hint(data.error || 'Sinf kodi notöğri');
+      sel.innerHTML = '<option value="">Ism-familiyangizni tanlang...</option>' +
+        data.names.map((n) => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
+    } catch (e) {
+      if (key !== rosterKey) return;
+      rosterKey = '';
+      hint('Röyxat yuklanmadi, internetni tekşiring');
+    }
+  }
+
+  function setupRosterFields() {
+    if (!CFG.rosterUrl) return;
+    const pinField = $('gatePin').closest('.field');
+    const nameField = $('gateTeacher').closest('.field');
+    nameField.parentNode.insertBefore(pinField, nameField);
+    pinField.querySelector('label').innerHTML = '<span>4. Sinf kodi</span><span style="font-weight:500;color:var(--muted);">6 raqamli</span>';
+    nameField.querySelector('label').innerHTML = '<span>5. Öquvçi</span>';
+    $('gateTeacher').style.display = 'block';
+    $('gateTeacherInput').style.display = 'none';
+    $('gateTeacher').innerHTML = '<option value="">Avval sinf va 6 raqamli sinf kodini kiriting</option>';
+    $('gateHintNote').textContent = 'Sinf kodini sinf rahbari yoki öqituvçidan oling.';
   }
 
   function onGateSchoolChange() {
+    fillClasses();
     if (!state.teachers.length) return;
     const school = $('gateSchool').value;
     const subs = Array.from(new Set(
@@ -663,8 +714,10 @@
 
     const school = $('gateSchool').value.trim();
     const subject = $('gateSubject').value.trim();
-    const grade = $('gateGrade').value;
-    const teacher = (state.teachers.length ? $('gateTeacher').value : $('gateTeacherInput').value).trim();
+    const klass = $('gateGrade').value;
+    const grade = klass.split('-')[0];
+    const useList = Boolean(CFG.rosterUrl) || state.teachers.length > 0;
+    const teacher = (useList ? $('gateTeacher').value : $('gateTeacherInput').value).trim();
     const pin = $('gatePin').value.trim();
 
     if (!school) return showGateAlert('Iltimos, maktabni tanlang.');
@@ -699,7 +752,7 @@
     if (!isMaster) {
       const curWeek = getWeekKey(new Date());
       const prevThisWeek = state.results.find(
-        (r) => r.school === school && r.grade === grade && r.subject === subject && r.name === teacher && getWeekKey(r) === curWeek
+        (r) => r.school === school && (r.klass || r.grade) === (klass || grade) && r.subject === subject && r.name === teacher && getWeekKey(r) === curWeek
       );
       if (prevThisWeek) {
         return showGateAlert(
@@ -708,7 +761,9 @@
       }
     }
 
-    if (state.teachers.length) {
+    if (CFG.rosterUrl) {
+      // sinf kodi röyxat yuklanişida serverda tekşirilgan
+    } else if (state.teachers.length) {
       const rec = state.teachers.find((t) => t.school === school && t.subject === subject && t.name === teacher);
       if (!rec && !isMaster) return showGateAlert('Siz uşbu diagnostika röyxatida topilmadingiz.');
       const validPin = String(state.remote.pin || CFG.defaultPin);
@@ -723,7 +778,7 @@
     if (!pool.length) return showGateAlert(`${grade}-sinf uçun bu fandan savollar hali yuklanmagan.`);
 
     const selected = pool.slice(0, CFG.questionsPerTest || 40).map(shuffleQuestionOptions);
-    startExam({ teacher, school, grade, subject, list: selected, isRetryWrong: false });
+    startExam({ teacher, school, grade, klass, subject, list: selected, isRetryWrong: false });
   }
 
   function shuffleArray(arr) {
@@ -747,13 +802,14 @@
     };
   }
 
-  function startExam({ teacher, school, grade, subject, list, isRetryWrong }) {
+  function startExam({ teacher, school, grade, klass, subject, list, isRetryWrong }) {
     clearInterval(state.exam.timerId);
     state.exam = {
       active: true,
       teacher,
       school,
       grade,
+      klass,
       subject,
       isRetryWrong,
       list,
@@ -768,7 +824,7 @@
     };
 
     $('examSubjectTitle').textContent = isRetryWrong ? `${subject} — Xatolar ustida işlaş` : subject;
-    $('examTeacherMeta').textContent = `${teacher} · ${school}, ${grade}-sinf`;
+    $('examTeacherMeta').textContent = `${teacher} · ${school}, ${klass || grade} sinf`;
     $('switchCount').textContent = '0';
     $('totalCount').textContent = String(list.length);
 
@@ -979,6 +1035,7 @@
       date: new Date().toLocaleString('uz-UZ'),
       school: ex.school,
       grade: ex.grade,
+      klass: ex.klass,
       subject: ex.subject,
       name: ex.teacher,
       correct,
@@ -1075,6 +1132,7 @@
         teacher: state.exam.teacher,
         school: state.exam.school,
         grade: state.exam.grade,
+        klass: state.exam.klass,
         subject: state.exam.subject,
         isRetryWrong: state.exam.isRetryWrong,
         list: state.exam.list,
@@ -1103,7 +1161,7 @@
           timerId: null
         };
         $('examSubjectTitle').textContent = saved.subject;
-        $('examTeacherMeta').textContent = `${saved.teacher} · ${saved.school}, ${saved.grade}-sinf`;
+        $('examTeacherMeta').textContent = `${saved.teacher} · ${saved.school}, ${saved.klass || saved.grade} sinf`;
         $('switchCount').textContent = String(saved.switches || 0);
         $('totalCount').textContent = String(saved.list.length);
         switchView('exam');
@@ -1119,7 +1177,7 @@
     $('resScore').textContent = `${r.correct}/${r.total}`;
     $('resPercent').textContent = `${String(r.percent).replace('.', ',')}%`;
     $('resSubjectBadge').textContent = r.subject;
-    $('resTeacherTitle').textContent = `${r.name} · ${r.school}, ${r.grade}-sinf`;
+    $('resTeacherTitle').textContent = `${r.name} · ${r.school}, ${r.klass || r.grade} sinf`;
     $('resCorrect').textContent = String(r.correct);
     $('resWrong').textContent = String(r.wrong);
     $('resSkipped').textContent = String(r.skipped);
@@ -1226,7 +1284,7 @@
         <tr>
           <td>${idx + 1}</td>
           <td><button type="button" class="teacher-link" data-res-id="${esc(r.id)}">${esc(r.name)}</button></td>
-          <td>${esc(r.school)}, ${esc(r.grade)}-sinf</td>
+          <td>${esc(r.school)}, ${esc(r.klass || r.grade)} sinf</td>
           <td>${esc(r.subject)}</td>
           <td>${r.correct}/${r.total}</td>
           <td><span class="status-tag ${cls}">${String(r.percent).replace('.', ',')}%</span>${dynHtml}</td>
@@ -1372,7 +1430,7 @@
       return {
         school,
         tests: list.length,
-        pupils: new Set(list.map((r) => `${r.grade}|${String(r.name).toLowerCase()}`)).size,
+        pupils: new Set(list.map((r) => `${r.klass || r.grade}|${String(r.name).toLowerCase()}`)).size,
         grades: Array.from(new Set(list.map((r) => Number(r.grade)))).sort((a, b) => a - b).join(', '),
         avg: list.length ? Math.round((list.reduce((s, r) => s + r.percent, 0) / list.length) * 10) / 10 : null
       };
