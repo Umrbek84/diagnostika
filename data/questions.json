@@ -3555,7 +3555,7 @@
    "2-aravaça",
    "1-aravaça",
    "Ikkala aravaça ham",
-   "Hech qaysi aravaça"
+   "Heç qaysi aravaça"
   ],
   "correct": 1,
   "source": "7-sinf Fizika darsligi",
@@ -3670,7 +3670,7 @@
   "subject": "Fizika",
   "grade": 7,
   "topic": "9-§",
-  "question": "Jismning tezligi 10 s ichida 20 m/s dan 5 m/s gaça kamaydi. Tezlanişi qança?",
+  "question": "Jismning tezligi 10 s içida 20 m/s dan 5 m/s gaça kamaydi. Tezlanişi qança?",
   "options": [
    "1,5 m/s²",
    "−2,5 m/s²",
@@ -3741,7 +3741,7 @@
    "1-nayning",
    "2-nayning",
    "Ikkala nayning ham",
-   "Hech qaysi nayning"
+   "Heç qaysi nayning"
   ],
   "correct": 1,
   "source": "7-sinf Fizika darsligi",
@@ -6733,7 +6733,7 @@
   "subject": "Matematika",
   "grade": 5,
   "topic": "PISA uslubi: xarid",
-  "question": "1 kg olma 14 000 söm. Lola 2,5 kg olma olib, 50 000 söm berdi. Qancha qaytim oladi?",
+  "question": "1 kg olma 14 000 söm. Lola 2,5 kg olma olib, 50 000 söm berdi. Qança qaytim oladi?",
   "options": [
    "15 000 söm",
    "35 000 söm",
@@ -6748,7 +6748,7 @@
   "subject": "Matematika",
   "grade": 5,
   "topic": "PISA uslubi: hayotiy vaziyat",
-  "question": "Poyezd soat 07:45 da yölga çiqib, 10:20 da manzilga yetdi. U qancha vaqt yurgan?",
+  "question": "Poyezd soat 07:45 da yölga çiqib, 10:20 da manzilga yetdi. U qança vaqt yurgan?",
   "options": [
    "3 soat 25 daqiqa",
    "2 soat 75 daqiqa",
@@ -7039,7 +7039,7 @@
   "subject": "Matematika",
   "grade": 6,
   "topic": "PISA uslubi: masştab",
-  "question": "Xaritada 1 sm joyda 5 km ga töğri keladi. Xaritadagi 6,4 sm masofa joyda qancha?",
+  "question": "Xaritada 1 sm joyda 5 km ga töğri keladi. Xaritadagi 6,4 sm masofa joyda qança?",
   "options": [
    "11,4 km",
    "30 km",
@@ -7327,7 +7327,7 @@
   "subject": "Matematika",
   "grade": 7,
   "topic": "PISA uslubi: grafik",
-  "question": "Grafikka qarang. Avtomobilning tezligi qancha?",
+  "question": "Grafikka qarang. Avtomobilning tezligi qança?",
   "options": [
    "180 km/soat",
    "30 km/soat",
@@ -7345,7 +7345,7 @@
   "subject": "Matematika",
   "grade": 7,
   "topic": "PISA uslubi: tarif",
-  "question": "Telefon tarifi: oyiga 20 000 söm va har bir GB uçun 3 000 söm. 8 GB işlatilsa, qancha tölanadi?",
+  "question": "Telefon tarifi: oyiga 20 000 söm va har bir GB uçun 3 000 söm. 8 GB işlatilsa, qança tölanadi?",
   "options": [
    "24 000 söm",
    "184 000 söm",
@@ -7375,7 +7375,7 @@
   "subject": "Matematika",
   "grade": 7,
   "topic": "Ehtimollik",
-  "question": "Qopda 3 ta qizil va 7 ta kök şar bor. Tavakkaliga olingan şarning qizil bölişi ehtimoli qancha?",
+  "question": "Qopda 3 ta qizil va 7 ta kök şar bor. Tavakkaliga olingan şarning qizil bölişi ehtimoli qança?",
   "options": [
    "0,7",
    "3/7",
@@ -7651,7 +7651,7 @@
   "subject": "Matematika",
   "grade": 8,
   "topic": "PISA uslubi: moliya",
-  "question": "Omonatga 2 000 000 söm yiliga 20 % bilan qöyildi. Bir yildan söng hisobda qancha pul böladi?",
+  "question": "Omonatga 2 000 000 söm yiliga 20 % bilan qöyildi. Bir yildan söng hisobda qança pul böladi?",
   "options": [
    "2 400 000 söm",
    "2 020 000 söm",
@@ -8002,7 +8002,7 @@
   "subject": "Matematika",
   "grade": 9,
   "topic": "Ehtimollik",
-  "question": "Tanga ikki marta taşlanganda ikkala safar ham gerb tuşiş ehtimoli qancha?",
+  "question": "Tanga ikki marta taşlanganda ikkala safar ham gerb tuşiş ehtimoli qança?",
   "options": [
    "1/2",
    "1/3",
@@ -8263,7 +8263,7 @@
   "subject": "Matematika",
   "grade": 10,
   "topic": "PISA uslubi: moliya",
-  "question": "Narx ikki marta ketma-ket 10 % dan oşirildi. Umumiy oşiş qancha?",
+  "question": "Narx ikki marta ketma-ket 10 % dan oşirildi. Umumiy oşiş qança?",
   "options": [
    "20 %",
    "22 %",
@@ -8278,7 +8278,7 @@
   "subject": "Matematika",
   "grade": 10,
   "topic": "PISA uslubi: öxşaşlik",
-  "question": "Balandligi 10 m daraxtning soyasi 15 m. Şu paytda soyasi 6 m bölgan ustunning balandligi qancha?",
+  "question": "Balandligi 10 m daraxtning soyasi 15 m. Şu paytda soyasi 6 m bölgan ustunning balandligi qança?",
   "options": [
    "9 m",
    "1 m",
@@ -8503,7 +8503,7 @@
   "subject": "Matematika",
   "grade": 11,
   "topic": "Ehtimollik",
-  "question": "6 ta ağ va 4 ta qora şardan tavakkaliga 1 tasi olindi. Ağ şar çiqiş ehtimoli qancha?",
+  "question": "6 ta ağ va 4 ta qora şardan tavakkaliga 1 tasi olindi. Ağ şar çiqiş ehtimoli qança?",
   "options": [
    "0,4",
    "1/6",
@@ -8569,7 +8569,7 @@
   "subject": "Matematika",
   "grade": 11,
   "topic": "PISA uslubi: moliya",
-  "question": "Kompyuter narxi 8 000 000 söm bölib, har yili 10 % ga arzonlaşadi. İkki yildan söng narxi qancha böladi?",
+  "question": "Kompyuter narxi 8 000 000 söm bölib, har yili 10 % ga arzonlaşadi. İkki yildan söng narxi qança böladi?",
   "options": [
    "6 480 000 söm",
    "6 400 000 söm",
@@ -8584,7 +8584,7 @@
   "subject": "Matematika",
   "grade": 11,
   "topic": "PISA uslubi: optimallaştiriş",
-  "question": "Perimetri 40 m bölgan töğri törtburçak şaklidagi maydonning eng katta yuzi qancha?",
+  "question": "Perimetri 40 m bölgan töğri törtburçak şaklidagi maydonning eng katta yuzi qança?",
   "options": [
    "400 m²",
    "96 m²",
@@ -8856,7 +8856,7 @@
   "topic": "TIMSS uslubi: fayl turlari",
   "question": "Jadvalga qarang. Qaysi fayl — rasm?",
   "options": [
-   "insho.docx",
+   "inşo.docx",
    "qöşiq.mp3",
    "rasm1.png",
    "Hammasi"
@@ -8872,7 +8872,7 @@
   "subject": "Informatika",
   "grade": 5,
   "topic": "PISA uslubi: hayotiy vaziyat",
-  "question": "Aziz insho yozdi va ertaga davom ettirmoqçi. Avval nima qiliş kerak?",
+  "question": "Aziz inşo yozdi va ertaga davom ettirmoqçi. Avval nima qiliş kerak?",
   "options": [
    "Faylni saqlaş",
    "Monitorni öçiriş",
@@ -9082,7 +9082,7 @@
   "subject": "Informatika",
   "grade": 6,
   "topic": "Rasm joylaştiriş",
-  "question": "Hujjatga rasm qöşiş uçun qaysi menyu ochiladi?",
+  "question": "Hujjatga rasm qöşiş uçun qaysi menyu oçiladi?",
   "options": [
    "Qöyiş (Insert)",
    "Fayl",
@@ -9100,7 +9100,7 @@
   "question": "Sahifa raqami qaysi menyu orqali qöyiladi?",
   "options": [
    "Qöyiş (Insert)",
-   "Bosh sahifa",
+   "Boş sahifa",
    "Körinişlar",
    "Taqriz"
   ],
@@ -9131,7 +9131,7 @@
   "options": [
    "Qisqa xat yozilganda",
    "Ariza yozilganda",
-   "Hech qaçon",
+   "Heç qaçon",
    "Keng jadval çop etilganda"
   ],
   "correct": 3,
@@ -9614,7 +9614,7 @@
   "options": [
    "Rasm tahrirlaş",
    "Viruslarni yöqotiş",
-   "Masofaviy öquv kurslarini tashkil etiş",
+   "Masofaviy öquv kurslarini taşkil etiş",
    "Musiqa yoziş"
   ],
   "correct": 2,
@@ -9735,7 +9735,7 @@
    "İnternetsiz işlaydi",
    "Köp auditoriyaga tez yetib boradi",
    "Umuman vaqt talab qilmaydi",
-   "Hech qanday xavfi yöq"
+   "Heç qanday xavfi yöq"
   ],
   "correct": 1,
   "source": "8-sinf informatika dasturi asosida"
@@ -9875,7 +9875,7 @@
   "options": [
    "Bittasi yolğon bölsa",
    "Ikkalasi rost bölsa",
-   "Hech qaçon",
+   "Heç qaçon",
    "Ikkala mulohaza yolğon bölganda"
   ],
   "correct": 3,
@@ -10488,7 +10488,7 @@
    "Darhol haqiqat deb oliş",
    "Hammaga tarqatiş",
    "Işonçli manbadan tekşiriş",
-   "Hech qaçon öqimaslik"
+   "Heç qaçon öqimaslik"
   ],
   "correct": 2,
   "source": "11-sinf informatika dasturi asosida"
@@ -10748,7 +10748,7 @@
   "options": [
    "Darhol tölaş",
    "Karta parolini yuboriş",
-   "Sotuvçi işonçliligini tekşirmaguncha tölamaslik",
+   "Sotuvçi işonçliligini tekşirmagunça tölamaslik",
    "SMS kodni aytiş"
   ],
   "correct": 2,
