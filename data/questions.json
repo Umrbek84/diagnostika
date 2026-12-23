@@ -1,155 +1,5 @@
 [
  {
-  "id": "mat4_1",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "729 + 33 = ?",
-  "options": [
-   "762",
-   "772",
-   "761",
-   "752"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_2",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "858 − 72 = ?",
-  "options": [
-   "786",
-   "796",
-   "787",
-   "776"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_3",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Köpaytiriş",
-  "question": "39 · 9 = ?",
-  "options": [
-   "351",
-   "390",
-   "342",
-   "361"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_4",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "476 + 21 = ?",
-  "options": [
-   "497",
-   "507",
-   "496",
-   "487"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_5",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "132 − 45 = ?",
-  "options": [
-   "87",
-   "97",
-   "88",
-   "77"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_6",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Köpaytiriş",
-  "question": "25 · 5 = ?",
-  "options": [
-   "125",
-   "150",
-   "120",
-   "135"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_7",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "488 + 30 = ?",
-  "options": [
-   "518",
-   "528",
-   "517",
-   "508"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_8",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "772 − 62 = ?",
-  "options": [
-   "710",
-   "720",
-   "711",
-   "700"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_9",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Köpaytiriş",
-  "question": "26 · 9 = ?",
-  "options": [
-   "234",
-   "260",
-   "225",
-   "244"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
-  "id": "mat4_10",
-  "subject": "Matematika",
-  "grade": 4,
-  "topic": "Qöşiş va ayiriş",
-  "question": "327 + 27 = ?",
-  "options": [
-   "354",
-   "364",
-   "353",
-   "344"
-  ],
-  "correct": 0,
-  "source": "namuna"
- },
- {
   "id": "mat5_11",
   "subject": "Matematika",
   "grade": 5,
@@ -6748,5 +6598,623 @@
   ],
   "correct": 2,
   "source": "7-sinf Fizika darsligi"
+ },
+ {
+  "id": "g4m-01",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Sonlarni raqamlaş",
+  "question": "«Uç yuz beş ming qirq ikki» soni raqamlar bilan qanday yoziladi?",
+  "options": [
+   "3 542",
+   "305 042",
+   "35 042",
+   "305 420"
+  ],
+  "correct": 1,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-02",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Xona birliklari",
+  "question": "804 372 sonida 8 raqami qaysi xonada turibdi?",
+  "options": [
+   "Ön minglar xonasida",
+   "Minglar xonasida",
+   "Yuzlar xonasida",
+   "Yuz minglar xonasida"
+  ],
+  "correct": 3,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-03",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Ifodalar",
+  "question": "46 347 − (35 600 + 1 400) ifodaning qiymatini toping.",
+  "options": [
+   "12 147",
+   "8 347",
+   "9 347",
+   "83 347"
+  ],
+  "correct": 2,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-04",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Amallar tartibi",
+  "question": "800 − 80 : 4 · 5 ifodaning qiymati neçaga teng?",
+  "options": [
+   "900",
+   "796",
+   "700",
+   "3 600"
+  ],
+  "correct": 2,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-05",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Böliş",
+  "question": "Bölişni bajaring: 90 470 : 5",
+  "options": [
+   "1 894",
+   "18 094",
+   "18 940",
+   "18 194"
+  ],
+  "correct": 1,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-06",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Tenglama",
+  "question": "x + 136 = 500 tenglamani yeçing.",
+  "options": [
+   "x = 636",
+   "x = 464",
+   "x = 364",
+   "x = 374"
+  ],
+  "correct": 2,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-07",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Ölçov birliklari",
+  "question": "5 t − 455 kg neçaga teng?",
+  "options": [
+   "4 545 kg",
+   "45 kg",
+   "5 455 kg",
+   "4 455 kg"
+  ],
+  "correct": 0,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-08",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Yuza",
+  "question": "Tomoni 8 sm bölgan kvadratning yuzini toping.",
+  "options": [
+   "32 sm²",
+   "16 sm²",
+   "64 sm",
+   "64 sm²"
+  ],
+  "correct": 3,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-09",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Qoldiqli böliş",
+  "question": "274 : 10 amalida bölinma va qoldiqni toping.",
+  "options": [
+   "27 (qoldiq 4)",
+   "2 (qoldiq 74)",
+   "27 (qoldiq 0)",
+   "24 (qoldiq 7)"
+  ],
+  "correct": 0,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-10",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "Masala",
+  "question": "Bitta döppi tikişga 3 dm mato ketadi. 12 m matodan neçta döppi tikiş mumkin?",
+  "options": [
+   "40 ta",
+   "4 ta",
+   "36 ta",
+   "400 ta"
+  ],
+  "correct": 0,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-11",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: ma’lumotlar",
+  "question": "Diagrammaga qarang. Payşanba kuni duşanbaga qaraganda neçta köp kitob olingan?",
+  "options": [
+   "5 ta",
+   "15 ta",
+   "20 ta",
+   "25 ta"
+  ],
+  "correct": 2,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-diagramma.png"
+  ]
+ },
+ {
+  "id": "g4m-12",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: ma’lumotlar",
+  "question": "Diagrammaga qarang. Beş kunda jami neçta kitob olingan?",
+  "options": [
+   "160 ta",
+   "140 ta",
+   "150 ta",
+   "170 ta"
+  ],
+  "correct": 0,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-diagramma.png"
+  ]
+ },
+ {
+  "id": "g4m-13",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: piktogramma",
+  "question": "Rasmda sinflar ekkan köçatlar körsatilgan. 4-V sinf 4-B sinfdan neçta köp köçat ekkan?",
+  "options": [
+   "3 ta",
+   "12 ta",
+   "9 ta",
+   "24 ta"
+  ],
+  "correct": 1,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-kocat.png"
+  ]
+ },
+ {
+  "id": "g4m-14",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: geometriya",
+  "question": "Har bir katakning tomoni 1 sm. Böyalgan şaklning yuzi qança?",
+  "options": [
+   "10 sm²",
+   "14 sm²",
+   "18 sm²",
+   "20 sm²"
+  ],
+  "correct": 1,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-katak.png"
+  ]
+ },
+ {
+  "id": "g4m-15",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: geometriya",
+  "question": "Har bir katakning tomoni 1 sm. Böyalgan şaklning perimetri qança?",
+  "options": [
+   "14 sm",
+   "16 sm",
+   "18 sm",
+   "20 sm"
+  ],
+  "correct": 2,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-katak.png"
+  ]
+ },
+ {
+  "id": "g4m-16",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "TIMSS uslubi: qonuniyat",
+  "question": "Şakllar bir qoida asosida davom etadi. 10-şaklda neçta kvadrat böladi?",
+  "options": [
+   "9 ta",
+   "11 ta",
+   "55 ta",
+   "10 ta"
+  ],
+  "correct": 3,
+  "source": "4-sinf Matematika darsligi asosida",
+  "images": [
+   "assets/q/g4-naqsh.png"
+  ]
+ },
+ {
+  "id": "g4m-17",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Dars 8:30 da boşlandi va 45 daqiqa davom etdi. Dars soat necada tugadi?",
+  "options": [
+   "9:15",
+   "8:75",
+   "9:00",
+   "9:25"
+  ],
+  "correct": 0,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-18",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "PISA uslubi: xarid",
+  "question": "Daftar 2 500 söm, ruçka 3 000 söm. Aziza 4 ta daftar va 2 ta ruçka olib, 20 000 söm berdi. Unga neça söm qaytim beriladi?",
+  "options": [
+   "14 500 söm",
+   "16 000 söm",
+   "6 000 söm",
+   "4 000 söm"
+  ],
+  "correct": 3,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-19",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Muzeyga 58 ta öquvçi boradi. Bitta avtobusga 25 ta öquvçi siğadi. Kamida neçta avtobus kerak?",
+  "options": [
+   "2 ta",
+   "3 ta",
+   "8 ta",
+   "33 ta"
+  ],
+  "correct": 1,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4m-20",
+  "subject": "Matematika",
+  "grade": 4,
+  "topic": "PISA uslubi: hayotiy vaziyat",
+  "question": "Töğri törtburçak şaklidagi boğning böyi 30 m, eni 20 m. Uni bir qator panjara bilan öraş kerak, eni 3 m bölgan darvoza joyiga panjara qöyilmaydi. Neça metr panjara kerak?",
+  "options": [
+   "100 m",
+   "47 m",
+   "597 m",
+   "97 m"
+  ],
+  "correct": 3,
+  "source": "4-sinf Matematika darsligi asosida"
+ },
+ {
+  "id": "g4o-01",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Tovuşlar",
+  "question": "Qaysi qatorda faqat unli tovuşlar berilgan?",
+  "options": [
+   "b, d, g",
+   "o, m, a",
+   "s, t, u",
+   "o, a, i"
+  ],
+  "correct": 3,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-02",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Uyuşiq bölaklar",
+  "question": "«Gulzorda atirgul, lola va binafşa oçildi» gapida uyuşiq bölaklar qaysilar?",
+  "options": [
+   "atirgul, lola, binafşa",
+   "gulzorda, oçildi",
+   "lola, oçildi",
+   "gulzorda, atirgul"
+  ],
+  "correct": 0,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-03",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Gap bölaklari",
+  "question": "«Kiçkina Anvar qiziqarli kitob öqidi» gapining egasi qaysi?",
+  "options": [
+   "kiçkina",
+   "kitob",
+   "öqidi",
+   "Anvar"
+  ],
+  "correct": 3,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-04",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Gap bölaklari",
+  "question": "«Bolalar maktab boğida köçat ekişdi» gapining kesimi qaysi?",
+  "options": [
+   "bolalar",
+   "boğida",
+   "ekişdi",
+   "köçat"
+  ],
+  "correct": 2,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-05",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Kelişiklar",
+  "question": "«Daftarni» sözida qaysi kelişik qöşimçasi bor?",
+  "options": [
+   "Qaratqiç kelişigi",
+   "Jönaliş kelişigi",
+   "Çiqiş kelişigi",
+   "Tuşum kelişigi"
+  ],
+  "correct": 3,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-06",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Kelişiklar",
+  "question": "Jönaliş kelişigidagi söz qaysi?",
+  "options": [
+   "maktabning",
+   "maktabga",
+   "maktabda",
+   "maktabdan"
+  ],
+  "correct": 1,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-07",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Olmoş",
+  "question": "Qaysi qatorda kişilik olmoşlari berilgan?",
+  "options": [
+   "bu, şu, öşa",
+   "men, sen, u",
+   "kim, nima, qança",
+   "hamma, barça, bari"
+  ],
+  "correct": 1,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-08",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Fe’l zamonlari",
+  "question": "«Men ertaga buvimnikiga boraman» gapidagi fe’l qaysi zamonda?",
+  "options": [
+   "Ötgan zamon",
+   "Kelasi zamon",
+   "Hozirgi zamon",
+   "Zamon bildirmaydi"
+  ],
+  "correct": 1,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-09",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Söz turkumlari",
+  "question": "Qaysi söz sifat?",
+  "options": [
+   "olma",
+   "şirin",
+   "yedi",
+   "beşta"
+  ],
+  "correct": 1,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-10",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "Söz tarkibi",
+  "question": "«Gulçi» sözida -çi qöşimçasi qanday vazifa bajaradi?",
+  "options": [
+   "Köplik ma’nosini beradi",
+   "Kelişikni bildiradi",
+   "Yangi söz yasaydi",
+   "Zamonni bildiradi"
+  ],
+  "correct": 2,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-11",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: ma’lumotni topiş",
+  "question": "«Nodira bahorda hovliga ikkita bir xil olma köçati ekdi. Birinçisiga har kuni keçqurun suv quydi. Ikkinçisini esa faqat eslab qolganda suğordi. Yoz oxirida birinçi köçatning böyi Nodiraning yelkasiga yetdi, ikkinçisi esa tizzasidan sal baland edi. Bobosi köçatlarga qarab: “Daraxt ham e’tiborni sezadi”, — dedi. Ertasi kundan Nodira ikkala köçatni ham har kuni suğora boşladi.»\n\nNodira birinçi köçatni qaçon suğorardi?",
+  "options": [
+   "Faqat eslab qolganda",
+   "Har kuni keçqurun",
+   "Har kuni ertalab",
+   "Haftada bir marta"
+  ],
+  "correct": 1,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-12",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: xulosa çiqariş",
+  "question": "«Nodira bahorda hovliga ikkita bir xil olma köçati ekdi. Birinçisiga har kuni keçqurun suv quydi. Ikkinçisini esa faqat eslab qolganda suğordi. Yoz oxirida birinçi köçatning böyi Nodiraning yelkasiga yetdi, ikkinçisi esa tizzasidan sal baland edi. Bobosi köçatlarga qarab: “Daraxt ham e’tiborni sezadi”, — dedi. Ertasi kundan Nodira ikkala köçatni ham har kuni suğora boşladi.»\n\nNima uçun birinçi köçat baland ösdi?",
+  "options": [
+   "U boşqa turdagi daraxt bölgani uçun",
+   "Uni bobosi ekkani uçun",
+   "U muntazam suğorilgani uçun",
+   "U keçroq ekilgani uçun"
+  ],
+  "correct": 2,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-13",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: talqin",
+  "question": "«Nodira bahorda hovliga ikkita bir xil olma köçati ekdi. Birinçisiga har kuni keçqurun suv quydi. Ikkinçisini esa faqat eslab qolganda suğordi. Yoz oxirida birinçi köçatning böyi Nodiraning yelkasiga yetdi, ikkinçisi esa tizzasidan sal baland edi. Bobosi köçatlarga qarab: “Daraxt ham e’tiborni sezadi”, — dedi. Ertasi kundan Nodira ikkala köçatni ham har kuni suğora boşladi.»\n\nBobosining «Daraxt ham e’tiborni sezadi» degan sözi nimani anglatadi?",
+  "options": [
+   "Daraxt odam gapini eşitadi",
+   "Daraxtni suğoriş şart emas",
+   "Daraxt faqat yozda ösadi",
+   "Parvarişga qarab daraxt har xil ösadi"
+  ],
+  "correct": 3,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-14",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: baholaş",
+  "question": "«Nodira bahorda hovliga ikkita bir xil olma köçati ekdi. Birinçisiga har kuni keçqurun suv quydi. Ikkinçisini esa faqat eslab qolganda suğordi. Yoz oxirida birinçi köçatning böyi Nodiraning yelkasiga yetdi, ikkinçisi esa tizzasidan sal baland edi. Bobosi köçatlarga qarab: “Daraxt ham e’tiborni sezadi”, — dedi. Ertasi kundan Nodira ikkala köçatni ham har kuni suğora boşladi.»\n\nHikoya oxirida Nodiraning fe’l-atvorida qanday özgariş böldi?",
+  "options": [
+   "U mas’uliyatliroq böldi",
+   "U köçatlardan bezdi",
+   "U faqat birinçi köçatga qaradi",
+   "U yangi köçat ekdi"
+  ],
+  "correct": 0,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-15",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: asosiy fikr",
+  "question": "«Nodira bahorda hovliga ikkita bir xil olma köçati ekdi. Birinçisiga har kuni keçqurun suv quydi. Ikkinçisini esa faqat eslab qolganda suğordi. Yoz oxirida birinçi köçatning böyi Nodiraning yelkasiga yetdi, ikkinçisi esa tizzasidan sal baland edi. Bobosi köçatlarga qarab: “Daraxt ham e’tiborni sezadi”, — dedi. Ertasi kundan Nodira ikkala köçatni ham har kuni suğora boşladi.»\n\nMatnga eng mos sarlavha qaysi?",
+  "options": [
+   "Ikki köçat",
+   "Yoz ta’tili",
+   "Olma şarbati",
+   "Bobomning boği"
+  ],
+  "correct": 0,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-16",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: ma’lumotni topiş",
+  "question": "«Çumolilar bir-biri bilan hid orqali “gaplaşadi”. Ozuqa topgan çumoli inga qaytayotib, yölda hidli iz qoldiradi. Boşqa çumolilar şu iz böylab ozuqaga boradi. Har bir çumoli qaytişda izni yana kuçaytiradi. Ozuqa tugagaç, çumolilar iz qoldirmay qöyadi va hid asta-sekin yöqoladi.»\n\nÇumolilar bir-biriga xabarni nima orqali yetkazadi?",
+  "options": [
+   "Tovuş orqali",
+   "Rang orqali",
+   "Hid orqali",
+   "Qanot qoqiş orqali"
+  ],
+  "correct": 2,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-17",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: ma’lumotni topiş",
+  "question": "«Çumolilar bir-biri bilan hid orqali “gaplaşadi”. Ozuqa topgan çumoli inga qaytayotib, yölda hidli iz qoldiradi. Boşqa çumolilar şu iz böylab ozuqaga boradi. Har bir çumoli qaytişda izni yana kuçaytiradi. Ozuqa tugagaç, çumolilar iz qoldirmay qöyadi va hid asta-sekin yöqoladi.»\n\nHidli izni birinçi bölib qaysi çumoli qoldiradi?",
+  "options": [
+   "Ozuqani topgan çumoli",
+   "Indagi eng katta çumoli",
+   "Ozuqani kutayotgan çumoli",
+   "Eng oxirgi kelgan çumoli"
+  ],
+  "correct": 0,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-18",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: xulosa çiqariş",
+  "question": "«Çumolilar bir-biri bilan hid orqali “gaplaşadi”. Ozuqa topgan çumoli inga qaytayotib, yölda hidli iz qoldiradi. Boşqa çumolilar şu iz böylab ozuqaga boradi. Har bir çumoli qaytişda izni yana kuçaytiradi. Ozuqa tugagaç, çumolilar iz qoldirmay qöyadi va hid asta-sekin yöqoladi.»\n\nNima uçun köp çumoli yurgan yölda hid kuçli böladi?",
+  "options": [
+   "Yöl quyoşda isiydi",
+   "Ozuqa hidi inga yetadi",
+   "Har bir çumoli izni kuçaytiradi",
+   "Çumolilar tez yuradi"
+  ],
+  "correct": 2,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-19",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: voqealar ketma-ketligi",
+  "question": "«Çumolilar bir-biri bilan hid orqali “gaplaşadi”. Ozuqa topgan çumoli inga qaytayotib, yölda hidli iz qoldiradi. Boşqa çumolilar şu iz böylab ozuqaga boradi. Har bir çumoli qaytişda izni yana kuçaytiradi. Ozuqa tugagaç, çumolilar iz qoldirmay qöyadi va hid asta-sekin yöqoladi.»\n\nOzuqa tugagandan keyin nima sodir böladi?",
+  "options": [
+   "Hidli iz asta-sekin yöqoladi",
+   "Iz yanada kuçayadi",
+   "Çumolilar inni taşlab ketadi",
+   "Iz boşqa joyga köçadi"
+  ],
+  "correct": 0,
+  "source": "4-sinf Ona tili darsligi asosida"
+ },
+ {
+  "id": "g4o-20",
+  "subject": "Ona tili",
+  "grade": 4,
+  "topic": "PIRLS uslubi: matn maqsadi",
+  "question": "«Çumolilar bir-biri bilan hid orqali “gaplaşadi”. Ozuqa topgan çumoli inga qaytayotib, yölda hidli iz qoldiradi. Boşqa çumolilar şu iz böylab ozuqaga boradi. Har bir çumoli qaytişda izni yana kuçaytiradi. Ozuqa tugagaç, çumolilar iz qoldirmay qöyadi va hid asta-sekin yöqoladi.»\n\nBu matn nima maqsadda yozilgan?",
+  "options": [
+   "Kulgili voqeani aytib beriş uçun",
+   "Biror narsani sotiş uçun",
+   "Öyin qoidasini tuşuntiriş uçun",
+   "Çumolilar haqida ma’lumot beriş uçun"
+  ],
+  "correct": 3,
+  "source": "4-sinf Ona tili darsligi asosida"
  }
 ]
