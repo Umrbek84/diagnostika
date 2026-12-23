@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <!-- STICKY TOPBAR -->
@@ -29,6 +29,7 @@
       <nav class="top-nav" aria-label="Asosiy bölimlar">
         <button type="button" class="nav-pill active" data-nav="home">Diagnostika</button>
         <button type="button" class="nav-pill" data-nav="monitoring">Monitoring</button>
+        <button type="button" class="nav-pill" data-nav="davomat">Davomat</button>
         <a class="nav-pill" href="tahlil.html" style="text-decoration:none;">Tahlil</a>
       </nav>
 
@@ -309,6 +310,35 @@
       </div>
     </section>
 
+    <section id="view-davomat" class="container view" hidden>
+      <div class="section-header">
+        <div>
+          <h2>Davomat va maktablar kesimida tahlil</h2>
+          <p>Uşbu qurilmada topşirilgan testlar böyiça: maktablardan neça öquvçi qatnaşgani va örtaça natijasi.</p>
+        </div>
+      </div>
+      <div class="kpi-row" style="margin-bottom:16px;">
+        <div class="kpi-card"><span class="kpi-value" id="davSchools">0</span><span class="kpi-label">Qatnaşgan maktab</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davDone">0</span><span class="kpi-label">Qatnaşgan öquvçi</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davDebt">0</span><span class="kpi-label">Qatnaşmagan maktab</span></div>
+        <div class="kpi-card"><span class="kpi-value" id="davPct">0%</span><span class="kpi-label">Maktablar qamrovi</span></div>
+      </div>
+      <div class="filter-bar" style="margin-bottom:16px;">
+        <input type="search" id="davSearch" class="search-box" placeholder="Maktab nomini qidiriş..." style="min-width:0;" />
+        <select id="davSort" class="search-box" style="min-width:0;">
+          <option value="name">Maktab raqami böyiça</option>
+          <option value="count">Qatnaşçilar soni böyiça</option>
+          <option value="avg">Örtaça natija böyiça</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th style="width:48px;">№</th><th>Maktab</th><th>Öquvçi</th><th>Test</th><th>Sinflar</th><th>Örtaça natija</th></tr></thead>
+          <tbody id="davomatBody"></tbody>
+        </table>
+      </div>
+    </section>
+
     <!-- ==================== VIEW 6: BLOCKED DUE TO ANTI-CHEAT ==================== -->
     <section id="view-blocked" class="container view" hidden>
       <div class="panel-card" style="max-width:560px;margin:24px auto;text-align:center;border-top:5px solid var(--bad);">
@@ -409,8 +439,8 @@
     <span>Asosiy portal</span>
   </a>
 
-  <script src="config.js?v=2"></script>
-  <script src="app.js?v=2" defer></script>
+  <script src="config.js?v=4"></script>
+  <script src="app.js?v=4" defer></script>
   <script data-goatcounter="https://umamatov.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

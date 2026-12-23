@@ -1631,3 +1631,7 @@ tr.dav-total-row td {
     display: none;
   }
 }
+
+/* Telefonda menyu va jadvallar */
+@media (max-width: 640px) { .top-nav { flex-wrap: wrap; justify-content: center; } .table-wrap { overflow-x: auto; } }
+a.nav-pill { text-decoration: none; }

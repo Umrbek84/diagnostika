@@ -253,7 +253,7 @@ function renderBarChart(canvasId, chartKey, rows) {
     datasets.push({
       label: 'Boşlanğiç',
       data: rows.map((r) => (r.boshAvg !== null ? Number(r.boshAvg.toFixed(1)) : 0)),
-      backgroundColor: '#93c5fd',
+      backgroundColor: '#99d5cc',
       borderRadius: 6,
     });
   }
@@ -261,7 +261,7 @@ function renderBarChart(canvasId, chartKey, rows) {
     datasets.push({
       label: 'Yakuniy',
       data: rows.map((r) => (r.yakAvg !== null ? Number(r.yakAvg.toFixed(1)) : 0)),
-      backgroundColor: '#1d4ed8',
+      backgroundColor: '#0f766e',
       borderRadius: 6,
     });
   }
