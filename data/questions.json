@@ -1726,12 +1726,12 @@
   "subject": "Ona tili",
   "grade": 5,
   "topic": "Ona tili. Fonetika",
-  "question": "O'zbek adabiy tilida nechta unli va nechta undosh fonema mavjud?",
+  "question": "Özbek adabiy tilida neçta unli va neçta undoş fonema mavjud?",
   "options": [
-   "6 ta unli, 24 ta undosh",
-   "10 ta unli, 23 ta undosh",
-   "6 ta unli, 23 ta undosh",
-   "8 ta unli, 24 ta undosh"
+   "6 ta unli, 24 ta undoş",
+   "10 ta unli, 23 ta undoş",
+   "6 ta unli, 23 ta undoş",
+   "8 ta unli, 24 ta undoş"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -1739,8 +1739,8 @@
   "id": "p-ot-2-s4",
   "subject": "Ona tili",
   "grade": 5,
-  "topic": "Adabiyot. Alisher Navoiy",
-  "question": "Alisher Navoiyning turkiy tilda yaratilgan buyuk besh dostondan iborat asari qanday ataladi?",
+  "topic": "Adabiyot. Alişer Navoiy",
+  "question": "Alişer Navoiyning turkiy tilda yaratilgan buyuk beş dostondan iborat asari qanday ataladi?",
   "options": [
    "Mahbubul-qulub",
    "Xamsa",
@@ -4108,12 +4108,12 @@
   "subject": "Ona tili",
   "grade": 6,
   "topic": "Ona tili. Morfologiya. Ot",
-  "question": "Egalik qo'shimchalari qanday ma'noni ifodalaydi?",
+  "question": "Egalik qöşimçalari qanday maʼnoni ifodalaydi?",
   "options": [
    "Buyumlar miqdorini",
    "Predmetning belgisini",
-   "Narsa-buyumning shaxsga qarashliligini",
-   "Harakatning bajarilish o'rnini"
+   "Narsa-buyumning şaxsga qaraşliligini",
+   "Harakatning bajariliş örnini"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -4122,7 +4122,7 @@
   "subject": "Ona tili",
   "grade": 6,
   "topic": "Adabiyot. Bobur",
-  "question": "Zahiriddin Muhammad Boburning o'z hayoti, safarlari va tarixiy voqealar bayon etilgan mashhur asari qaysi?",
+  "question": "Zahiriddin Muhammad Boburning öz hayoti, safarlari va tarixiy voqealar bayon etilgan maşhur asari qaysi?",
   "options": [
    "Aruz risolasi",
    "Xatti Boburiy",
@@ -7089,12 +7089,12 @@
   "id": "p-ot-5-s4",
   "subject": "Ona tili",
   "grade": 7,
-  "topic": "Ona tili. Fe'l nisbatlari",
-  "question": "'Ko'chatlar ekildi' gapidagi fe'l qaysi nisbatda qo'llangan?",
+  "topic": "Ona tili. Feʼl nisbatlari",
+  "question": "«Köçatlar ekildi» gapidagi feʼl qaysi nisbatda qöllangan?",
   "options": [
    "Ortirma nisbat",
    "Majhul nisbat",
-   "O'zlik nisbat",
+   "Özlik nisbat",
    "Aniq nisbat"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
@@ -7104,7 +7104,7 @@
   "subject": "Ona tili",
   "grade": 7,
   "topic": "Adabiyot. Mumtoz adabiyot",
-  "question": "G'azal janrida baytlarning birinchi misrasi va keyingi barcha juft misralar qofiyalanish tartibi qanday?",
+  "question": "Ğazal janrida baytlarning birinçi misrasi va keyingi barça juft misralar qofiyalaniş tartibi qanday?",
   "options": [
    "a-b-v-a",
    "a-b, a-b, v-g...",
@@ -10650,13 +10650,13 @@
   "id": "p-ot-7-s4",
   "subject": "Ona tili",
   "grade": 8,
-  "topic": "Ona tili. Sintaksis. So'z birikmasi",
-  "question": "Boshqaruvli so'z birikmasi to'g'ri ko'rsatilgan qatorni toping:",
+  "topic": "Ona tili. Sintaksis. Söz birikmasi",
+  "question": "Boşqaruvli söz birikmasi töğri körsatilgan qatorni toping:",
   "options": [
    "Katta bino",
-   "Beshinchi sinf",
+   "Beşinçi sinf",
    "Tez yugurmoq",
-   "Kitobni o'qimoq"
+   "Kitobni öqimoq"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -10665,12 +10665,12 @@
   "subject": "Ona tili",
   "grade": 8,
   "topic": "Adabiyot. Abdulla Qodiriy",
-  "question": "O'zbek adabiyotidagi birinchi tarixiy roman qaysi va uning muallifi kim?",
+  "question": "Özbek adabiyotidagi birinçi tarixiy roman qaysi va uning muallifi kim?",
   "options": [
-   "'O'tkan kunlar' — Abdulla Qodiriy",
-   "'Yulduzli tunlar' — Pirimqul Qodirov",
-   "'Kecha va kunduz' — Cho'lpon",
-   "'Navoiy' — Oybek"
+   "«Ötkan kunlar» — Abdulla Qodiriy",
+   "«Yulduzli tunlar» — Pirimqul Qodirov",
+   "«Keça va kunduz» — Çölpon",
+   "«Navoiy» — Oybek"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -14095,13 +14095,13 @@
   "id": "p-ot-10-s4",
   "subject": "Ona tili",
   "grade": 9,
-  "topic": "Adabiyot. Cho'lpon",
-  "question": "'Go'zal', 'Binafsha', 'Ko'ngil' kabi mashhur she'rlar va 'Kecha va kunduz' romani muallifi kim?",
+  "topic": "Adabiyot. Çölpon",
+  "question": "«Gözal», «Binafşa», «Köngil» kabi maşhur şeʼrlar va «Keça va kunduz» romani muallifi kim?",
   "options": [
-   "G'afur G'ulom",
+   "Ğafur Ğulom",
    "Usmon Nosir",
    "Fitrat",
-   "Abdulhamid Cho'lpon"
+   "Abdulhamid Çölpon"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -14193,13 +14193,13 @@
   "id": "p-ot-9-s4",
   "subject": "Ona tili",
   "grade": 9,
-  "topic": "Ona tili. Qo'shma gaplar",
-  "question": "Bog'lovchisiz qo'shma gaplarda tinish belgilari qanday qoidaga binoan qo'yiladi?",
+  "topic": "Ona tili. Qöşma gaplar",
+  "question": "Boğlovçisiz qöşma gaplarda tiniş belgilari qanday qoidaga binoan qöyiladi?",
   "options": [
-   "Hech qanday belgi qo'yilmaydi",
-   "Faqat vergul qo'yiladi",
-   "Mazmuniy munosabatga ko'ra (vergul, nuqtali vergul, ikki nuqta, tire)",
-   "Faqat tire qo'yiladi"
+   "Heç qanday belgi qöyilmaydi",
+   "Faqat vergul qöyiladi",
+   "Mazmuniy munosabatga köra (vergul, nuqtali vergul, ikki nuqta, tire)",
+   "Faqat tire qöyiladi"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -17613,12 +17613,12 @@
   "subject": "Ona tili",
   "grade": 10,
   "topic": "Ona tili. Nutq uslublari",
-  "question": "Rasmiy-idoraviy uslubning asosiy belgisi nimada namoyon bo'ladi?",
+  "question": "Rasmiy-idoraviy uslubning asosiy belgisi nimada namoyon böladi?",
   "options": [
-   "Qoliplashgan iboralar, aniqlik va his-tuyg'ulardan xolilik",
+   "Qoliplaşgan iboralar, aniqlik va his-tuyğulardan xolilik",
    "Ritmli va qofiyali nutq",
-   "Dialekt va shevalar qo'llanishi",
-   "Ko'chma ma'noli so'zlar va qochiriqlar"
+   "Dialekt va şevalar qöllanişi",
+   "Köçma maʼnoli sözlar va qoçiriqlar"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -17627,7 +17627,7 @@
   "subject": "Ona tili",
   "grade": 10,
   "topic": "Adabiyot. Erkin Vohidov",
-  "question": "'O'zbegim' qasidasi va 'Ruhlar isyoni' dostoni qaysi O'zbekiston Qahramoni qalamiga mansub?",
+  "question": "«Özbegim» qasidasi va «Ruhlar isyoni» dostoni qaysi Özbekiston Qahramoni qalamiga mansub?",
   "options": [
    "Halima Xudoyberdiyeva",
    "Erkin Vohidov",
@@ -17641,12 +17641,12 @@
   "subject": "Ona tili",
   "grade": 10,
   "topic": "Ona tili. Frazeologizm",
-  "question": "Quyidagi iboralardan qaysi biri 'xursand bo'lmoq, quvonmoq' ma'nosini bildiradi?",
+  "question": "Quyidagi iboralardan qaysi biri «xursand bölmoq, quvonmoq» maʼnosini bildiradi?",
   "options": [
-   "Boshyalang qolmoq",
-   "Qo'li kalta bo'lmoq",
+   "Boşyalang qolmoq",
+   "Qöli kalta bölmoq",
    "Yuragi orqasiga tortmoq",
-   "Og'zi qulog'iga yetmoq"
+   "Oğzi quloğiga yetmoq"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -21135,13 +21135,13 @@
   "id": "p-ot-14-s4",
   "subject": "Ona tili",
   "grade": 11,
-  "topic": "Ona tili. Matn tilshunosligi",
+  "topic": "Ona tili. Matn tilşunosligi",
   "question": "Matnning asosiy strukturaviy va mazmuniy xususiyatlari qaysilar?",
   "options": [
-   "Mazmuniy yaxlitlik, bog'liqlik va tugallanganlik",
-   "Lug'aviy tushunarsizlik",
-   "Faqat birgina gapdan iborat bo'lish",
-   "Faqat ilmiy atamalar bo'lishi"
+   "Mazmuniy yaxlitlik, boğliqlik va tugallanganlik",
+   "Luğaviy tuşunarsizlik",
+   "Faqat birgina gapdan iborat böliş",
+   "Faqat ilmiy atamalar bölişi"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -21150,7 +21150,7 @@
   "subject": "Ona tili",
   "grade": 11,
   "topic": "Adabiyot. Abdulla Oripov",
-  "question": "O'zbekiston Respublikasi Davlat Madhiyasi matni muallifi, buyuk shoir kim?",
+  "question": "Özbekiston Respublikasi Davlat Madhiyasi matni muallifi, buyuk şoir kim?",
   "options": [
    "Zulfiya",
    "Abdulla Oripov",
@@ -21164,7 +21164,7 @@
   "subject": "Ona tili",
   "grade": 11,
   "topic": "Ona tili. Imlo qoidalari",
-  "question": "Qaysi so'z imlo qoidalariga ko'ra to'g'ri yozilgan?",
+  "question": "Qaysi söz imlo qoidalariga köra töğri yozilgan?",
   "options": [
    "Taqazo",
    "Takazo",
@@ -21178,12 +21178,12 @@
   "subject": "Ona tili",
   "grade": 11,
   "topic": "Adabiyot. Jahon adabiyoti",
-  "question": "Gomerning qadimgi Yunoniston tarixi va afsonalarini aks ettiruvchi mashhur dostonlari qaysilar?",
+  "question": "Gomerning qadimgi Yunoniston tarixi va afsonalarini aks ettiruvçi maşhur dostonlari qaysilar?",
   "options": [
-   "'Iliada' va 'Odisseya'",
-   "'Ilohiy komediya'",
-   "'Faust'",
-   "'Shohnoma'"
+   "«Iliada» va «Odisseya»",
+   "«Ilohiy komediya»",
+   "«Faust»",
+   "«Şohnoma»"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -21192,7 +21192,7 @@
   "subject": "Ona tili",
   "grade": 11,
   "topic": "Ona tili. Paronimlar",
-  "question": "Talaffuzi va yozilishi yaqin, ammo ma'nosi butunlay farq qiluvchi so'zlar qanday ataladi?",
+  "question": "Talaffuzi va yozilişi yaqin, ammo maʼnosi butunlay farq qiluvçi sözlar qanday ataladi?",
   "options": [
    "Antonimlar",
    "Paronimlar",
@@ -21205,13 +21205,13 @@
   "id": "p-ot-19-s4",
   "subject": "Ona tili",
   "grade": 11,
-  "topic": "Adabiyot. Chingiz Aytmatov",
-  "question": "'Asrga tatigulik kun' va 'Oq kema' asarlari qaysi atoqli adibga tegishli?",
+  "topic": "Adabiyot. Çingiz Aytmatov",
+  "question": "«Asrga tatigulik kun» va «Oq kema» asarlari qaysi atoqli adibga tegişli?",
   "options": [
-   "Sobir O'nar",
-   "O'tkir Hoshimov",
-   "Chingiz Aytmatov",
-   "Shukur Xolmirzayev"
+   "Sobir Önar",
+   "Ötkir Hoşimov",
+   "Çingiz Aytmatov",
+   "Şukur Xolmirzayev"
   ],
   "source": "pedagog.umamatov.uz savollar bazasi"
  },
@@ -21220,7 +21220,7 @@
   "subject": "Ona tili",
   "grade": 11,
   "topic": "Ona tili. Yangi alifbo islohoti",
-  "question": "Amaldagi o'zbek lotin alifbosida nechta harf va nechta tutuq belgisi mavjud?",
+  "question": "Amaldagi özbek lotin alifbosida neçta harf va neçta tutuq belgisi mavjud?",
   "options": [
    "26 ta harf va 2 ta tutuq belgisi",
    "31 ta harf va 1 ta tutuq belgisi",
