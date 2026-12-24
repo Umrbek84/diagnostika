@@ -22,3 +22,10 @@
 ## Fayllar
 - `index.html` — öquvçi testi (`data/questions.json`: subject, grade, topic, question, options, correct)
 - `tahlil.html` — maktab/sinf/fan kesimida tahlil
+
+## Töğri javoblar va ball (2026-12)
+- `data/questions.json` da töğri javoblar **yöq**: faqat savol matni, variantlar, mavzu va rasm.
+- Töğri javoblar Apps Script loyihasidagi alohida `kalitlar.gs` faylida turadi (repo ga qöyilmaydi, `.gitignore` da).
+- Testga kirişda server (`apps-script/royxat.gs`, `tur=kirish`) 40 ta savoldan 20 tasini tanlab, bir martalik test kodi (token) beradi.
+- Test yakunlanganda sayt faqat javoblarni yuboradi; ballni, mavzular kesimini va sust mavzularni server hisoblaydi.
+- Savollar qöşilsa yoki özgarsa: `kalitlar.gs` qayta yaratiladi, Apps Script ga qöyilib, yangi versiya joylaştiriladi; söng `savollarJadvaliniYangila` funksiyasi Google Sheet dagi savollar bazasini yangilaydi.

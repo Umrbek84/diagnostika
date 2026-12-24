@@ -763,51 +763,30 @@
     if (!teacher) return showGateAlert('Iltimos, F.I.Sh. ni kiriting yoki tanlang.');
     if (!pin) return showGateAlert('Iltimos, PIN-kodni kiriting.');
 
-    let isMaster = false;
-    if (CFG.rosterUrl) {
-      // Holat, PIN va blokni server tekşiradi; aloqa bölmasa test boşlanmaydi
-      let j;
-      $('btnStartDiagnostic').disabled = true;
-      try { j = await api({ tur: 'kirish', school, klass, subject, name: teacher, pin }); }
-      catch (_) { return showGateAlert('Server bilan aloqa yöq. Internetni tekşirib, qayta urining.'); }
-      finally { $('btnStartDiagnostic').disabled = false; }
-      if (!j.ok) return showGateAlert(j.error);
-    } else {
-      if (String(state.remote.status).toLowerCase() === 'yopiq') return showGateAlert('Test tizimi hozirda yopiq.');
-      isMaster = pin === String(state.remote.masterPin);
+    // Haftasiga 1 martalik himoya (shu qurilmada)
+    const curWeek = getWeekKey(new Date());
+    const prevThisWeek = state.results.find(
+      (r) => r.school === school && (r.klass || r.grade) === (klass || grade) && r.subject === subject && r.name === teacher && getWeekKey(r) === curWeek
+    );
+    if (prevThisWeek) {
+      const ball = typeof prevThisWeek.correct === 'number' ? ` (${prevThisWeek.correct}/${prevThisWeek.total} · ${String(prevThisWeek.percent).replace('.', ',')}%)` : '';
+      return showGateAlert(`Siz joriy haftada bu fandan diagnostikani allaqachon topşirgansiz${ball}. Keyingi hafta qayta topşirişingiz mumkin.`);
     }
 
-    // Haftasiga 1 martalik himoya (Master PIN bundan mustasno)
-    if (!isMaster) {
-      const curWeek = getWeekKey(new Date());
-      const prevThisWeek = state.results.find(
-        (r) => r.school === school && (r.klass || r.grade) === (klass || grade) && r.subject === subject && r.name === teacher && getWeekKey(r) === curWeek
-      );
-      if (prevThisWeek) {
-        return showGateAlert(
-          `Siz joriy haftada diagnostikani allaqachon topşirgansiz (${prevThisWeek.correct}/${prevThisWeek.total} · ${String(prevThisWeek.percent).replace('.', ',')}%). Keyingi hafta qayta topşirişingiz mumkin.`
-        );
-      }
-    }
+    if (!CFG.rosterUrl) return showGateAlert('Test tizimi serverga ulanmagan.');
+    // Holat, PIN va blokni server tekşiradi, savollarni server tanlaydi va test kodi (token) beradi
+    let j;
+    $('btnStartDiagnostic').disabled = true;
+    try { j = await api({ tur: 'kirish', school, klass, subject, name: teacher, pin }); }
+    catch (_) { return showGateAlert('Server bilan aloqa yöq. Internetni tekşirib, qayta urining.'); }
+    finally { $('btnStartDiagnostic').disabled = false; }
+    if (!j.ok) return showGateAlert(j.error);
+    if (!j.token || !Array.isArray(j.ids)) return showGateAlert('Server hali yangilanmagan. Masʼul xodimga murojaat qiling.');
 
-    if (CFG.rosterUrl) {
-      // yuqorida serverda tekşirilgan
-    } else if (state.teachers.length) {
-      const rec = state.teachers.find((t) => t.school === school && t.subject === subject && t.name === teacher);
-      if (!rec && !isMaster) return showGateAlert('Siz uşbu diagnostika röyxatida topilmadingiz.');
-      const validPin = String(state.remote.pin || CFG.defaultPin);
-      if (pin !== validPin && !isMaster) return showGateAlert('PIN-kod notöğri. Qayta tekşiring.');
-    } else if (CFG.allowDemoMode) {
-      if (pin !== String(state.remote.pin) && !isMaster) {
-        return showGateAlert(`PIN-kod notöğri (namuna rejimi PIN-kodi: ${state.remote.pin}).`);
-      }
-    }
-
-    const pool = shuffleArray(state.questions.filter((q) => q.subject === subject && String(q.grade) === grade));
-    if (!pool.length) return showGateAlert(`${grade}-sinf uçun bu fandan savollar hali yuklanmagan.`);
-
-    const selected = pool.slice(0, CFG.questionsPerTest || 40).map(shuffleQuestionOptions);
-    startExam({ teacher, school, grade, klass, subject, list: selected, isRetryWrong: false });
+    const byId = new Map(state.questions.map((q) => [q.id, q]));
+    const selected = j.ids.map((id) => byId.get(id)).filter(Boolean).map(shuffleQuestionOptions);
+    if (selected.length < j.ids.length) return showGateAlert('Savollar yuklanmadi. Sahifani yangilab, qayta urining.');
+    startExam({ teacher, school, grade, klass, subject, list: selected, token: j.token, isRetryWrong: false });
   }
 
   function shuffleArray(arr) {
@@ -821,17 +800,11 @@
 
   function shuffleQuestionOptions(q) {
     const opts = Array.isArray(q.options) ? q.options : [];
-    const indexed = opts.map((text, idx) => ({ text, isCorrect: idx === q.correct }));
-    const shuffled = shuffleArray(indexed);
-    const newCorrect = shuffled.findIndex((o) => o.isCorrect);
-    return {
-      ...q,
-      options: shuffled.map((o) => o.text),
-      correct: newCorrect >= 0 ? newCorrect : 0
-    };
+    const order = shuffleArray(opts.map((_, idx) => idx));
+    return { ...q, options: order.map((k) => opts[k]), orig: order };
   }
 
-  function startExam({ teacher, school, grade, klass, subject, list, isRetryWrong }) {
+  function startExam({ teacher, school, grade, klass, subject, list, token, isRetryWrong }) {
     clearInterval(state.exam.timerId);
     state.exam = {
       active: true,
@@ -840,6 +813,7 @@
       grade,
       klass,
       subject,
+      token,
       isRetryWrong,
       list,
       answers: {},
@@ -1028,35 +1002,17 @@
     ex.active = false;
     localStorage.removeItem(KEYS.session);
 
-    let correct = 0, wrong = 0, skipped = 0;
-    const topicMap = new Map();
-    const details = ex.list.map((q, i) => {
-      const userAns = ex.answers[i];
-      const isSkipped = userAns === undefined;
-      const isCorrect = !isSkipped && userAns === q.correct;
-      if (isSkipped) skipped++;
-      else if (isCorrect) correct++;
-      else wrong++;
-
-      const t = q.topic || 'Umumiy mavzu';
-      if (!topicMap.has(t)) topicMap.set(t, { topic: t, correct: 0, total: 0 });
-      const tm = topicMap.get(t);
-      tm.total++;
-      if (isCorrect) tm.correct++;
-
-      return { ...q, userAns, isSkipped, isCorrect, isFlagged: ex.flagged.has(i) };
+    // Javoblar asl variant tartibida (0=A ... 3=D) serverga yuboriladi; ballni server hisoblaydi
+    const answers = {};
+    let skipped = 0;
+    ex.list.forEach((q, i) => {
+      const a = ex.answers[i];
+      if (a === undefined) { skipped++; answers[q.id] = null; }
+      else answers[q.id] = Array.isArray(q.orig) ? q.orig[a] : a;
     });
-
     const total = ex.list.length;
-    const percent = total ? Math.round((correct / total) * 1000) / 10 : 0;
     const spentSec = Math.max(1, Math.round((Date.now() - ex.startTime) / 1000));
     const timeText = `${String(Math.floor(spentSec / 60)).padStart(2, '0')}:${String(spentSec % 60).padStart(2, '0')}`;
-
-    const topics = Array.from(topicMap.values())
-      .map((t) => ({ ...t, percent: Math.round((t.correct / t.total) * 100) }))
-      .sort((a, b) => a.percent - b.percent || b.total - a.total);
-
-    const weakTopics = topics.filter((t) => t.percent < 60).slice(0, 3).map((t) => t.topic);
 
     const record = {
       id: 'att_' + Date.now(),
@@ -1067,28 +1023,42 @@
       klass: ex.klass,
       subject: ex.subject,
       name: ex.teacher,
-      correct,
-      wrong,
+      pending: true,
       skipped,
       total,
-      percent,
       timeText,
       switches: ex.switches,
-      weakTopics,
-      topics,
-      details
+      weakTopics: [],
+      topics: []
     };
 
     state.lastResult = record;
-    if (!ex.isRetryWrong) {
-      state.results.unshift(record);
-      saveResults();
-      sendResultToSheet(record);
-    }
+    state.results.unshift(record);
+    saveResults();
+    sendResultToSheet(record, { tur: 'natija', token: ex.token, id: record.id, answers, timeText, switches: ex.switches });
 
     renderAll();
     renderResultView(record);
     switchView('result');
+  }
+
+  // Server hisoblagan ball natijaga yoziladi
+  function applyServerScore(id, j) {
+    const r = state.results.find((x) => x.id === id);
+    if (!r) return;
+    delete r.pending;
+    if (j.ok) {
+      Object.assign(r, {
+        correct: j.correct, wrong: j.wrong, skipped: j.skipped, total: j.total, percent: j.percent,
+        topics: (j.topics || []).map((t) => ({ ...t, percent: t.total ? Math.round((t.correct / t.total) * 100) : 0 }))
+          .sort((a, b) => a.percent - b.percent || b.total - a.total),
+        weakTopics: j.weakTopics || []
+      });
+    } else {
+      r.error = j.error || 'Natija qabul qilinmadi';
+    }
+    saveResults();
+    if (state.lastResult && state.lastResult.id === id && !$('view-result').hidden) renderResultView(r);
   }
 
   // Bloklangan öquvçini jadvalga (BLOKLANGANLAR) yozish — admin botda ruxsat beradi
@@ -1100,7 +1070,7 @@
         method: 'POST',
         mode: 'no-cors',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ tur: 'blok', klass: ex.klass, school: ex.school, subject: ex.subject, name: ex.teacher, switches: ex.switches || 4 })
+        body: JSON.stringify({ tur: 'blok', token: ex.token, switches: ex.switches || 4 })
       });
     } catch (_) {}
   }
@@ -1126,11 +1096,8 @@
   const writePending = (list) => { try { localStorage.setItem(PENDING, JSON.stringify(list)); } catch (_) {} };
   let sending = false;
 
-  function sendResultToSheet(record) {
+  function sendResultToSheet(record, body) {
     if (!CFG.rosterUrl) return;
-    const { details, ...body } = record;
-    body.topics = record.topics.map(({ topic, correct, total }) => ({ topic, correct, total }));
-    body.weakTopics = record.weakTopics.join('; ');
     writePending([...readPending(), body]);
     flushPending();
   }
@@ -1144,7 +1111,8 @@
         const res = await fetch(CFG.rosterUrl, { method: 'POST', body: JSON.stringify(body), keepalive: true });
         const j = await res.json();
         writePending(readPending().filter((x) => x.id !== body.id));
-        if (!j.ok) console.warn('Natija qabul qilinmadi', body.id);
+        applyServerScore(body.id, j);
+        if (!j.ok) console.warn('Natija qabul qilinmadi', body.id, j.error);
         else DN.refresh();
       }
     } catch (_) {
@@ -1163,6 +1131,7 @@
         grade: state.exam.grade,
         klass: state.exam.klass,
         subject: state.exam.subject,
+        token: state.exam.token,
         isRetryWrong: state.exam.isRetryWrong,
         list: state.exam.list,
         answers: state.exam.answers,
@@ -1203,64 +1172,48 @@
 
   // ---------- RESULT VIEW ----------
   function renderResultView(r) {
-    $('resScore').textContent = `${r.correct}/${r.total}`;
-    $('resPercent').textContent = `${String(r.percent).replace('.', ',')}%`;
+    const ready = typeof r.correct === 'number';
+    $('resScore').textContent = ready ? `${r.correct}/${r.total}` : `…/${r.total}`;
+    $('resPercent').textContent = ready ? `${String(r.percent).replace('.', ',')}%` : '';
     $('resSubjectBadge').textContent = r.subject;
     $('resTeacherTitle').textContent = `${r.name} · ${r.school}, ${r.klass || r.grade} sinf`;
-    $('resCorrect').textContent = String(r.correct);
-    $('resWrong').textContent = String(r.wrong);
-    $('resSkipped').textContent = String(r.skipped);
+    $('resCorrect').textContent = ready ? String(r.correct) : '…';
+    $('resWrong').textContent = ready ? String(r.wrong) : '…';
+    $('resSkipped').textContent = String(r.skipped ?? 0);
     $('resTime').textContent = r.timeText;
 
     let verdict = '';
-    if (r.percent >= 80) verdict = 'Yuqori daraja. Asosiy mavzular yaxşi özlaştiriilgan.';
+    if (r.error) verdict = `Natija qabul qilinmadi: ${r.error}`;
+    else if (!ready) verdict = navigator.onLine === false
+      ? 'Javoblaringiz saqlandi. Internet ulangaç serverga yuboriladi va ball hisoblanadi.'
+      : 'Javoblaringiz serverga yuborildi, ball hisoblanmoqda…';
+    else if (r.percent >= 80) verdict = 'Yuqori daraja. Asosiy mavzular yaxşi özlaştirilgan.';
     else if (r.percent >= 60) verdict = 'Qoniqarli daraja. Pastdagi sust mavzular böyiça qöşimça tayyorgarlik tavsiya etiladi.';
     else verdict = 'Diqqat talab etiladi. Quyidagi qizil belgilangan mavzular böyiça maqsadli darslar zarur.';
     $('resVerdict').textContent = verdict;
-
-    state.reviewFilter = 'all';
-    document.querySelectorAll('[data-review-filter]').forEach((b) => b.classList.toggle('active', b.dataset.reviewFilter === 'all'));
     renderReviewList();
   }
 
+  // Savollar va töğri javoblar körsatilmaydi (kalitlar maxfiy): faqat mavzular böyiça natija
   function renderReviewList() {
     const r = state.lastResult;
     if (!r) return;
-    const letters = ['A', 'B', 'C', 'D'];
-    const items = r.details.filter((d) => {
-      if (state.reviewFilter === 'wrong') return !d.isCorrect;
-      if (state.reviewFilter === 'flagged') return d.isFlagged;
-      return true;
-    });
-    if (!items.length) {
-      $('reviewList').innerHTML = '<div class="empty-state">Tanlangan filtr böyiça savol yöq.</div>';
+    if (!r.topics || !r.topics.length) {
+      $('reviewList').innerHTML = `<div class="empty-state">${typeof r.correct === 'number' ? 'Mavzular böyiça maʼlumot yöq.' : 'Ball hisoblangaç, mavzular böyiça natija şu yerda çiqadi.'}</div>`;
       return;
     }
-    $('reviewList').innerHTML = items.map((d, i) => {
-      const statusHtml = d.isSkipped
-        ? '<span style="color:var(--warn);font-weight:700;">⚠️ Javob berilmagan</span>'
-        : d.isCorrect
-          ? '<span style="color:var(--ok);font-weight:700;">✅ Töğri</span>'
-          : '<span style="color:var(--bad);font-weight:700;">❌ Xato</span>';
-      const imgsHtml = Array.isArray(d.images) && d.images.length
-        ? `<div class="q-images">${d.images.map((src) => `<img src="${esc(src)}" alt="Savol rasmi" class="q-image" loading="lazy">`).join('')}</div>`
-        : '';
+    $('reviewList').innerHTML = r.topics.map((t) => {
+      const pc = t.total ? Math.round((t.correct / t.total) * 100) : 0;
       return `
-      <div class="review-item ${d.isCorrect ? 'is-correct' : 'is-wrong'}">
-        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-          <strong style="font-size:0.86rem;">${i + 1}. ${esc(d.question)}</strong>
-          <span class="q-topic-pill">${esc(d.topic)}</span>
+      <div class="review-item ${pc >= 60 ? 'is-correct' : 'is-wrong'}">
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <strong style="font-size:0.86rem;">${esc(t.topic)}</strong>
+          <span style="font-weight:700;color:${pc >= 60 ? 'var(--ok)' : 'var(--bad)'};">${t.correct}/${t.total} · ${pc}%</span>
         </div>
-        ${imgsHtml}
-        <div style="font-size:0.82rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-          <span>Sizning javobingiz: <b>${d.isSkipped ? 'Javob berilmagan' : letters[d.userAns] + ') ' + esc(d.options[d.userAns])}</b></span>
-          <span>${statusHtml}</span>
-        </div>
-      </div>
-    `;
+      </div>`;
     }).join('');
-    renderMath($('reviewList'));
   }
+
 
   function classList(school) {
     return [...new Set(DN.roster().filter((r) => !school || r.school === school).map((r) => r.klass))].sort((a, b) => a.localeCompare(b, 'uz', { numeric: true }));

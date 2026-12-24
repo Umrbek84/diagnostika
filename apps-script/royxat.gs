@@ -45,7 +45,13 @@ function doGet(e) {
       sh.getRange(i + 1, 7).setValue('Ochiq');
       break;
     }
-    return out_({ ok: true });
+    // Savollarni server tanlaydi (40 tadan 20 tasi) va bir martalik test kodi (token) beradi
+    var pool = havza_(p.subject, parseInt(p.klass, 10));
+    if (!pool.length) return out_({ ok: false, error: 'Bu sinf uçun bu fandan savollar hali yuklanmagan' });
+    var ids = aralash_(pool).slice(0, SAVOL_SONI);
+    var token = Utilities.getUuid();
+    CacheService.getScriptCache().put('tok|' + token, JSON.stringify({ s: p.school, k: p.klass, f: p.subject, n: p.name, ids: ids }), 21600);
+    return out_({ ok: true, token: token, ids: ids });
   }
   return out_({ ok: false, error: 'Notöğri söröv' });
 }
@@ -68,26 +74,51 @@ function ochiq_() {
 
 function doPost(e) {
   var p = JSON.parse(e.postData.contents || '{}');
-  var bor = varaq_('Royxat').getDataRange().getDisplayValues()
-    .some(function (r) { return r[0] === p.school && r[1] === p.klass && r[2] === p.name; });
-  if (!bor) return out_({ ok: false });
+  var token = String(p.token || '').replace(/[^\w-]/g, '').slice(0, 40);
+  if (!token) return out_({ ok: false, error: 'Test kodi yöq. Sahifani yangilab, testga qaytadan kiring' });
+  var cache = CacheService.getScriptCache();
   var lock = LockService.getScriptLock();
   lock.waitLock(30000);
+  var javob;
   try {
+    // natija qayta yuborilsa (javob yetib bormagan bölsa), avvalgi hisob qaytariladi
+    var eski = cache.get('res|' + token);
+    if (eski) return out_(JSON.parse(eski));
+    var raw = cache.get('tok|' + token);
+    if (!raw) return out_({ ok: false, error: 'Test kodi eskirgan yoki notöğri. Testga qaytadan kiring' });
+    var t = JSON.parse(raw);
     var vaqt = Utilities.formatDate(new Date(), 'Asia/Tashkent', 'dd.MM.yyyy HH:mm');
     if (p.tur === 'blok') {
-      varaq_('BLOKLANGANLAR').appendRow([vaqt, matn_(p.name), matn_(p.school), matn_(p.klass), matn_(p.subject), Number(p.switches) || 4, 'Yopiq']);
+      varaq_('BLOKLANGANLAR').appendRow([vaqt, matn_(t.n), matn_(t.s), matn_(t.k), matn_(t.f), Number(p.switches) || 4, 'Yopiq']);
+      cache.remove('tok|' + token);
       return out_({ ok: true });
     }
-    var sh = natijaVaraq_(), id = String(p.id || '').replace(/[^\w-]/g, '').slice(0, 40);
-    // bir natija qayta yuborilsa, ikki marta yozilmaydi
-    if (id && sh.getLastRow() > 1 && sh.getRange(2, 13, sh.getLastRow() - 1, 1).getValues().some(function (r) { return r[0] === id; })) return out_({ ok: true });
-    var mavzular = (Array.isArray(p.topics) ? p.topics : []).slice(0, 40).map(function (t) {
-      return [String(t.topic || '').slice(0, 120), Number(t.correct) || 0, Number(t.total) || 0];
+    // Ball faqat serverda, kalitlar (kalitlar.gs) böyiça hisoblanadi
+    var answers = (p.answers && typeof p.answers === 'object') ? p.answers : {};
+    var togri = 0, javobsiz = 0, mz = {}, tartib = [];
+    t.ids.forEach(function (qid) {
+      var k = KALIT[qid];
+      if (!k) return;
+      var mavzu = MAVZULAR[k[2]];
+      if (!mz[mavzu]) { mz[mavzu] = [mavzu, 0, 0]; tartib.push(mavzu); }
+      mz[mavzu][2]++;
+      var a = answers[qid];
+      if (a === null || a === undefined || a === '') { javobsiz++; return; }
+      if (Number(a) === k[1]) { togri++; mz[mavzu][1]++; }
     });
-    sh.appendRow([vaqt, matn_(p.school), matn_(p.klass), matn_(p.subject), matn_(p.name),
-      Number(p.correct) || 0, Number(p.total) || 0, Number(p.percent) || 0, matn_(p.timeText), Number(p.switches) || 0, matn_(p.weakTopics),
-      JSON.stringify(mavzular), id, Number(p.skipped) || 0]);
+    var jami = t.ids.length, foiz = jami ? Math.round((togri / jami) * 1000) / 10 : 0;
+    var mavzular = tartib.map(function (m) { return mz[m]; });
+    var sust = mavzular.map(function (m) { return [m[0], m[2] ? m[1] / m[2] : 0, m[2]]; })
+      .filter(function (m) { return m[1] < 0.6; })
+      .sort(function (a, b) { return a[1] - b[1] || b[2] - a[2]; }).slice(0, 3).map(function (m) { return m[0]; });
+    var id = String(p.id || '').replace(/[^\w-]/g, '').slice(0, 40) || token.slice(0, 12);
+    natijaVaraq_().appendRow([vaqt, matn_(t.s), matn_(t.k), matn_(t.f), matn_(t.n),
+      togri, jami, foiz, matn_(p.timeText), Number(p.switches) || 0, matn_(sust.join('; ')),
+      JSON.stringify(mavzular), id, javobsiz]);
+    javob = { ok: true, correct: togri, wrong: jami - togri - javobsiz, skipped: javobsiz, total: jami, percent: foiz,
+      topics: mavzular.map(function (m) { return { topic: m[0], correct: m[1], total: m[2] }; }), weakTopics: sust };
+    cache.put('res|' + token, JSON.stringify(javob), 21600);
+    cache.remove('tok|' + token);
   } finally {
     lock.releaseLock();
   }
@@ -95,7 +126,22 @@ function doPost(e) {
   try {
     if (lock.tryLock(8000)) { try { yangila_(); } finally { lock.releaseLock(); } }
   } catch (err) { console.error(err); }
-  return out_({ ok: true });
+  return out_(javob);
+}
+
+var SAVOL_SONI = 20; // har bir testda öquvçiga beriladigan savollar soni
+
+// Fan va sinf böyiça savollar ID lari (kalitlar.gs dagi KALIT dan)
+function havza_(fan, sinf) {
+  var nom = fan + '|' + sinf, n = HAVZALAR.indexOf(nom);
+  if (n < 0) return [];
+  return Object.keys(KALIT).filter(function (id) { return KALIT[id][0] === n; });
+}
+
+function aralash_(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; }
+  return a;
 }
 
 function natijaVaraq_() {
@@ -158,4 +204,27 @@ function matn_(v) {
 
 function out_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Bir marta qölda işga tuşiriladi (kalitlar.gs qöşilgandan va sayt yangilangandan söng):
+// "savollar bazasi" Google Sheet ini saytdagi savollar matni + kalitlar.gs dagi töğri javoblar bilan qayta yozadi.
+var SAVOL_JADVAL_ID = '1KAoIw6bgbjYPFIgdFFZLkfyeqUfO8QJ-wWPba7Ywgw4';
+function savollarJadvaliniYangila() {
+  var url = 'https://raw.githubusercontent.com/Umrbek84/diagnostika/main/data/questions.json?t=' + Date.now();
+  var qs = JSON.parse(UrlFetchApp.fetch(url).getContentText());
+  var harf = ['A', 'B', 'C', 'D'];
+  var rows = [['ID', 'Sinf', 'Fan', 'Mavzu', 'Savol', 'A', 'B', 'C', 'D', 'Töğri javob', 'Rasm', 'Manba']];
+  qs.forEach(function (q) {
+    var k = KALIT[q.id], o = q.options || [];
+    rows.push([q.id, q.grade, q.subject, q.topic, q.question, o[0] || '', o[1] || '', o[2] || '', o[3] || '',
+      k ? harf[k[1]] : '?', (q.images || []).join(', '), q.source || '']);
+  });
+  var ss = SpreadsheetApp.openById(SAVOL_JADVAL_ID), sh = ss.getSheetByName('Savollar') || ss.insertSheet('Savollar');
+  sh.clearContents();
+  sh.getRange(1, 1, rows.length, rows[0].length).setValues(rows);
+  sh.getRange(1, 1, 1, rows[0].length).setFontWeight('bold');
+  sh.setFrozenRows(1);
+  DriveApp.getFileById(SAVOL_JADVAL_ID).setName('diagnostika.umamatov.uz savollar bazasi (' + qs.length + ' ta)');
+  var yoq = qs.filter(function (q) { return !KALIT[q.id]; }).length;
+  Logger.log(qs.length + ' ta savol yozildi; kalitsiz: ' + yoq);
 }
