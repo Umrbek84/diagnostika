@@ -89,7 +89,7 @@
         <aside class="gate-card" aria-label="Diagnostikaga kiriş">
           <div class="gate-head">
             <h2>Diagnostikaga kiriş</h2>
-            <p>Maktab, sinf, ismingiz va fanni tanlang, PIN-kodni kiritib testni boşlang.</p>
+            <p>Avval maktab, sinf va PIN-kodni kiriting, söng ismingiz va fanni tanlab testni boşlang.</p>
           </div>
 
           <div class="gate-alert" id="gateAlert" hidden></div>
@@ -110,31 +110,32 @@
             </div>
 
             <div class="field">
-              <label for="gateSubject"><span>3. Fan</span></label>
-              <select id="gateSubject">
-                <option value="">Fanni tanlang...</option>
-              </select>
+              <label for="gatePin">
+                <span>3. PIN-kod</span>
+                <span style="font-weight:500;color:var(--muted);">4 raqamli</span>
+              </label>
+              <div class="pin-row">
+                <input type="password" id="gatePin" maxlength="12" inputmode="numeric" placeholder="••••" />
+                <button type="button" class="btn btn-outline btn-sm" id="togglePinBtn" title="Körsatiş / Yaşiriş" aria-label="PIN-kodni körsatiş">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                </button>
+                <button type="button" class="btn btn-outline btn-sm" id="btnLoadRoster">Röyxatni oçiş</button>
+              </div>
             </div>
 
             <div class="field">
               <label for="gateTeacher"><span>4. F.I.Sh.</span></label>
-              <select id="gateTeacher" style="display:none;">
-                <option value="">Öquvçini tanlang...</option>
+              <select id="gateTeacher" style="display:none;" disabled>
+                <option value="">Avval maktab, sinf va PIN kiriting</option>
               </select>
               <input type="text" id="gateTeacherInput" placeholder="Familiya Ism Şarif" />
             </div>
 
             <div class="field">
-              <label for="gatePin">
-                <span>5. PIN-kod</span>
-                <span style="font-weight:500;color:var(--muted);">4 raqamli</span>
-              </label>
-              <div class="pin-row">
-                <input type="password" id="gatePin" maxlength="8" inputmode="numeric" placeholder="••••" />
-                <button type="button" class="btn btn-outline btn-sm" id="togglePinBtn" title="Körsatiş / Yaşiriş" aria-label="PIN-kodni körsatiş">
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-                </button>
-              </div>
+              <label for="gateSubject"><span>5. Fan</span></label>
+              <select id="gateSubject">
+                <option value="">Fanni tanlang...</option>
+              </select>
             </div>
 
             <button type="submit" class="btn btn-primary btn-block" id="btnStartDiagnostic">

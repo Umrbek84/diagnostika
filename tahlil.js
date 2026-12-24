@@ -31,6 +31,10 @@ const kpiPassRateSub = document.getElementById('kpiPassRateSub');
 const kpiQualityRate = document.getElementById('kpiQualityRate');
 const kpiQualityRateSub = document.getElementById('kpiQualityRateSub');
 
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
 function fmtNum(n) {
   return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
 }
@@ -200,7 +204,7 @@ function renderTable(tbodySelector, rows, numbered = false) {
       return `
         <tr>
           ${numCell}
-          <td><strong>${r.key}</strong></td>
+          <td><strong>${esc(r.key)}</strong></td>
           <td>${fmtNum(r.students)}</td>
           <td>${fmtDec(r.boshAvg)}</td>
           <td>${fmtDec(r.yakAvg)}</td>

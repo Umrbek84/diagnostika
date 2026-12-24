@@ -8,10 +8,10 @@ function doGet(e) {
   if (p.tur === 'ochiq') return out_(ochiq_());
   // Ismli röyxat va natijalar: faqat master kod bilan (test yopiq bölsa ham)
   if (p.tur === 'natijalar') {
-    var c = CacheService.getScriptCache(), n = Number(c.get('mon') || 0);
-    if (n >= 30) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
+    var mc = CacheService.getScriptCache(), mn = Number(mc.get('master_xato') || 0);
+    if (mn >= 5) return out_({ ok: false, error: 'Urinişlar köp. 15 daqiqadan keyin qayta köring' });
     if (!s.master || p.kod !== s.master) {
-      c.put('mon', String(n + 1), 600);
+      mc.put('master_xato', String(mn + 1), 900);
       return out_({ ok: false, kod: true, error: 'Kod notöğri' });
     }
     var royxat = varaq_('Royxat').getDataRange().getDisplayValues().slice(1).filter(function (r) { return r[2]; })
@@ -20,20 +20,48 @@ function doGet(e) {
   }
   if (!s.ochiq) return out_({ ok: false, yopiq: true, error: 'Test tizimi yopiq' });
 
-  var names = varaq_('Royxat').getDataRange().getDisplayValues()
-    .filter(function (r) { return r[0] === p.school && r[1] === p.klass; })
-    .map(function (r) { return r[2]; });
-  // ismlar röyxati PINʼsiz, faqat holat Ochiq bölganda beriladi
-  if (p.tur === 'royxat') return out_({ ok: true, names: names });
+  var cache = CacheService.getScriptCache();
+  var gKey = 'xato_umumiy', gFails = Number(cache.get(gKey) || 0);
+  if (gFails >= 50) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
 
-  var cache = CacheService.getScriptCache(), key = 'xato|' + p.school + '|' + p.klass;
+  var names = varaq_('Royxat').getDataRange().getDisplayValues().slice(1)
+    .filter(function (r) { return r[0] === p.school && r[1] === p.klass && r[2]; })
+    .map(function (r) { return r[2]; });
+  if (!names.length) {
+    cache.put(gKey, String(gFails + 1), 600);
+    return out_({ ok: false, error: 'Maktab yoki sinf röyxatda topilmadi' });
+  }
+
+  var mFails = Number(cache.get('master_xato') || 0);
+  var master = s.master !== '' && mFails < 5 && p.pin === s.master;
+
+  if (p.tur === 'ochish') {
+    if (mFails >= 5) return out_({ ok: false, error: 'Urinişlar köp. 15 daqiqadan keyin qayta köring' });
+    if (!master) {
+      cache.put('master_xato', String(mFails + 1), 900);
+      return out_({ ok: false, error: 'Kod notöğri' });
+    }
+    var shO = varaq_('BLOKLANGANLAR'), dO = shO.getDataRange().getDisplayValues();
+    for (var j = dO.length - 1; j >= 1; j--) {
+      if (kalit_(dO[j][2], dO[j][3], dO[j][4], dO[j][1]) !== kalit_(p.school, p.klass, p.subject, p.name)) continue;
+      if (String(dO[j][6]).trim().toLowerCase() !== 'ochiq') shO.getRange(j + 1, 7).setValue('Ochiq');
+      break;
+    }
+    return out_({ ok: true });
+  }
+
+  var key = 'xato|' + p.school + '|' + p.klass;
   var fails = Number(cache.get(key) || 0);
-  if (fails >= 40) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
-  var master = s.master !== '' && p.pin === s.master;
+  if (fails >= 12) return out_({ ok: false, error: 'Bu sinfda xato urinişlar köp. 3 daqiqadan keyin qayta köring' });
+
   if (p.pin !== s.pin && !master) {
-    cache.put(key, String(fails + 1), 600);
+    cache.put(gKey, String(gFails + 1), 600);
+    cache.put(key, String(fails + 1), 180);
     return out_({ ok: false, error: 'PIN-kod notöğri' });
   }
+
+  // Ismlar röyxati faqat töğri PIN (yoki master kod) tasdiqlangandan keyin beriladi
+  if (p.tur === 'royxat') return out_({ ok: true, names: names });
 
   if (p.tur === 'kirish') {
     if (names.indexOf(p.name) < 0) return out_({ ok: false, error: 'Siz röyxatda topilmadingiz' });

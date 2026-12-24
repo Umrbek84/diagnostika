@@ -17,8 +17,6 @@
     results: [],
     remote: {
       status: CFG.defaultStatus || 'Ochiq',
-      pin: CFG.defaultPin || '2026',
-      masterPin: CFG.masterPin || '1984',
       notice: ''
     },
     exam: {
@@ -159,8 +157,6 @@
               const v = (r[1] || '').trim();
               if (!v) return;
               if (k.includes('status') || k.includes('holat')) state.remote.status = v;
-              else if (k === 'pin' || k.includes('kunlik')) state.remote.pin = v;
-              else if (k.includes('master')) state.remote.masterPin = v;
               else if (k.includes('notice') || k.includes('elon')) state.remote.notice = v;
             });
           }
@@ -273,6 +269,14 @@
         : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>';
     });
 
+    $('btnLoadRoster')?.addEventListener('click', () => { rosterKey = ''; loadRoster(); });
+    $('gatePin')?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && $('gateTeacher')?.disabled) {
+        e.preventDefault();
+        rosterKey = '';
+        loadRoster();
+      }
+    });
     $('gateSchool').addEventListener('change', onGateSchoolChange);
     $('gateGrade').addEventListener('change', () => {
       const prev = $('gateSubject').value;
@@ -280,6 +284,7 @@
       $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>' +
         list.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
       if (list.includes(prev)) $('gateSubject').value = prev;
+      rosterKey = '';
       loadRoster();
     });
     $('gateSubject').addEventListener('change', onGateSubjectChange);
@@ -360,16 +365,25 @@
     try { localStorage.setItem(KEYS.blocked, JSON.stringify(map)); } catch (_) {}
   }
 
-  function unlockBlockedTeacher() {
+  async function unlockBlockedTeacher() {
     const pin = ($('unlockMasterPin')?.value || '').trim();
-    if (pin !== String(state.remote.masterPin)) {
-      return showToast('Kod notöğri!', '🚫');
-    }
+    if (!pin) return showToast('Masʼul xodim kodini kiriting!', '🚫');
     const ex = state.exam;
-    setTeacherBlocked(ex.school, ex.subject, ex.teacher, false);
-    if ($('unlockMasterPin')) $('unlockMasterPin').value = '';
-    showToast('Blokdan muvaffaqiyatli çiqarildi!', '🔓');
-    switchView('home');
+    if (!CFG.rosterUrl) return showToast('Server ulanmagan!', '🚫');
+    const btn = $('btnUnlockTeacher');
+    if (btn) btn.disabled = true;
+    try {
+      const j = await api({ tur: 'ochish', school: ex.school, klass: ex.klass || ex.grade, subject: ex.subject, name: ex.teacher, pin });
+      if (!j.ok) return showToast(j.error || 'Kod notöğri!', '🚫');
+      setTeacherBlocked(ex.school, ex.subject, ex.teacher, false);
+      if ($('unlockMasterPin')) $('unlockMasterPin').value = '';
+      showToast('Blokdan muvaffaqiyatli çiqarildi!', '🔓');
+      switchView('home');
+    } catch (_) {
+      showToast('Server bilan aloqa yöq!', '🚫');
+    } finally {
+      if (btn) btn.disabled = false;
+    }
   }
 
   function showToast(msg, icon = '⚠️') {
@@ -432,7 +446,6 @@
     localStorage.removeItem(KEYS.session);
     applyExamBlurMask(false);
     if (!CFG.rosterUrl) setTeacherBlocked(ex.school, ex.subject, ex.teacher, true);
-    else $('unlockMasterPin').closest('div').parentElement.hidden = true;
     sendBlockToSheet(ex);
 
     if ($('blockedReasonText')) {
@@ -589,7 +602,7 @@
     $('gateTeacherInput').style.display = hasTeachers ? 'none' : 'block';
     $('gateHintNote').textContent = hasTeachers
       ? `${state.teachers.length} nafar öquvçi röyxati ulangan. PIN-kod bilan kiring.`
-      : `Namuna rejimi faol (PIN: ${state.remote.pin}). `;
+      : 'Test tizimi serverga ulanmagan.';
     setupRosterFields();
   }
 
@@ -622,23 +635,32 @@
     $('gateGrade').innerHTML = '<option value="">Sinfni tanlang...</option>' +
       list.map((c) => `<option value="${esc(c)}">${esc(c)} sinf</option>`).join('');
     $('gateSubject').innerHTML = '<option value="">Fanni tanlang...</option>';
+    rosterKey = '';
     loadRoster();
   }
 
   async function loadRoster() {
     if (!CFG.rosterUrl) return;
     const school = $('gateSchool').value, klass = $('gateGrade').value;
+    const pin = ($('gatePin')?.value || '').trim();
     const sel = $('gateTeacher');
-    const key = `${school}|${klass}`;
+    const hint = (t) => { sel.innerHTML = `<option value="">${esc(t)}</option>`; sel.disabled = true; };
+    if (!school || !klass) { rosterKey = ''; return hint('Avval maktab va sinfni tanlang'); }
+    if (!pin) { rosterKey = ''; return hint('PIN-kodni kiritib «Röyxatni oçiş» ni bosing'); }
+    const key = `${school}|${klass}|${pin}`;
     if (key === rosterKey) return;
     rosterKey = key;
-    const hint = (t) => { sel.innerHTML = `<option value="">${esc(t)}</option>`; };
-    if (!school || !klass) return hint('Avval maktab va sinfni tanlang');
+    showGateAlert('');
     hint('Röyxat yuklanmoqda...');
     try {
-      const data = await api({ tur: 'royxat', school, klass });
+      const data = await api({ tur: 'royxat', school, klass, pin });
       if (key !== rosterKey) return;
-      if (!data.ok) { rosterKey = ''; return hint(data.error || 'Röyxat yuklanmadi'); }
+      if (!data.ok) {
+        rosterKey = '';
+        showGateAlert(data.error || 'PIN-kod notöğri');
+        return hint('Avval töğri PIN-kodni kiriting');
+      }
+      sel.disabled = false;
       sel.innerHTML = '<option value="">Ism-familiyangizni tanlang...</option>' +
         data.names.map((n) => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
     } catch (e) {
@@ -650,16 +672,10 @@
 
   function setupRosterFields() {
     if (!CFG.rosterUrl) return;
-    const pinField = $('gatePin').closest('.field');
-    const nameField = $('gateTeacher').closest('.field');
-    const subjectField = $('gateSubject').closest('.field');
-    subjectField.parentNode.insertBefore(nameField, subjectField);
-    pinField.querySelector('label span').textContent = '5. PIN-kod';
-    nameField.querySelector('label span').textContent = '3. Ism-familiya';
-    subjectField.querySelector('label span').textContent = '4. Fan';
     $('gateTeacher').style.display = 'block';
+    $('gateTeacher').disabled = true;
     $('gateTeacherInput').style.display = 'none';
-    $('gateTeacher').innerHTML = '<option value="">Avval maktab va sinfni tanlang</option>';
+    $('gateTeacher').innerHTML = '<option value="">Avval maktab, sinf va PIN kiriting</option>';
     $('gateHintNote').textContent = 'PIN-kodni öqituvçidan oling.';
   }
 
@@ -1221,7 +1237,7 @@
 
   function fillSelect(el, first, items) {
     const v = el.value;
-    el.innerHTML = `<option value="">${first}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join('');
+    el.innerHTML = `<option value="">${esc(first)}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join('');
     el.value = items.includes(v) ? v : '';
   }
 

@@ -88,7 +88,7 @@
       <tbody>${rows}<tr class="total-row"><th>Fan örtaçasi</th><td>${s.total}</td><td>${num(s.pupils)}</td><td class="minus">${num(s.missed)}</td>${subjects.map((f) => cell(list.filter((r) => r.subject === f))).join('')}${cell(list)}</tr></tbody></table></div>`;
   }
 
-  const card = (title, body, extra = '') => `<section class="panel-card ${extra}"><h3>${title}</h3>${body}</section>`;
+  const card = (title, body, extra = '') => `<section class="panel-card ${esc(extra)}"><h3>${esc(title)}</h3>${body}</section>`;
 
   function render() {
     const root = $('report');
@@ -97,7 +97,7 @@
     const roster = DN.roster(), res = DN.results(), fb = $('fStage');
     if (!fb.dataset.picked) fb.value = res.some((r) => DN.stage(r.ts) === 'yakuniy') ? 'yakuniy' : 'boshlangich';
     const all = lowest(res.filter((r) => DN.stage(r.ts) === fb.value));
-    const fill = (el, first, items) => { const v = el.value; el.innerHTML = `<option value="">${first}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join(''); el.value = items.includes(v) ? v : ''; };
+    const fill = (el, first, items) => { const v = el.value; el.innerHTML = `<option value="">${esc(first)}</option>` + items.map((x) => `<option>${esc(x)}</option>`).join(''); el.value = items.includes(v) ? v : ''; };
     const schools = CFG.schools || [...new Set(roster.map((r) => r.school))];
     fill(fs, 'Barça maktablar', schools);
     fill(fk, 'Barça sinflar', [...new Set(roster.filter((r) => !fs.value || r.school === fs.value).map((r) => r.klass))].sort(classSort));
