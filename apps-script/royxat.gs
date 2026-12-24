@@ -22,7 +22,7 @@ function doGet(e) {
 
   var cache = CacheService.getScriptCache();
   var gKey = 'xato_umumiy', gFails = Number(cache.get(gKey) || 0);
-  if (gFails >= 50) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
+  if (gFails >= 300) return out_({ ok: false, error: 'Urinişlar köp. 10 daqiqadan keyin qayta köring' });
 
   var names = varaq_('Royxat').getDataRange().getDisplayValues().slice(1)
     .filter(function (r) { return r[0] === p.school && r[1] === p.klass && r[2]; })

@@ -129,9 +129,9 @@
     schoolStats.forEach((x) => {
       if (!x.list.length) return;
       const ro = ros.filter((r) => r.school === x.name);
-      html += card(`${esc(x.name)}: sinf × fan (gorizontal va vertikal tahlil)`, heatmap(x.list, ro));
+      html += card(`${x.name}: sinf × fan (gorizontal va vertikal tahlil)`, heatmap(x.list, ro));
       const klasses = [...new Set(ro.map((r) => r.klass))].sort(classSort);
-      html += card(`${esc(x.name)}: har bir sinf tahlili`, `<div class="class-grid">${klasses.map((k) => {
+      html += card(`${x.name}: har bir sinf tahlili`, `<div class="class-grid">${klasses.map((k) => {
         const cr = ro.filter((r) => r.klass === k), cs = stat(cr, x.list.filter((r) => r.klass === k));
         return `<details class="class-card b-${cls(cs.avg)}"><summary><b>${esc(k)}</b><span class="badge ${cls(cs.avg)}">${pct(cs.avg)}</span><small>${cs.pupils}/${cs.total} qatnaşdi</small></summary>
           ${ranked(cs.list, (r) => r.subject).map((f) => bar(f.key, f.avg)).join('')}${diagnosis(cs, allAvg)}
