@@ -6,26 +6,10 @@
   const num = (v) => (v === null || v === 0 ? '' : String(Math.round(v * 10) / 10).replace('.', ','));
   const pct = (v) => (v === null ? '—' : String(Math.round(v * 10) / 10).replace('.', ',') + '%');
   const mean = (a) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : null);
-  const LEVELS = [
-    { min: 80, cls: 'l4', title: 'Namunali', range: '80–100%' },
-    { min: 65, cls: 'l3', title: 'Yaxşi', range: '65–79%' },
-    { min: 50, cls: 'l2', title: 'Örtaça', range: '50–64%' },
-    { min: 0, cls: 'l1', title: 'Qöllab-quvvatlaşga muhtoj', range: '50% dan past' }
-  ];
-  const level = (v) => LEVELS.find((l) => v >= l.min);
+  const { LEVELS, level, lowest } = DN;
   const cls = (v) => (v === null ? 'l0' : level(v).cls);
   const classSort = (a, b) => a.localeCompare(b, 'uz', { numeric: true });
   const keyOf = (r) => `${r.school}|${r.klass}|${String(r.name).toLowerCase()}`;
-
-  // Takror urinişlarda eng past natija olinadi
-  function lowest(list) {
-    const m = new Map();
-    list.forEach((r) => {
-      const k = keyOf(r) + '|' + r.subject;
-      if (!m.has(k) || r.percent < m.get(k).percent) m.set(k, r);
-    });
-    return [...m.values()];
-  }
 
   const group = (list, f) => list.reduce((m, r) => { const k = f(r); if (!m.has(k)) m.set(k, []); m.get(k).push(r); return m; }, new Map());
   const avgOf = (list) => mean(list.map((r) => r.percent));
@@ -62,8 +46,8 @@
   // Maktab yoki sinf böyiça «diagnoz»: faqat maʼlumotlardan kelib çiqadi
   function diagnosis(s, all) {
     if (s.avg === null) return '<p>Hali natija yöq.</p>';
-    const subj = ranked(s.list, (r) => r.subject), kl = ranked(s.list, (r) => r.klass), topics = topicStats(s.list).filter((t) => t.avg < 60).slice(0, 4);
-    const good = subj.filter((x) => x.avg >= 65), low = [...subj].reverse().filter((x) => x.avg < 65);
+    const subj = ranked(s.list, (r) => r.subject), kl = ranked(s.list, (r) => r.klass), topics = topicStats(s.list).filter((t) => t.avg < DN.chegara[2]).slice(0, 4);
+    const good = subj.filter((x) => x.avg >= DN.chegara[1]), low = [...subj].reverse().filter((x) => x.avg < DN.chegara[1]);
     const diff = s.avg - all;
     const li = [];
     li.push(`Örtaça natija <b>${pct(s.avg)}</b>${Math.abs(diff) >= 1 ? `, umumiy körsatkiçdan <b class="${diff > 0 ? 'plus' : 'minus'}">${num(Math.abs(diff))} foiz punkti ${diff > 0 ? 'yuqori' : 'past'}</b>` : ', umumiy körsatkiç darajasida'}.`);
@@ -78,14 +62,14 @@
   function heatmap(list, roster) {
     const subjects = (CFG.subjects || []).filter((s) => list.some((r) => r.subject === s));
     const klasses = [...new Set(roster.map((r) => r.klass))].sort(classSort);
-    const cell = (l) => { const v = avgOf(l); return `<td class="heat ${cls(v)}">${v === null ? '' : pct(v)}</td>`; };
+    const cell = (l) => { const v = avgOf(l); return `<td class="heat ${cls(v)}">${v === null ? '' : pct(v).replace('%', '<i>%</i>')}</td>`; };
     const rows = klasses.map((k) => {
       const l = list.filter((r) => r.klass === k), s = stat(roster.filter((r) => r.klass === k), l);
-      return `<tr><th>${esc(k)}</th><td>${s.total}</td><td>${num(s.pupils)}</td><td class="minus">${num(s.missed)}</td>${subjects.map((f) => cell(l.filter((r) => r.subject === f))).join('')}${cell(l)}</tr>`;
+      return `<tr><th>${esc(k)}</th><td>${s.total}</td><td>${num(s.pupils)}</td><td class="minus col-missed">${num(s.missed)}</td>${subjects.map((f) => cell(l.filter((r) => r.subject === f))).join('')}${cell(l)}</tr>`;
     }).join('');
     const s = stat(roster, list);
-    return `<div class="table-wrap"><table class="data-table heat-table"><thead><tr><th>Sinf</th><th>Jami</th><th>Qatnaşdi</th><th>Qatnaşmadi</th>${subjects.map((f) => `<th>${esc(f)}</th>`).join('')}<th>Sinf örtaçasi</th></tr></thead>
-      <tbody>${rows}<tr class="total-row"><th>Fan örtaçasi</th><td>${s.total}</td><td>${num(s.pupils)}</td><td class="minus">${num(s.missed)}</td>${subjects.map((f) => cell(list.filter((r) => r.subject === f))).join('')}${cell(list)}</tr></tbody></table></div>`;
+    return `<div class="table-wrap"><table class="data-table heat-table"><thead><tr><th>Sinf</th><th>Jami</th><th>Qatnaşdi</th><th class="col-missed">Qatnaşmadi</th>${subjects.map((f) => `<th>${esc(f)}</th>`).join('')}<th>Sinf örtaçasi</th></tr></thead>
+      <tbody>${rows}<tr class="total-row"><th>Fan örtaçasi</th><td>${s.total}</td><td>${num(s.pupils)}</td><td class="minus col-missed">${num(s.missed)}</td>${subjects.map((f) => cell(list.filter((r) => r.subject === f))).join('')}${cell(list)}</tr></tbody></table></div>`;
   }
 
   const card = (title, body, extra = '') => `<section class="panel-card ${esc(extra)}"><h3>${esc(title)}</h3>${body}</section>`;
@@ -151,6 +135,7 @@
 
   DN.gate($('gate'));
   DN.onChange(() => { $('filters').hidden = !DN.ready(); render(); });
+  DN.watch(() => true);
   $('filters').hidden = !DN.ready();
   $('fStage').addEventListener('change', () => { $('fStage').dataset.picked = '1'; });
   ['fStage', 'fSchool', 'fClass', 'fSubject'].forEach((id) => $(id).addEventListener('change', render));

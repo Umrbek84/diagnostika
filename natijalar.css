@@ -47,6 +47,17 @@
 .class-card summary small { color: var(--muted); margin-left: auto; }
 .class-card[open] { grid-column: 1 / -1; }
 .note { color: var(--muted); font-size: .8rem; }
+.heat i { font-style: normal; }
+.bar-label, .school-card li, .class-card li { overflow-wrap: anywhere; }
+/* Telefonda sinf × fan jadvali ekranga siğadi: yonga surilmaydi */
+@media (max-width: 640px) {
+  #report .panel-card { padding-left: 10px; padding-right: 10px; }
+  .heat-table { table-layout: fixed; width: 100%; min-width: 0; }
+  .data-table.heat-table th, .data-table.heat-table td { padding: 5px 0; font-size: 10.5px; letter-spacing: 0; }
+  .data-table.heat-table thead th { writing-mode: vertical-rl; transform: rotate(180deg); height: 92px; text-align: left; white-space: normal; }
+  .heat-table .col-missed, .heat i { display: none; }
+  .heat-table .total-row th { font-size: 9px; white-space: normal; }
+}
 @media print {
   .topbar, .filter-bar, .dn-bar, .site-footer, #um-portal-back { display: none !important; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }

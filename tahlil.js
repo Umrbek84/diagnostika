@@ -8,7 +8,7 @@ const ALL_SUBJECTS = [
   'Xorijiy til',
 ];
 
-// Eski qölda kiritilgan yözuvlar endi işlatilmaydi
+// Eski qölda kiritilgan yozuvlar endi işlatilmaydi
 try { localStorage.removeItem('qoshkopir_diagnostika_v1'); } catch (_) {}
 
 let records = [];
@@ -97,7 +97,7 @@ function getFilteredRecords() {
   });
 }
 
-// Har bir yözuv: bitta öquvçining bitta fandan natijasi
+// Har bir yozuv: bitta öquvçining bitta fandan natijasi
 function aggregate(list) {
   if (!list.length) {
     return { students: 0, avg: null, passRate: null, qualityRate: null };
@@ -106,23 +106,16 @@ function aggregate(list) {
   return {
     students: new Set(list.map((r) => r.pupil)).size,
     avg: list.reduce((s, r) => s + r.score, 0) / list.length,
-    passRate: share((r) => r.score >= 56),
-    qualityRate: share((r) => r.score >= 71),
+    passRate: share((r) => r.score >= DN.chegara[2]),
+    qualityRate: share((r) => r.score >= DN.chegara[1]),
   };
 }
 
-// Saytdagi natijalardan yözuvlar; takror urinişlarda eng past natija olinadi
+// Saytdagi natijalardan yozuvlar; takror urinişlarda eng past natija olinadi
 function buildRecords() {
-  const m = new Map();
-  DN.results().forEach((r) => {
-    const stage = DN.stage(r.ts);
-    const pupil = `${r.school}|${r.klass}|${r.name}`;
-    const k = `${pupil}|${r.subject}|${stage}`;
-    if (!m.has(k) || r.percent < m.get(k).score) {
-      m.set(k, { school: r.school, stage, grade: r.grade, subject: r.subject, pupil, score: r.percent });
-    }
-  });
-  return [...m.values()];
+  return DN.lowest(DN.results()).map((r) => ({
+    school: r.school, stage: DN.stage(r.ts), grade: r.grade, subject: r.subject, pupil: `${r.school}|${r.klass}|${r.name}`, score: r.percent
+  }));
 }
 
 function groupAndSummarize(list, keyFn) {
@@ -253,17 +246,17 @@ function renderBarChart(canvasId, chartKey, rows) {
       plugins: {
         legend: {
           position: 'top',
-          labels: { font: { family: 'Montserrat', weight: '600' } },
+          labels: { font: { family: "'Times New Roman', 'Liberation Serif', Times, serif", weight: '600' } },
         },
       },
       scales: {
         y: {
           beginAtZero: true,
           max: 100,
-          ticks: { font: { family: 'Montserrat' } },
+          ticks: { font: { family: "'Times New Roman', 'Liberation Serif', Times, serif" } },
         },
         x: {
-          ticks: { font: { family: 'Montserrat', weight: '600' } },
+          ticks: { font: { family: "'Times New Roman', 'Liberation Serif', Times, serif", weight: '600' } },
         },
       },
     },
@@ -310,6 +303,8 @@ filterGrade.addEventListener('change', () => {
 filterSubject.addEventListener('change', renderAll);
 
 populateSubjectSelect(filterSubject, 'ALL', true);
+document.querySelectorAll('[data-chegara]').forEach((e) => { e.textContent = `${DN.chegara[e.dataset.chegara]}+`; });
 DN.gate(document.getElementById('gate'));
 DN.onChange(renderAll);
+DN.watch(() => true);
 renderAll();

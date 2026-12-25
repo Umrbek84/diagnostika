@@ -3,6 +3,17 @@
   const CFG = window.ATTEST_CONFIG || {};
   const subs = [];
   let data = null, error = '', busy = false, demo = false, at = null;
+  let faol = () => false; // sahifa maʼlumotga muhtoj bölgandagina söröv yuboriladi (DN.watch)
+
+  // Baholaş darajalari — butun sayt uçun yagona manba: config.js dagi darajalar
+  const CH = CFG.darajalar || [80, 65, 50];
+  const LEVELS = [
+    { min: CH[0], cls: 'l4', tag: 'good', title: 'Namunali', range: `${CH[0]}–100%` },
+    { min: CH[1], cls: 'l3', tag: 'good', title: 'Yaxşi', range: `${CH[1]}–${CH[0] - 1}%` },
+    { min: CH[2], cls: 'l2', tag: 'mid', title: 'Örtaça', range: `${CH[2]}–${CH[1] - 1}%` },
+    { min: 0, cls: 'l1', tag: 'weak', title: 'Qöllab-quvvatlaşga muhtoj', range: `${CH[2]}% dan past` }
+  ];
+  const level = (v) => LEVELS.find((l) => v >= l.min) || LEVELS[3];
   // eski kodli kiriş maʼlumotlari tozalanadi
   try { sessionStorage.removeItem('diag_mon_code'); sessionStorage.removeItem('diag_mon_data'); } catch (_) {}
 
@@ -15,14 +26,14 @@
       id: r.id, date: String(r.vaqt || '').slice(0, 10), ts: m ? new Date(+m[3], +m[2] - 1, +m[1], +m[4], +m[5]).getTime() : 0,
       school: r.maktab, klass: r.sinf, grade: parseInt(r.sinf, 10), subject: r.fan, name: r.ism,
       correct: r.togri, total: r.jami, percent: r.foiz, skipped: r.javobsiz || 0, wrong: Math.max(0, r.jami - r.togri - (r.javobsiz || 0)),
-      timeText: r.sarf, switches: r.chiqish, topics, weakTopics: topics.filter((t) => t.percent < 60).slice(0, 3).map((t) => t.topic)
+      timeText: r.sarf, switches: r.chiqish, topics, weakTopics: topics.filter((t) => t.percent < CH[2]).slice(0, 3).map((t) => t.topic)
     };
   }
 
   const emit = () => subs.forEach((f) => f());
 
   async function refresh() {
-    if (demo || busy || !CFG.rosterUrl) return;
+    if (demo || busy || !CFG.rosterUrl || !faol()) return;
     busy = true;
     try {
       const r = await fetch(CFG.rosterUrl + '?' + new URLSearchParams({ tur: 'ochiq', t: Date.now() }), { cache: 'no-store' });
@@ -65,8 +76,8 @@
     const render = () => {
       box.className = 'dn-bar';
       box.innerHTML = demo
-        ? '<b>NAMUNA KÖRİNİŞİ — maʼlumotlar haqiqiy emas.</b> <button type="button" class="btn btn-outline btn-sm" data-dn="out">Yopiş</button>'
-        : `<span>${error ? '⚠️ ' + error : data ? '🟢 Avtomatik yangilanadi (har 30 soniyada)' + (at ? ' · oxirgisi ' + at.toLocaleTimeString('ru-RU') : '') : '⏳ Yuklanmoqda…'}</span>
+        ? '<b>NAMUNA KÖRINIŞI — maʼlumotlar haqiqiy emas.</b> <button type="button" class="btn btn-outline btn-sm" data-dn="out">Yopiş</button>'
+        : `<span>${error ? '⚠️ ' + error : data ? '🟢 Avtomatik yangilanadi (har daqiqada)' + (at ? ' · oxirgisi ' + at.toLocaleTimeString('ru-RU') : '') : '⏳ Yuklanmoqda…'}</span>
            <span><button type="button" class="btn btn-outline btn-sm" data-dn="now">Yangilaş</button> <button type="button" class="btn btn-ghost btn-sm" data-dn="demo">Namuna körinişi</button></span>`;
     };
     box.addEventListener('click', (e) => {
@@ -79,14 +90,24 @@
     render();
   }
 
-  setInterval(() => { if (!document.hidden) refresh(); }, 30000);
-  refresh();
+  function watch(f) { faol = f; refresh(); }
+  setInterval(() => { if (!document.hidden) refresh(); }, 60000);
 
   // 2027-yil apreldan boşlab topşirilgan test yakuniy diagnostika hisoblanadi
   const stage = (ts) => (ts >= new Date(2027, 3, 1).getTime() ? 'yakuniy' : 'boshlangich');
 
+  // Takror urinişlarda eng past natija olinadi (öquvçi + fan + bosqiç kesimida)
+  function lowest(list) {
+    const m = new Map();
+    list.forEach((r) => {
+      const k = [r.school, r.klass, String(r.name).toLowerCase(), r.subject, stage(r.ts)].join('|');
+      if (!m.has(k) || r.percent < m.get(k).percent) m.set(k, r);
+    });
+    return [...m.values()];
+  }
+
   window.DN = {
-    gate, refresh, loadDemo, stage,
+    gate, refresh, watch, loadDemo, stage, lowest, level, LEVELS, chegara: CH,
     onChange: (f) => subs.push(f),
     ready: () => !!data,
     results: () => (data ? data.natijalar.map(toRecord).sort((a, b) => b.ts - a.ts) : []),
